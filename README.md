@@ -1,12 +1,33 @@
 # Detecting Fake Reviews by Combining Text, Behavior and Graph Signals
 
-IT4868E Web Mining — capstone, **Method** project. Checkpoint scope: a clean
-pipeline over YelpChi plus the first baselines (E1, E2, E4) and the two
-leakage demos. GNNs come after the checkpoint.
+IT4868E Web Mining — capstone, **Method** project, **Group 07**.
+Checkpoint report: [`report/Group07_ProgressReport.pdf`](report/Group07_ProgressReport.pdf).
 
 **Task.** One review is one example. `label = 1` if Yelp's filter flagged it.
 Inputs: text, reviewer ID, product ID, star, date. The `useful`, `funny`,
 `cool` votes are **never** inputs — they leak the label (see below).
+
+## Two graphs, two sets of numbers — read this first
+
+The checkpoint report and this pipeline work on **different graphs**, and their
+numbers must not be put in one table:
+
+| | report section 3 (`results/gadbench_yelpchi.md`) | this pipeline (`results/summary.md`) |
+|---|---|---|
+| Graph | 45,954 reviews, 14.5% filtered — products with >800 reviews removed, per Dou et al. (2020) | all 67,395 reviews, 13.2% filtered |
+| Features | 32 handcrafted, each mapped to its empirical-CDF score | 19 behavior + 11 text stats + TF-IDF |
+| Split | one fixed review-level 70/10/20, 10 seeds | **user-disjoint** 60/20/20 by reviewer, 5 seeds |
+| Built by | `notebooks/gadbench_yelpchi.ipynb` (GADBench, external) | `src/` + `scripts/` (this repo) |
+
+The report's experimental table is the benchmark of 22 published models on the first
+graph. The experiments in `results/summary.md` and `docs/experiments.md` are this
+repo's own pipeline on the second; they are not in the checkpoint report, and the
+user-disjoint comparison the report defers to the final report is what connects them.
+
+**`src/` does not build the 45,954-review graph.** It applies no >800-review filter and
+no eCDF transform; the notebook gets that graph from the GADBench authors' preprocessed
+file or rebuilds it from `YelpChi.mat`. If the final report needs the two settings on
+one graph, that preprocessing has to be added to `src/` first.
 
 ## Quick start
 
@@ -53,10 +74,11 @@ python scripts/run_baselines.py --seeds 42 --only E2-TREE Leak-1 Leak-2
 | `data/processed/behavior.parquet` | `src/features/behavior.py` | 19 behavior features |
 | `data/processed/text_stats.parquet` | `src/features/text.py` | 11 style features |
 | `data/processed/edges.npz` | `src/graph/build_edges.py` | R-U-R / R-T-R / R-S-R edge lists |
-| `results/eda_report.md` + `figures/*.png` | `src/eda.py` | every number on slides 5–7, three figures |
+| `results/eda_report.md` + `figures/*.png` | `src/eda.py` | every EDA number in report section 2.2, three figures |
 | `results/runs.csv` | `scripts/run_baselines.py` | one row per (run, seed) |
-| `results/summary.md` | `scripts/summarize.py` | slide-11 table, mean ± std, hypothesis read-out |
-| `docs/experiments.md` | — | mô tả từng thí nghiệm: input → khởi tạo → output |
+| `results/summary.md` | `scripts/summarize.py` | this pipeline's results table, mean ± std, hypothesis read-out |
+| `results/gadbench_yelpchi.md` | `notebooks/gadbench_yelpchi.ipynb` | the report's Table 4 — 22 published models on the 45,954-review graph |
+| `docs/experiments.md` | — | this pipeline's own experiments: input → initialisation → output |
 
 ## Verified data facts
 
@@ -67,7 +89,6 @@ All reproduced by `pytest` and `src/eda.py`:
 - Every meta line has exactly 9 fields and every review file line parses; text
   and meta are aligned by line number, so blank lines are **not** dropped.
 - Edge counts: R-U-R 110,112 · R-T-R 466,352 · R-S-R 8,166,840.
-  Label homophily 0.997 / 0.792 / 0.804.
 
 ## The two leaks, and what we do about them
 
@@ -117,9 +138,33 @@ because 76% of fakes come from one-review accounts.
   more fits, so a re-run that only changes the tree takes about a minute
   instead of half an hour. Editing a split file invalidates the cache.
 
-## After the checkpoint
+## The report's benchmark (section 3)
 
-DistilRoBERTa/RoBERTa text embeddings · unsupervised link analysis (FraudEagle,
-SpEagle, Fraudar via UGFraud) · the proposed relation-aware GNN with ego
-separation and top-k filtered product neighbors · CARE-GNN / PC-GNN / BWGNN
-via GADBench · restaurant → hotel transfer (E8) and the DGL reproduction (E9).
+`notebooks/gadbench_yelpchi.ipynb` runs the official GADBench code (NeurIPS 2023,
+commit `f9aa021`). It builds its own Python 3.11 environment with `uv` because DGL has
+no 3.13 wheels, so **it needs nothing from `requirements.txt`** and nothing in `src/`
+imports torch or dgl. Run it on Kaggle (GPU T4, Internet on) or Colab.
+
+Headline, from `results/gadbench_yelpchi.md`: **XGBoost (0.811 AUC / 0.545 AP) beats
+every one of the 22 models**, and no GNN comes within 0.064 AUC of it. GCN and SGC land
+near chance (0.555, 0.526) while GraphSAGE and GT do not (0.731, 0.742) — the two that
+collapse are the two that average a node together with its neighbors. That contrast is
+the stated motivation for ego separation and per-relation weights in the proposed
+method.
+
+The notebook is committed **with its outputs cleared**. A later re-run (27 Nov)
+produced different figures — GADBench's published ones rather than Table 4's — and has
+not been adopted, so its stale output was removed rather than shipped next to numbers
+it contradicts. Those figures are kept in the appendix of
+`results/gadbench_yelpchi.md`. Reconciling the two runs is a prerequisite for the final
+report.
+
+## Next steps (report section 4)
+
+Contextual text embeddings (DistilRoBERTa / RoBERTa) alongside TF-IDF and transfer to
+the Ott corpus · the remaining signal ablations (text+graph, behavior+graph, all three)
+under the user-disjoint split · the proposed relation-aware GNN with ego separation,
+per-relation weights and filtered product neighbors, compared against XGBoost as well
+as GHRN / BWGNN / GT · published fraud-GNN and unsupervised link-analysis methods under
+**both** the random and the user-disjoint split · the six benchmark models still
+unrun (PCGNN, RFGraph, XGBGraph, RGCN, HGT, CAREGNN).

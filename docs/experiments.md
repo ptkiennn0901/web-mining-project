@@ -1,11 +1,23 @@
-# Các thí nghiệm trong báo cáo checkpoint — luồng dữ liệu từ input đến output
+# Thí nghiệm của pipeline trong repo — luồng dữ liệu từ input đến output
 
-Tài liệu mô tả chính xác từng thí nghiệm **có trong bảng mục 4 của báo cáo
-checkpoint**: cái gì đi vào, model khởi tạo thế nào, cái gì đi ra.
+Tài liệu mô tả từng thí nghiệm do `src/` + `scripts/` trong repo này chạy: cái
+gì đi vào, model khởi tạo thế nào, cái gì đi ra.
 
 Phạm vi: 8 thí nghiệm — E1a, E2, E3, E4, Leak-1, Leak-2, E2-time, E2-domain.
 Bảy cái chạy 5 seed (42–46); riêng E3 không có seed vì là phép tính xác định.
 
+> ### Những thí nghiệm này KHÔNG nằm trong báo cáo checkpoint
+>
+> Bảng thí nghiệm duy nhất trong `report/Group07_ProgressReport.pdf` là **Table 4**:
+> benchmark 22 mô hình đã công bố, chạy trên đồ thị 45,954 review đã tiền xử lý
+> (xem `results/gadbench_yelpchi.md`). Đó là một **đồ thị khác**, **đặc trưng
+> khác** và **cách chia khác** so với mọi thứ bên dưới, nên **không đặt chung bảng
+> được**.
+>
+> Phần bên dưới là pipeline riêng của nhóm trên toàn bộ 67,395 review với split
+> user-disjoint. Báo cáo có nhắc tới split user-disjoint, nhưng để dành cho báo
+> cáo cuối kỳ — chính phép so sánh đó là cầu nối giữa hai bộ số.
+>
 > `results/runs.csv` còn chứa một số lần chạy khác ngoài phạm vi tài liệu này.
 
 ---
@@ -124,12 +136,7 @@ QUY TRÌNH với mỗi review test: tìm hàng xóm qua 3 quan hệ,
          (không có hàng xóm nào → gán tỷ lệ nền 0.132)
 OUTPUT   điểm số trong [0,1]
 KẾT QUẢ  AUC 0.629   AP 0.236
-         tách riêng: R-U-R 0.500 · R-T-R 0.551 · R-S-R 0.627
 ```
-
-> R-U-R đạt đúng 0.500 vì split user-disjoint khiến **không một cạnh R-U-R nào**
-> bắc qua ranh giới train/test — review test chỉ có hàng xóm cùng người viết
-> cũng nằm trong test, mà nhãn của chúng bị giấu.
 
 ### E4 — Text + Behavior *(kết quả tốt nhất, hai tầng)*
 
@@ -181,8 +188,6 @@ KHÁC     chỉ đổi split: random thay vì user_disjoint
 KẾT QUẢ  AUC 0.806 ± .002   (E2: 0.793   →  +0.013)
 Ý NGHĨA  43.6% review test có cùng-reviewer nằm trong train; review cùng
          người trùng nhãn 99.7% → model học thuộc người viết.
-         Với model behavior ảnh hưởng nhỏ, nhưng với model đồ thị thì
-         R-U-R nhảy 0.500 → 0.767.
 ```
 
 ---
@@ -262,12 +267,30 @@ TF-IDF của E4 (5 fold × 5 seed).
 
 ---
 
-## 8. Chưa làm — ngoài phạm vi checkpoint
+## 8. Ngoài phạm vi 8 thí nghiệm trên
 
-Chưa có mô hình deep learning nào trong repo: `torch`, `dgl`,
-`torch_geometric`, `transformers` đều **chưa cài**. `src/models/` chỉ có
-`baselines.py`.
+**Trong `src/` vẫn chưa có mô hình deep learning nào.** `torch`, `dgl`,
+`torch_geometric`, `transformers` đều không nằm trong `requirements.txt`;
+`src/models/` chỉ có `baselines.py`. Đồ thị đã dựng xong (`edges.npz`) và đã
+phân tích, nhưng chưa có mô hình nào *học* trên đó — E3 chỉ là phép chia tỷ lệ,
+không có tham số.
 
-Đồ thị đã **dựng xong** (`edges.npz`) và đã **phân tích**, nhưng chưa có mô
-hình nào học trên đó — E3 chỉ là phép chia, không có tham số. GNN đề xuất,
-RoBERTa và các phương pháp link analysis thuộc tuần 11–16.
+**Benchmark trong báo cáo nằm ở chỗ khác.**
+`notebooks/gadbench_yelpchi.ipynb` chạy code chính thức của GADBench
+(NeurIPS 2023) — đây mới là Table 4 của báo cáo. Notebook tự dựng môi trường
+Python 3.11 riêng bằng `uv`, nên **không đụng gì tới `requirements.txt`** và
+không file nào trong `src/` phải import torch hay dgl.
+
+Kết quả chính: XGBoost 0.811 AUC thắng cả 22 mô hình, không GNN nào vào gần hơn
+0.064 AUC. GCN và SGC gần như ngẫu nhiên (0.555, 0.526) trong khi GraphSAGE và
+GT thì không (0.731, 0.742) — hai cái sập đúng là hai cái trộn node với hàng xóm
+của nó. Đó là lý do E4 (0.838 trên split user-disjoint của pipeline này) và
+XGBoost (0.811 trên đồ thị benchmark) đều là mốc thật mà GNN đề xuất phải vượt,
+chứ không phải bài khởi động.
+
+Notebook được commit với **output đã xoá**. Lần chạy lại ngày 27/11 cho số khác
+(XGBoost 0.952 thay vì 0.811) và **không được lấy** — số đó giữ ở phần phụ lục cuối
+`results/gadbench_yelpchi.md`. Chốt lại hai lần chạy này là việc phải làm trước báo
+cáo cuối kỳ.
+
+GNN đề xuất, RoBERTa và các phương pháp link analysis vẫn thuộc tuần 11–16.

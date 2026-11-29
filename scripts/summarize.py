@@ -1,4 +1,4 @@
-"""Turn results/runs.csv into the slide-11 table (mean +- std over seeds)."""
+"""Turn results/runs.csv into this pipeline's results table (mean +- std over seeds)."""
 import sys
 from pathlib import Path
 
