@@ -1,0 +1,49 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4.2pt}
+\caption{Baseline results on the benchmark YelpChi graph (\%, mean of 10 runs, fixed split), with the 32 original
+features and with the 93 engineered features. Best value per group and feature set in bold. $\Delta$AP: change in AP
+from adding the engineered features. $^{\dagger}$One run. $^{\ddagger}$Out of GPU memory (16 GB).}
+\label{tab:baselines}
+\begin{tabular}{@{}llccc@{\hspace{10pt}}cccr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Original features (32)} & \multicolumn{3}{c}{Engineered features (93)} & \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Group & Model & AUC-ROC & AP & Macro-F1 & AUC-ROC & AP & Macro-F1 & $\Delta$AP \\
+\midrule
+ \multirow{6}{*}{Classic} & MLP & 81.85 & 47.41 & 68.88 & 90.24 & 64.14 & 76.11 & +16.73 \\
+  & KNN & 73.32 & 31.47 & 64.73 & 82.36 & 45.56 & 71.40 & +14.09 \\
+  & SVM & 77.17 & 40.54 & 66.04 & 86.63 & 53.78 & 71.83 & +13.24 \\
+  & RF & 93.29 & 76.13 & 82.04 & 94.71 & 79.52 & 83.64 & +3.39 \\
+  & XGBoost & \textbf{95.24} & \textbf{82.66} & \textbf{85.49} & \textbf{97.76} & \textbf{91.63} & \textbf{90.47} & +8.98 \\
+  & NA & 94.03 & 76.21 & 83.86 & 96.97 & 86.85 & 89.12 & +10.64 \\
+\midrule
+ \multirow{2}{*}{Tree + aggregation} & RFGraph & 93.42 & 76.62 & 82.13 & 95.10 & 82.25 & 84.62 & +5.63 \\
+  & XGBGraph & \textbf{96.12} & \textbf{86.77} & \textbf{87.42} & \textbf{98.37} & \textbf{94.21} & \textbf{92.59} & +7.44 \\
+\midrule
+ \multirow{9}{*}{Standard GNN} & GCN & 58.27 & 21.59 & 55.65 & 67.49 & 29.04 & 59.04 & +7.45 \\
+  & SGC & 54.07 & 16.92 & 53.08 & 59.31 & 22.38 & 55.81 & +5.45 \\
+  & GIN & 77.04 & 36.52 & 64.48 & 91.25 & 69.40 & 77.66 & +32.88 \\
+  & GraphSAGE & \textbf{85.14} & 53.36 & 71.28 & 91.25 & 68.62 & 77.08 & +15.25 \\
+  & GAT & 80.65 & 45.81 & 67.88 & 92.58 & 73.72 & 80.14 & +27.90 \\
+  & GT & 85.07 & \textbf{56.71} & \textbf{72.16} & \textbf{93.42} & \textbf{78.05} & \textbf{82.78} & +21.34 \\
+  & PNA & 74.27 & 30.22 & 59.78 & 76.45 & 34.68 & 61.82 & +4.46 \\
+  & BGNN & 63.30 & 26.20 & 57.55 & 72.00 & 30.88 & 59.79 & +4.68 \\
+  & ChebNet & 83.07 & 49.77 & 69.63 & 91.61 & 71.41 & 78.75 & +21.64 \\
+\midrule
+ \multirow{8}{*}{Specialized GNN} & GAS & 78.22 & 37.24 & 65.07 & 90.02 & 66.31 & 76.20 & +29.07 \\
+  & DCI & 78.54 & 40.41 & 65.93 & 91.76 & 71.56 & 79.01 & +31.15 \\
+  & PC-GNN & 79.67 & 43.71 & 67.43 & 88.55 & 58.46 & 75.00 & +14.75 \\
+  & GATSep & 83.98 & 53.88 & 71.03 & \textbf{92.83} & \textbf{75.52} & \textbf{81.46} & +21.64 \\
+  & BernNet & 83.04 & 50.17 & 69.97 & 89.99 & 64.80 & 76.02 & +14.62 \\
+  & AMNet & 82.51 & 48.86 & 69.39 & 90.36 & 66.03 & 76.64 & +17.17 \\
+  & BWGNN & 84.60 & 54.49 & 71.84 & 90.79 & 69.02 & 77.23 & +14.53 \\
+  & GHRN & \textbf{85.23} & \textbf{56.40} & \textbf{72.48} & 90.68 & 68.82 & 77.10 & +12.42 \\
+\midrule
+ \multirow{3}{*}{Heterogeneous} & R-GCN & 87.97 & 58.16 & 74.24 & \textbf{95.37} & \textbf{82.01} & \textbf{84.95} & +23.85 \\
+  & HGT$^{\ddagger}$ & -- & -- & -- & -- & -- & -- & -- \\
+  & CARE-GNN$^{\dagger}$ & \textbf{88.64} & \textbf{63.09} & \textbf{76.34} & 87.28 & 52.57 & 73.10 & -10.52 \\
+\bottomrule
+\end{tabular}
+\end{table}

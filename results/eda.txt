@@ -1,0 +1,152 @@
+
+### n
+67395
+
+### by_dom
+{'hotel': 5854, 'restaurant': 61541}
+
+### fake_by_dom
+{'hotel': {'sum': 778, 'mean': 0.1329}, 'restaurant': {'sum': 8141, 'mean': 0.1323}}
+
+### fake_all
+0.13233919430224794
+
+### n_rev
+38063
+
+### n_prod
+201
+
+### prod_by_dom
+{'hotel': 72, 'restaurant': 129}
+
+### rev_by_dom
+{'hotel': 5026, 'restaurant': 33964}
+
+### date_rng
+(datetime.date(2004, 10, 12), datetime.date(2012, 10, 8))
+
+### dup_id
+0
+
+### dup_text
+26
+
+### dup_text_fake
+0.5555555555555556
+
+### empty
+0
+
+### na
+0
+
+### cross_dom_reviewers
+927
+
+### short_id
+16531
+
+### rating_mean
+{'hotel': {'Fake (Y)': 3.24, 'Genuine (N)': 3.56}, 'restaurant': {'Fake (Y)': 3.86, 'Genuine (N)': 3.99}}
+
+### rating_pct
+{('hotel', 'Fake (Y)'): {1: 22.6, 2: 13.9, 3: 10.2, 4: 23.4, 5: 29.9}, ('hotel', 'Genuine (N)'): {1: 7.6, 2: 11.6, 3: 19.9, 4: 39.1, 5: 21.8}, ('restaurant', 'Fake (Y)'): {1: 11.9, 2: 7.5, 3: 8.6, 4: 26.8, 5: 45.1}, ('restaurant', 'Genuine (N)'): {1: 3.7, 2: 6.9, 3: 13.8, 4: 37.4, 5: 38.2}}
+
+### len
+{'hotel': {'Fake (Y)': 99.0, 'Genuine (N)': 128.0}, 'restaurant': {'Fake (Y)': 70.0, 'Genuine (N)': 110.0}}
+
+### len_mean
+{'Fake (Y)': {'mean': 102.4, 'median': 72.0}, 'Genuine (N)': {'mean': 144.5, 'median': 112.0}}
+
+### year_tab
+          n  fake_pct
+year                 
+2004      6       0.0
+2005    327       8.0
+2006   1347       8.4
+2007   3731       8.5
+2008   6992      11.6
+2009  10582      14.0
+2010  15443      14.8
+2011  17389      13.4
+2012  11578      13.4
+
+### single_rev_share
+0.7055408139137745
+
+### multi_n
+11208
+
+### multi_pure
+0.9879550321199143
+
+### multi_mixed
+135
+
+### fake_by_rn
+{1: 25.3, 2: 11.5, 3: 6.4, 4: 3.4, 5: 2.6, 6: 2.2, 7: 2.0, 8: 0.6, 9: 1.4, 10: 0.5}
+
+### max_reviews
+57
+
+### pp
+            count   mean    std  min    25%    50%    75%     max
+domain                                                           
+hotel        72.0   81.3   71.9  5.0   34.8   60.0  105.0   369.0
+restaurant  129.0  477.1  375.2  1.0  271.0  450.0  667.0  2159.0
+
+### pp_fr
+            count   mean    std  min    25%    50%    75%    max
+domain                                                          
+hotel        72.0  0.198  0.186  0.0  0.098  0.132  0.213  1.000
+restaurant  129.0  0.112  0.078  0.0  0.086  0.124  0.154  0.471
+
+### pp_corr
+            n     fr  rating
+n       1.000  0.171   0.067
+fr      0.171  1.000  -0.304
+rating  0.067 -0.304   1.000
+
+### cnt
+                c6                c7                c8           
+              mean <lambda_0>   mean <lambda_0>   mean <lambda_0>
+label_name                                                       
+Fake (Y)     0.000      0.000  0.000      0.000  0.000      0.000
+Genuine (N)  0.521      0.226  0.609      0.299  0.962      0.429
+
+### style
+             n_excl  caps_ratio  first_person  rating_dev  extreme
+label_name                                                        
+Fake (Y)     1.4202      0.0310        0.0518      1.0687   0.5667
+Genuine (N)  1.3441      0.0286        0.0527      0.8003   0.4077
+
+### corr_fake
+r_products      -0.299
+r_n             -0.299
+c8              -0.292
+c7              -0.228
+c6              -0.192
+n_words         -0.156
+r_max_per_day   -0.124
+extreme          0.109
+rating_dev       0.106
+first_person    -0.014
+caps_ratio       0.010
+n_excl           0.004
+rating           0.001
+Name: is_fake, dtype: float64
+
+### lo_fake
+['unprofessional', 'wontons', 'payment', 'romanian', 'mastros', 'police', 'rudely', 'stolen', 'witnessed', 'refund', 'bucharest', 'thier', 'dan', 'loyal', 'plaza']
+
+### lo_gen
+['publican', 'rinds', 'pancetta', 'chunky', 'sel', 'hubs', 'antelope', 'quest', 'partake', "bf's", 'farfalle', 'shallots', 'hams', 'fleur', 'jicama']
+
+### burst
+                   mean   size
+r_max_per_day                 
+1              0.157880  49430
+2              0.062888  13198
+3              0.050276   3083
+4              0.077197   1684

@@ -6,4 +6,8 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 results/run_log.txt
-# splits/, results/runs.csv, results/*.md and figures/ ARE committed
+.venv-gpu/
+GADBench/
+data/benchmark/YelpChi.mat
+data/benchmark/*.zip
+# results/ and figures/ ARE committed

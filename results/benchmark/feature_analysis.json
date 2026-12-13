@@ -1,0 +1,291 @@
+{
+ "families": {
+  "Review text / linguistic": 18,
+  "Sentiment (VADER)": 5,
+  "Review behaviour (rating, time, rank)": 20,
+  "Content similarity / duplicates": 5,
+  "Reviewer-level aggregates": 20,
+  "Product-level aggregates": 16,
+  "TF-IDF + SVD text embedding": 64
+ },
+ "n_new": 148,
+ "single_auc_top": [
+  [
+   "u_span_days",
+   "Reviewer-level aggregates",
+   0.6998,
+   "-"
+  ],
+  [
+   "u_n_reviews",
+   "Reviewer-level aggregates",
+   0.697,
+   "-"
+  ],
+  [
+   "u_n_products",
+   "Reviewer-level aggregates",
+   0.697,
+   "-"
+  ],
+  [
+   "u_max_sim",
+   "Reviewer-level aggregates",
+   0.6912,
+   "-"
+  ],
+  [
+   "d_user_max_sim",
+   "Content similarity / duplicates",
+   0.6863,
+   "-"
+  ],
+  [
+   "d_user_mean_sim",
+   "Content similarity / duplicates",
+   0.6756,
+   "-"
+  ],
+  [
+   "u_rating_entropy",
+   "Reviewer-level aggregates",
+   0.6677,
+   "-"
+  ],
+  [
+   "u_single",
+   "Reviewer-level aggregates",
+   0.6641,
+   "+"
+  ],
+  [
+   "u_std_rating",
+   "Reviewer-level aggregates",
+   0.6533,
+   "-"
+  ],
+  [
+   "b_days_since_user_first",
+   "Review behaviour (rating, time, rank)",
+   0.6448,
+   "-"
+  ],
+  [
+   "b_rank_user",
+   "Review behaviour (rating, time, rank)",
+   0.6418,
+   "+"
+  ],
+  [
+   "u_avg_len",
+   "Reviewer-level aggregates",
+   0.6093,
+   "-"
+  ],
+  [
+   "e_svd4",
+   "TF-IDF + SVD text embedding",
+   0.6062,
+   "+"
+  ],
+  [
+   "t_len_chars",
+   "Review text / linguistic",
+   0.6017,
+   "-"
+  ],
+  [
+   "t_len_words",
+   "Review text / linguistic",
+   0.5992,
+   "-"
+  ]
+ ],
+ "ablation": [
+  {
+   "setting": "Original 32 features",
+   "AUC-ROC": 96.4,
+   "AP": 86.9,
+   "Macro-F1": 87.17
+  },
+  {
+   "setting": "Original + Review text / linguistic",
+   "AUC-ROC": 95.76,
+   "AP": 84.99,
+   "Macro-F1": 86.21
+  },
+  {
+   "setting": "Original + Sentiment (VADER)",
+   "AUC-ROC": 96.07,
+   "AP": 85.74,
+   "Macro-F1": 86.38
+  },
+  {
+   "setting": "Original + Review behaviour (rating, time, rank)",
+   "AUC-ROC": 97.1,
+   "AP": 89.12,
+   "Macro-F1": 88.77
+  },
+  {
+   "setting": "Original + Content similarity / duplicates",
+   "AUC-ROC": 96.25,
+   "AP": 86.01,
+   "Macro-F1": 86.73
+  },
+  {
+   "setting": "Original + Reviewer-level aggregates",
+   "AUC-ROC": 97.18,
+   "AP": 88.48,
+   "Macro-F1": 88.29
+  },
+  {
+   "setting": "Original + Product-level aggregates",
+   "AUC-ROC": 98.39,
+   "AP": 94.64,
+   "Macro-F1": 93.0
+  },
+  {
+   "setting": "Original + TF-IDF + SVD text embedding",
+   "AUC-ROC": 95.27,
+   "AP": 83.07,
+   "Macro-F1": 85.59
+  },
+  {
+   "setting": "Engineered features only (no original)",
+   "AUC-ROC": 87.73,
+   "AP": 53.89,
+   "Macro-F1": 71.76
+  },
+  {
+   "setting": "All minus Review text / linguistic",
+   "AUC-ROC": 97.62,
+   "AP": 91.12,
+   "Macro-F1": 90.08
+  },
+  {
+   "setting": "All minus Sentiment (VADER)",
+   "AUC-ROC": 97.61,
+   "AP": 91.24,
+   "Macro-F1": 90.35
+  },
+  {
+   "setting": "All minus Review behaviour (rating, time, rank)",
+   "AUC-ROC": 97.64,
+   "AP": 91.32,
+   "Macro-F1": 90.49
+  },
+  {
+   "setting": "All minus Content similarity / duplicates",
+   "AUC-ROC": 97.63,
+   "AP": 91.31,
+   "Macro-F1": 90.09
+  },
+  {
+   "setting": "All minus Reviewer-level aggregates",
+   "AUC-ROC": 97.42,
+   "AP": 90.75,
+   "Macro-F1": 89.89
+  },
+  {
+   "setting": "All minus Product-level aggregates",
+   "AUC-ROC": 96.28,
+   "AP": 85.41,
+   "Macro-F1": 86.4
+  },
+  {
+   "setting": "All minus TF-IDF + SVD text embedding",
+   "AUC-ROC": 98.12,
+   "AP": 93.31,
+   "Macro-F1": 91.9
+  },
+  {
+   "setting": "All 180 features",
+   "AUC-ROC": 97.63,
+   "AP": 91.29,
+   "Macro-F1": 90.22
+  }
+ ],
+ "gain_top": [
+  [
+   "b_is_hotel",
+   11.72
+  ],
+  [
+   "u_hotel_ratio",
+   11.43
+  ],
+  [
+   "u_span_days",
+   5.88
+  ],
+  [
+   "orig_f22",
+   2.52
+  ],
+  [
+   "u_max_sim",
+   2.25
+  ],
+  [
+   "p_std_rating",
+   2.03
+  ],
+  [
+   "b_rating",
+   1.92
+  ],
+  [
+   "u_n_reviews",
+   1.88
+  ],
+  [
+   "orig_f5",
+   1.69
+  ],
+  [
+   "orig_f3",
+   1.53
+  ],
+  [
+   "orig_f20",
+   1.44
+  ],
+  [
+   "p_n_reviews",
+   1.32
+  ],
+  [
+   "orig_f15",
+   1.31
+  ],
+  [
+   "orig_f18",
+   1.25
+  ],
+  [
+   "orig_f19",
+   1.1
+  ],
+  [
+   "p_avg_rank",
+   1.04
+  ],
+  [
+   "orig_f16",
+   1.0
+  ],
+  [
+   "orig_f21",
+   0.94
+  ],
+  [
+   "b_pos",
+   0.94
+  ],
+  [
+   "u_extreme_ratio",
+   0.81
+  ]
+ ],
+ "gain_share_new": 78.2
+}

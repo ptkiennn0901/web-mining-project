@@ -1,7 +1,30 @@
-pandas
+# One environment for the whole repo: data loading and EDA (src/), the final pipeline (benchmark/) and tests.
+# Versions pinned to the run that produced results/benchmark/. scikit-learn matters: another version breaks
+# ties at the TF-IDF max_features cut differently and shifts the d_* similarity features slightly.
+# torch 2.4.0 cu124, DGL 2.4.0 and GADBench @ f9aa021 are installed by benchmark/setup_env.sh (Linux, Python 3.11).
+numpy==1.26.4; python_version < "3.13"
+numpy>=1.26; python_version >= "3.13"   # no numpy 1.26 wheels for Python 3.13
+scipy==1.17.1
+pandas==3.0.6
 pyarrow
-numpy
-scikit-learn
-xgboost
+scikit-learn==1.9.1
+xgboost==3.2.0
 matplotlib
 pyyaml
+vaderSentiment==3.3.2
+pytest
+
+# GADBench dependencies (baselines and graph training only)
+torchdata==0.8.0; python_version < "3.13"   # GPU env only (Python 3.11); no 3.13 wheels
+packaging
+networkx
+psutil
+requests
+tqdm
+pydantic
+pyod
+sympy
+catboost
+bidict
+openpyxl
+lightgbm

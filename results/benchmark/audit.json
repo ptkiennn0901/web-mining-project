@@ -1,0 +1,44 @@
+{
+ "nodes": 45954,
+ "fake": 6677,
+ "graph": {
+  "net_rur": {
+   "edges_undirected": 49315,
+   "mean_degree": 2.1,
+   "fake_share_of_fake_neighbours": 0.909
+  },
+  "net_rtr": {
+   "edges_undirected": 573616,
+   "mean_degree": 25.0,
+   "fake_share_of_fake_neighbours": 0.176
+  },
+  "net_rsr": {
+   "edges_undirected": 3402743,
+   "mean_degree": 148.1,
+   "fake_share_of_fake_neighbours": 0.186
+  },
+  "union_edges_undirected": 3846979
+ },
+ "votes": {
+  "filtered_with_vote": 0,
+  "filtered": 8919,
+  "genuine_with_vote": 29200,
+  "genuine": 58476
+ },
+ "mapping": {
+  "match_type": {
+   "exact": 44124,
+   "aligned": 1830
+  },
+  "label_disagreements": 1820,
+  "disagreements_by_match_type": {
+   "aligned": 1820
+  },
+  "hotel_nodes": 5316,
+  "hotel_nodes_label1": 0,
+  "hotel_raw_filtered": 707,
+  "restaurant_raw_Y_mat_0": 183,
+  "restaurant_raw_N_mat_1": 930
+ },
+ "domain_auc_from_original_features": 0.9997
+}

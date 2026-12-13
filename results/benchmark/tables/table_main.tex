@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3.4pt}
+\caption{Proposed models against the strongest baselines (\%, mean $\pm$ standard deviation over 10 runs;
+$^{*}$5 runs; CARE-GNN: 1 run). Bold: best overall; underlined: best baseline.}
+\label{tab:main}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Original features (32)} & \multicolumn{3}{c}{Engineered features (93)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Model & AUC-ROC & AP & Macro-F1 & AUC-ROC & AP & Macro-F1 \\
+\midrule
+XGBoost & 95.24\pmsd{0.00} & 82.66\pmsd{0.00} & 85.49\pmsd{0.00} & 97.76\pmsd{0.00} & 91.63\pmsd{0.00} & 90.47\pmsd{0.00} \\
+NA & 94.03\pmsd{0.00} & 76.21\pmsd{0.00} & 83.86\pmsd{0.00} & 96.97\pmsd{0.00} & 86.85\pmsd{0.00} & 89.12\pmsd{0.00} \\
+XGBGraph & \underline{96.12}\pmsd{0.14} & \underline{86.77}\pmsd{0.36} & \underline{87.42}\pmsd{0.22} & \underline{98.37}\pmsd{0.07} & \underline{94.21}\pmsd{0.28} & \underline{92.59}\pmsd{0.34} \\
+R-GCN & 87.97\pmsd{0.67} & 58.16\pmsd{1.83} & 74.24\pmsd{0.79} & 95.37\pmsd{0.31} & 82.01\pmsd{1.43} & 84.95\pmsd{0.91} \\
+CARE-GNN & 88.64 & 63.09 & 76.34 & 87.28 & 52.57 & 73.10 \\
+\midrule
+RLA-GNN-noLabel$^{*}$ & 96.33\pmsd{0.09} & 85.89\pmsd{1.29} & 87.49\pmsd{0.45} & 99.03\pmsd{0.07} & 96.43\pmsd{0.43} & 95.20\pmsd{0.28} \\
+RLA-GNN & 96.92\pmsd{0.20} & 88.94\pmsd{0.63} & 88.43\pmsd{0.45} & 99.28\pmsd{0.09} & 97.51\pmsd{0.23} & 95.92\pmsd{0.28} \\
+RLA-XGB & 98.49\pmsd{0.02} & 93.63\pmsd{0.10} & 91.48\pmsd{0.11} & 99.39\pmsd{0.01} & 97.86\pmsd{0.05} & 96.00\pmsd{0.12} \\
+RLA-Ens & \textbf{98.54}\pmsd{0.04} & \textbf{93.91}\pmsd{0.24} & \textbf{91.90}\pmsd{0.36} & \textbf{99.46}\pmsd{0.02} & \textbf{98.18}\pmsd{0.07} & \textbf{96.55}\pmsd{0.13} \\
+\bottomrule
+\end{tabular}
+\end{table}

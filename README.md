@@ -1,170 +1,139 @@
 # Detecting Fake Reviews by Combining Text, Behavior and Graph Signals
 
 IT4868E Web Mining — capstone, **Method** project, **Group 07**.
-Checkpoint report: [`report/Group07_ProgressReport.pdf`](report/Group07_ProgressReport.pdf).
 
-**Task.** One review is one example. `label = 1` if Yelp's filter flagged it.
-Inputs: text, reviewer ID, product ID, star, date. The `useful`, `funny`,
-`cool` votes are **never** inputs — they leak the label (see below).
+**Task.** Review-level binary classification on YelpChi (67,395 Chicago hotel and restaurant
+reviews; `label = 1` if Yelp's filter flagged the review). Each review is a node of a graph with
+three relations: same reviewer (R-U-R), same product and month (R-T-R), same product and star
+rating (R-S-R). The `useful`, `funny`, `cool` votes are **never** inputs: they leak the label.
 
-## Two graphs, two sets of numbers — read this first
+## Final results
 
-The checkpoint report and this pipeline work on **different graphs**, and their
-numbers must not be put in one table:
+All final experiments run on the standard YelpChi benchmark graph (CARE-GNN's `YelpChi.mat`:
+45,954 reviews, 14.5% fake), with GADBench's protocol: official seed-717 70/10/20 split, 10 runs
+(seeds 3407, 3417, ...), model selection on validation AP, Macro-F1 at the threshold picked on
+validation. Test set, %, mean ± std:
 
-| | report section 3 (`results/gadbench_yelpchi.md`) | this pipeline (`results/summary.md`) |
-|---|---|---|
-| Graph | 45,954 reviews, 14.5% filtered — products with >800 reviews removed, per Dou et al. (2020) | all 67,395 reviews, 13.2% filtered |
-| Features | 32 handcrafted, each mapped to its empirical-CDF score | 19 behavior + 11 text stats + TF-IDF |
-| Split | one fixed review-level 70/10/20, 10 seeds | **user-disjoint** 60/20/20 by reviewer, 5 seeds |
-| Built by | `notebooks/gadbench_yelpchi.ipynb` (GADBench, external) | `src/` + `scripts/` (this repo) |
+| Model | AUC-ROC (32) | AP (32) | Macro-F1 (32) | AUC-ROC (93) | AP (93) | Macro-F1 (93) |
+|---|---|---|---|---|---|---|
+| XGBoost | 95.24 ± 0.00 | 82.66 ± 0.00 | 85.49 ± 0.00 | 97.76 ± 0.00 | 91.63 ± 0.00 | 90.47 ± 0.00 |
+| XGBGraph (best baseline) | 96.12 ± 0.14 | 86.77 ± 0.36 | 87.42 ± 0.22 | 98.37 ± 0.07 | 94.21 ± 0.28 | 92.59 ± 0.34 |
+| R-GCN (best GNN baseline, 10 runs) | 87.97 ± 0.67 | 58.16 ± 1.83 | 74.24 ± 0.79 | 95.37 ± 0.31 | 82.01 ± 1.43 | 84.95 ± 0.91 |
+| **RLA-GNN** (ours) | 96.92 ± 0.20 | 88.94 ± 0.63 | 88.43 ± 0.45 | 99.28 ± 0.09 | 97.51 ± 0.23 | 95.92 ± 0.28 |
+| **RLA-XGB** (ours) | 98.49 ± 0.02 | 93.63 ± 0.10 | 91.48 ± 0.11 | 99.39 ± 0.01 | 97.86 ± 0.05 | 96.00 ± 0.12 |
+| **RLA-Ens** (ours) | **98.54 ± 0.04** | **93.91 ± 0.24** | **91.90 ± 0.36** | **99.46 ± 0.02** | **98.18 ± 0.07** | **96.55 ± 0.13** |
 
-The report's experimental table is the benchmark of 22 published models on the first
-graph. The experiments in `results/summary.md` and `docs/experiments.md` are this
-repo's own pipeline on the second; they are not in the checkpoint report, and the
-user-disjoint comparison the report defers to the final report is what connects them.
+(32) = the 32 original features of `YelpChi.mat`; (93) = 32 original + 61 engineered features.
+All 28 baselines: [`results/benchmark/summary.md`](results/benchmark/summary.md).
 
-**`src/` does not build the 45,954-review graph.** It applies no >800-review filter and
-no eCDF transform; the notebook gets that graph from the GADBench authors' preprocessed
-file or rebuilds it from `YelpChi.mat`. If the final report needs the two settings on
-one graph, that preprocessing has to be added to `src/` first.
+- **Feature engineering** (148 candidates, 61 kept) raises the AP of 26 of the 27 baselines run on both
+  feature sets; XGBGraph goes from 86.77 to 94.21.
+- **RLA-GNN** keeps the three relations as separate channels, gates each relation per node, keeps
+  an ego term and jumping knowledge, and feeds 15 statistics of the neighbors' **training** labels to
+  the classifier head (never message-passed; self-loops removed, so no review sees its own label).
+- **RLA-XGB** gives XGBoost the same relation-wise inputs: X, per-relation 1- and 2-hop means, and the
+  15 label features (666 columns with the 93 features).
+- **RLA-Ens** rank-averages RLA-GNN and RLA-XGB with one weight chosen on a 0.1 grid by validation AP
+  (mean weight on RLA-GNN: 0.07 with the original features, 0.11 with the engineered ones).
 
-## Quick start
+## Repository layout
+
+| Path | What |
+|---|---|
+| `benchmark/` | **Final pipeline** (every experiment of the final report) |
+| `benchmark/common.py` | paths, the seed-717 split, feature sets `orig` / `fe` / `sel` |
+| `benchmark/download.py` | fetches and checks `YelpChi.mat` → `data/benchmark/` |
+| `benchmark/audit.py` | benchmark-graph table and data audit (votes, node mapping, hotel labels) → `results/benchmark/audit.json` |
+| `benchmark/fe.py` | 148 engineered features from `reviews.parquet`, mapped to graph nodes → `data/benchmark/features_fe.npz` |
+| `benchmark/prepare_graphs.py` | patches GADBench and builds its graphs for the three feature sets |
+| `benchmark/run_baselines.py` | GADBench baselines, 10 runs → `results/benchmark/trials_baselines_*.csv` |
+| `benchmark/rla_models.py` | RLA-GNN, RLA-GNN-noLabel, RLA-XGB, RLA-Ens → `trials_new_*.csv`, per-seed scores in `preds/` |
+| `benchmark/ablate.py` | architecture ablation of RLA-GNN, relation gates → `ablation_sel.csv`, `gates_sel.json` |
+| `benchmark/feature_analysis.py` | feature families, single-feature AUC, XGBoost gain, family ablation |
+| `benchmark/analysis/` | tables (LaTeX + markdown), figures, subgroup / top-k / error analysis, hotel check |
+| `benchmark/scripts/run_all.sh` | the whole final pipeline in order |
+| `src/download.py`, `src/load_data.py` | fetch the 4 raw YelpChi files → `data/processed/reviews.parquet` (its `row_id` is what the node mapping points to) |
+| `src/eda.py` | EDA of the raw corpus → `figures/eda/`, `results/eda.txt` |
+| `tests/` | `test_data.py` (raw corpus, vote leak), `test_benchmark.py` (final pipeline) |
+| `docs/experiments.md` | input → model → output of every experiment |
+
+`data/benchmark/features_fe.npz` (the exact features behind every result) and
+`data/benchmark/yelpchi_node_to_merged_row.csv` (node → `row_id` of `reviews.parquet`) are committed;
+`YelpChi.mat` (200 MB) is downloaded.
+
+## Reproduce
+
+**Tables, figures and analyses from the committed results** (CPU, a few minutes):
 
 ```bash
 pip install -r requirements.txt
+python src/download.py && python src/load_data.py && python src/eda.py
+python benchmark/download.py && python benchmark/audit.py
+cd benchmark/analysis && for s in tables ablation_table fig_architecture fig_importance subgroup topk_errors hotel_check; do python $s.py; done
 ```
 
-```bash
-python src/download.py
-```
+**Everything, including training** (Linux, one CUDA GPU; the report's runs used 16 GB):
 
 ```bash
-python src/load_data.py && python src/splits.py
+bash benchmark/setup_env.sh            # Python 3.11, torch 2.4 cu124, DGL 2.4, GADBench @ f9aa021, pinned versions
+CUDA_VISIBLE_DEVICES=0 bash benchmark/scripts/run_all.sh
 ```
 
-```bash
-python src/features/behavior.py && python src/features/text.py && python src/graph/build_edges.py
-```
+Single steps, e.g. the proposed models on the engineered features:
 
 ```bash
-python src/eda.py
+cd benchmark && python rla_models.py sel RLA-XGB RLA-GNN RLA-Ens
 ```
 
-```bash
-python scripts/run_baselines.py --seeds 42 43 44 45 46 && python scripts/summarize.py
-```
+`rla_models.py` reuses saved per-seed scores in `results/benchmark/preds/`; delete them to retrain.
+Everything computed from saved scores (all RLA rows, ensemble weights, error profiles) reproduces exactly.
+The XGBoost reference rows of `subgroup.py`, `topk_errors.py` and `hotel_check.py` are retrained on CPU,
+and their AP moves by up to about 0.6 points between machines; the committed `subgroup.csv`, `topk.csv`
+and figures are the ones from the run the report was written from.
+`fe.py` reproduces the committed features exactly only with scikit-learn 1.9.1 (pinned in
+`requirements.txt`): other versions break ties at the TF-IDF vocabulary cut differently and
+shift the similarity (`d_*`) features slightly.
 
 ```bash
 python -m pytest tests/ -q
 ```
 
-A single-seed smoke run, if you just want numbers quickly:
+## Results files (`results/benchmark/`)
 
-```bash
-python scripts/run_baselines.py --seeds 42 --only E2-TREE Leak-1 Leak-2
-```
+| File | Contents |
+|---|---|
+| `summary.md` | every model, both feature sets, mean ± std |
+| `trials_baselines_{orig,sel,fe}.csv`, `summary_baselines_*.csv` | one row per baseline run; `fe` = the 180-feature set, 6 models |
+| `trials_new_{orig,sel}.csv` | one row per run of the proposed models |
+| `preds/{orig,sel}_{model}_{seed}.npy` | scores of RLA-GNN, RLA-GNN-noLabel, RLA-XGB, RLA-Ens for all 45,954 nodes |
+| `ablation_sel.csv`, `gates_sel.json` | ablation (3 runs per variant) and relation gates of the full model |
+| `feature_analysis.json` | feature families, single-feature AUC, gain importance, family ablation |
+| `subgroup.csv`, `topk.csv` | AP by reviewer activity; precision/recall in the top-k |
+| `audit.json` | graph statistics and data-audit counts |
+| `tables/` | LaTeX tables generated from the CSVs |
+| `logs/` | per-baseline training logs; `failures_*.json`: models that crashed (HGT: out of GPU memory) |
 
-## What the pipeline produces
+## Data facts the design rests on
 
-| Artifact | Built by | Contents |
-|---|---|---|
-| `data/processed/reviews.parquet` | `src/load_data.py` | 67,395 reviews, one row per review, `row_id` 0..67394 |
-| `splits/*.json` | `src/splits.py` | `row_id` lists per split, committed; nobody re-splits in a notebook |
-| `data/processed/behavior.parquet` | `src/features/behavior.py` | 19 behavior features |
-| `data/processed/text_stats.parquet` | `src/features/text.py` | 11 style features |
-| `data/processed/edges.npz` | `src/graph/build_edges.py` | R-U-R / R-T-R / R-S-R edge lists |
-| `results/eda_report.md` + `figures/*.png` | `src/eda.py` | every EDA number in report section 2.2, three figures |
-| `results/runs.csv` | `scripts/run_baselines.py` | one row per (run, seed) |
-| `results/summary.md` | `scripts/summarize.py` | this pipeline's results table, mean ± std, hypothesis read-out |
-| `results/gadbench_yelpchi.md` | `notebooks/gadbench_yelpchi.ipynb` | the report's Table 4 — 22 published models on the 45,954-review graph |
-| `docs/experiments.md` | — | this pipeline's own experiments: input → initialisation → output |
+- 67,395 reviews · 8,919 filtered (13.2%) · 38,063 reviewers · 201 products (72 hotels, 129 restaurants),
+  Oct 2004 – Oct 2012. 76.0% of filtered reviews come from single-review accounts.
+- **Votes leak the label**: 0 of 8,919 filtered reviews have a vote, against 29,200 of 58,476 genuine ones.
+  No feature uses them; `tests/` assert it.
+- **Benchmark graph**: R-U-R 49,315 / R-T-R 573,616 / R-S-R 3,402,743 edges. Among a fake review's
+  neighbors, 90.9% are fake on R-U-R but only 17.6% / 18.6% on R-T-R / R-S-R, so merging the relations
+  dilutes the informative one.
+- **Hotel labels**: all 5,316 hotel nodes of `YelpChi.mat` have label 0 (707 of them are filtered in the
+  raw data). `.mat` and raw labels disagree on 1,820 nodes, all among the 1,830 nodes aligned to raw
+  rows by nearest match rather than exactly. Labels always come from `YelpChi.mat`.
 
-## Verified data facts
+## Leakage safeguards
 
-All reproduced by `pytest` and `src/eda.py`:
-
-- 67,395 reviews · 8,919 fake (13.2%) · 38,063 reviewers · 201 products
-  (72 hotels / 5,854 reviews, 129 restaurants / 61,541 reviews) · Oct 2004 – Oct 2012.
-- Every meta line has exactly 9 fields and every review file line parses; text
-  and meta are aligned by line number, so blank lines are **not** dropped.
-- Edge counts: R-U-R 110,112 · R-T-R 466,352 · R-S-R 8,166,840.
-
-## The two leaks, and what we do about them
-
-1. **Votes leak the label.** 0 of 8,919 flagged reviews carry any
-   useful/funny/cool vote, against 49.9% of genuine reviews. Dropping them is
-   enforced by an assert inside every feature builder, and `Leak-1` measures
-   what including them would buy.
-2. **Labels are nearly per-reviewer.** Only 135 of 38,063 reviewers carry both
-   labels, and two reviews by the same reviewer share a label 99.7% of the
-   time. A random split therefore lets reviewer features carry the label from
-   train to test. The main split is **user-disjoint** (60/20/20 by reviewer);
-   `Leak-2` measures the inflation a random split gives.
-
-## Splits
-
-| Split | Design | Sizes (train/val/test) | Used for |
-|---|---|---|---|
-| `user_disjoint` | 60/20/20 by **reviewer**, stratified on whether the reviewer ever wrote a fake | 40,258 / 13,667 / 13,470 | main result |
-| `random` | 40/20/40 by review, as in the papers | 26,958 / 13,479 / 26,958 | H3 comparison |
-| `time` | train ≤ 2010, test ≥ 2011 | 32,663 / 5,765 / 28,967 | robustness |
-| `domain` | restaurants → hotels, hotel reviewers seen in training removed | 52,309 / 9,232 / 4,506 | RQ4 early check |
-
-Seeds 42–46 of the user-disjoint split are committed as
-`splits/user_disjoint_seed4*.json`.
-
-## Metrics
-
-AUC-ROC, average precision, macro-F1 (threshold tuned on **validation**), and
-precision@top-1%. Not accuracy — predicting all-genuine already scores ~86.8%.
-Every metric is also reported separately for one-review and repeat reviewers,
-because 76% of fakes come from one-review accounts.
-
-## Notes on the implementation
-
-- Seed 42 everywhere; `--seeds` controls the repeats.
-- TF-IDF, the scaler and the F1 threshold are fitted on the **train split
-  only**. For the stacked run E4 the train-split text score is
-  **out-of-fold** (5-fold, vectorizers refitted per fold), so the tree never
-  sees a text score fitted on its own label.
-- The tree model is XGBoost (3.4.1) when it is installed, otherwise
-  scikit-learn's `HistGradientBoostingClassifier`. `scripts/summarize.py`
-  prints which one produced the numbers, so the table never claims XGBoost
-  when it did not run. The two agree closely (0.787 vs 0.784 AUC on E2).
-- TF-IDF scores are cached per (split, seed) under
-  `data/processed/text_cache/`, keyed to a fingerprint of the split file.
-  E1a and E4 fit the identical text model and E4's out-of-fold pass is five
-  more fits, so a re-run that only changes the tree takes about a minute
-  instead of half an hour. Editing a split file invalidates the cache.
-
-## The report's benchmark (section 3)
-
-`notebooks/gadbench_yelpchi.ipynb` runs the official GADBench code (NeurIPS 2023,
-commit `f9aa021`). It builds its own Python 3.11 environment with `uv` because DGL has
-no 3.13 wheels, so **it needs nothing from `requirements.txt`** and nothing in `src/`
-imports torch or dgl. Run it on Kaggle (GPU T4, Internet on) or Colab.
-
-Headline, from `results/gadbench_yelpchi.md`: **XGBoost (0.811 AUC / 0.545 AP) beats
-every one of the 22 models**, and no GNN comes within 0.064 AUC of it. GCN and SGC land
-near chance (0.555, 0.526) while GraphSAGE and GT do not (0.731, 0.742) — the two that
-collapse are the two that average a node together with its neighbors. That contrast is
-the stated motivation for ego separation and per-relation weights in the proposed
-method.
-
-The notebook is committed **with its outputs cleared**. A later re-run (27 Nov)
-produced different figures — GADBench's published ones rather than Table 4's — and has
-not been adopted, so its stale output was removed rather than shipped next to numbers
-it contradicts. Those figures are kept in the appendix of
-`results/gadbench_yelpchi.md`. Reconciling the two runs is a prerequisite for the final
-report.
-
-## Next steps (report section 4)
-
-Contextual text embeddings (DistilRoBERTa / RoBERTa) alongside TF-IDF and transfer to
-the Ott corpus · the remaining signal ablations (text+graph, behavior+graph, all three)
-under the user-disjoint split · the proposed relation-aware GNN with ego separation,
-per-relation weights and filtered product neighbors, compared against XGBoost as well
-as GHRN / BWGNN / GT · published fraud-GNN and unsupervised link-analysis methods under
-**both** the random and the user-disjoint split · the six benchmark models still
-unrun (PCGNN, RFGraph, XGBGraph, RGCN, HGT, CAREGNN).
+- Engineered features are unsupervised aggregates; the label and vote columns are dropped on load.
+- Label-aware features use training labels only, from adjacency matrices without self-loops, and enter
+  only at the classifier head. `tests/test_benchmark.py` checks that flipping every validation/test
+  label leaves them unchanged.
+- An earlier stacked variant (RLA-GNN-B, a GNN on top of cross-fitted XGBoost scores) was removed: its
+  label features were not recomputed per fold, so a held-out review's label could reach its training
+  neighbor. RLA-Ens averages the ranks of two independently trained models and has no such path.
+- The setting is transductive (as in GADBench): all nodes and their features are visible during
+  training; only training labels are used.
