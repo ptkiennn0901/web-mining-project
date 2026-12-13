@@ -1,296 +1,132 @@
-# Thí nghiệm của pipeline trong repo — luồng dữ liệu từ input đến output
+# Experiments of the final report — data flow from input to output
 
-Tài liệu mô tả từng thí nghiệm do `src/` + `scripts/` trong repo này chạy: cái
-gì đi vào, model khởi tạo thế nào, cái gì đi ra.
-
-Phạm vi: 8 thí nghiệm — E1a, E2, E3, E4, Leak-1, Leak-2, E2-time, E2-domain.
-Bảy cái chạy 5 seed (42–46); riêng E3 không có seed vì là phép tính xác định.
-
-> ### Những thí nghiệm này KHÔNG nằm trong báo cáo checkpoint
->
-> Bảng thí nghiệm duy nhất trong `report/Group07_ProgressReport.pdf` là **Table 4**:
-> benchmark 22 mô hình đã công bố, chạy trên đồ thị 45,954 review đã tiền xử lý
-> (xem `results/gadbench_yelpchi.md`). Đó là một **đồ thị khác**, **đặc trưng
-> khác** và **cách chia khác** so với mọi thứ bên dưới, nên **không đặt chung bảng
-> được**.
->
-> Phần bên dưới là pipeline riêng của nhóm trên toàn bộ 67,395 review với split
-> user-disjoint. Báo cáo có nhắc tới split user-disjoint, nhưng để dành cho báo
-> cáo cuối kỳ — chính phép so sánh đó là cầu nối giữa hai bộ số.
->
-> `results/runs.csv` còn chứa một số lần chạy khác ngoài phạm vi tài liệu này.
+This document describes the pipeline in `benchmark/`: what goes in, how each model is set up, and what
+comes out. Every number here is taken from `results/benchmark/` and matches the final report.
 
 ---
 
-## 1. Luồng chung — mọi thí nghiệm đều đi qua đây
+## 1. Overall flow
 
 ```
- 4 file .txt thô
-   data/raw/output_{meta,review}_yelp{Hotel,Res}Data_NRYRcleaned.txt
-         │
-         │  src/load_data.py   ── ghép meta + text theo SỐ DÒNG
-         ▼
- reviews.parquet                        67,395 dòng
-   row_id · date · review_id · user_id · product_id · label
-   star · text · domain · (useful, funny, cool ← không bao giờ dùng)
-         │
-         ├─► src/features/behavior.py  ──► behavior.parquet     19 cột
-         ├─► src/features/text.py      ──► text_stats.parquet   11 cột
-         ├─► src/features/text.py      ──► TF-IDF  (fit lúc chạy, không lưu)
-         └─► src/graph/build_edges.py  ──► edges.npz   8,743,304 cạnh
-         │
-         ▼
- splits/*.json      danh sách row_id cho train / val / test
-         │
-         ▼
- scripts/run_baselines.py     vòng lặp (seed × thí nghiệm)
-         │
-         ▼
- src/evaluate.py     ngưỡng chọn trên val → chấm trên test
-         │
-         ▼
- results/runs.csv  ──► scripts/summarize.py ──► results/summary.md
+ 4 raw .txt files ──► src/load_data.py ──► data/processed/reviews.parquet   (67,395 rows, row_id = file order)
+                                              │
+                                              ├─► src/eda.py ──► figures/eda/*.png, results/eda.txt
+                                              │
+ YelpChi.mat (benchmark/download.py)          │
+   45,954 nodes · 32 features · 3 relations   │
+   graph labels (always used)                 │
+         │                                    ▼
+         │      data/benchmark/yelpchi_node_to_merged_row.csv   node → row_id
+         │                                    │
+         │                         benchmark/fe.py  (148 features, no labels, no votes)
+         │                                    ▼
+         └──────────────► data/benchmark/features_fe.npz   X_orig 45,954×32 · X_new 45,954×148
+                                              │
+              ┌───────────────────────────────┼──────────────────────────────┐
+              ▼                               ▼                              ▼
+   prepare_graphs.py + run_baselines.py   rla_models.py               ablate.py, feature_analysis.py
+   (28 GADBench baselines)                (RLA-GNN / XGB / Ens)        analysis/*.py
+              │                               │                              │
+              └──────────────► results/benchmark/*.csv, preds/*.npy, tables/, figures/benchmark/
 ```
 
-**Bốn quy tắc áp dụng cho mọi thí nghiệm**
+**Common rules**
 
-1. `row_id` (0 … 67,394) là khóa duy nhất, thứ tự dòng không bao giờ đổi.
-2. TF-IDF, StandardScaler và ngưỡng **chỉ fit trên `train`**.
-3. Ngưỡng chọn trên `val` (quét 91 giá trị 0.05→0.95, lấy macro-F1 cao nhất).
-4. Mọi chỉ số báo cáo đo trên `test`, 5 seed (42–46).
+1. Official DGL split: seed-717 permutation, 70% train (32,167) / 20% test (9,192) / 10% validation (4,595).
+2. 10 runs with seeds 3407, 3417, …; the checkpoint is chosen by **validation AP**.
+3. Macro-F1: threshold optimized on validation, applied unchanged to test.
+4. Metrics: AUC-ROC, AP (main metric) and Macro-F1, all on test.
 
-**Đặc trưng behavior tính trên toàn bộ dataset**, không chỉ train — vì chúng
-chỉ dùng `date/user_id/product_id/star`, không đụng nhãn. Đây là thiết lập
-*transductive* đã khai báo. Ngoại lệ: với split `time` thì đây **là** rò rỉ
-thời gian (xem §5).
+## 2. Three feature sets
 
----
-
-## 2. Bốn cách chia dữ liệu
-
-| Split | Quy tắc | train / val / test | Dùng cho |
-|---|---|---|---|
-| `user_disjoint` | chia theo **người viết**, 60/20/20 | 40,258 / 13,667 / 13,470 | kết quả chính |
-| `random` | xáo đều review, 40/20/40 | 26,958 / 13,479 / 26,958 | đo mức rò rỉ |
-| `time` | train ≤2010, test ≥2011 | 32,663 / 5,765 / 28,967 | độ bền thời gian |
-| `domain` | train nhà hàng → test khách sạn | 52,309 / 9,232 / 4,506 | chuyển lĩnh vực |
-
----
-
-## 3. Thí nghiệm theo tín hiệu (cùng split `user_disjoint`)
-
-### E1a — Text
-
-```
-INPUT    cột `text` thô của các dòng train (40,258 chuỗi)
-
-KHỞI TẠO TfidfVectorizer(word)  ngram=(1,2)  min_df=3  max_features=200k
-                                sublinear_tf  strip_accents=unicode
-         TfidfVectorizer(char)  analyzer=char_wb  ngram=(3,5)  min_df=5
-                                max_features=200k  sublinear_tf
-         → hstack hai ma trận thưa
-         LogisticRegression(C=4, class_weight="balanced", max_iter=2000)
-
-QUY TRÌNH fit vectorizer + LR trên train
-         transform val/test bằng vectorizer ĐÃ fit (không fit lại)
-
-OUTPUT   P(fake) cho từng dòng val và test
-KẾT QUẢ  AUC 0.753 ± .004   AP 0.344 ± .005   macro-F1 0.636
-```
-
-### E2 — Behavior
-
-```
-INPUT    19 cột behavior.parquet
-         tầng review  : star, extreme, dev, abs_dev, rank_pct, prod_same_day
-         tầng người   : u_n, u_singleton, u_max_per_day, u_pos_ratio,
-                        u_neg_ratio, u_mean_abs_dev, u_extreme_ratio,
-                        u_active_days, u_mean_star, u_std_star
-         tầng quán    : p_mean_star, p_n, p_star_entropy
-
-KHỞI TẠO XGBClassifier(n_estimators=600, max_depth=6, learning_rate=0.05,
-                       subsample=0.8, colsample_bytree=0.8,
-                       scale_pos_weight = n_genuine/n_fake ≈ 6.5,
-                       eval_metric="aucpr")
-
-OUTPUT   P(fake)
-KẾT QUẢ  AUC 0.793 ± .006   AP 0.359 ± .013   macro-F1 0.629
-```
-
-> `scale_pos_weight` tính lại theo từng split, vì tỷ lệ fake mỗi phần khác nhau.
->
-> Hơn 70% độ quan trọng của model rơi vào nhóm đặc trưng **tầng người viết**;
-> riêng `u_active_days` và `u_n` chiếm 31.5%. Nói cách khác, E2 chủ yếu đang
-> chấm *người*, không phải *bài review*.
-
-### E3 — Graph *(không có mô hình nào)*
-
-Chạy bằng `scripts/analyze_graph.py`. Không có seed vì phép tính hoàn toàn
-xác định.
-
-```
-INPUT    edges.npz + nhãn của riêng các dòng train
-QUY TRÌNH với mỗi review test: tìm hàng xóm qua 3 quan hệ,
-         giữ lại hàng xóm NẰM TRONG TRAIN (tức là biết nhãn),
-         điểm = tỷ lệ fake trong số đó
-         (không có hàng xóm nào → gán tỷ lệ nền 0.132)
-OUTPUT   điểm số trong [0,1]
-KẾT QUẢ  AUC 0.629   AP 0.236
-```
-
-### E4 — Text + Behavior *(kết quả tốt nhất, hai tầng)*
-
-Thí nghiệm phức tạp nhất — **hai mô hình xếp tầng**.
-
-```
-TẦNG TRONG  TF-IDF + LogisticRegression (hệt E1a)  →  sinh 1 số: text_score
-
-   dòng TRAIN → out-of-fold, StratifiedKFold(5, shuffle, seed)
-                mỗi fold: fit trên 4 phần kia, chấm phần còn lại
-                ↳ LÝ DO: nếu fit trên cả train rồi chấm chính train,
-                  text_score đã "nhìn thấy nhãn của chính nó"; cây sẽ
-                  tin tuyệt đối vào cột đó và sập khi ra test.
-
-   dòng VAL/TEST → dùng LR fit trên TOÀN BỘ train
-
-TẦNG NGOÀI  XGBClassifier (cùng cấu hình E2)
-
-INPUT    19 behavior  +  11 text stats  +  1 text_score  =  31 cột
-OUTPUT   P(fake)
-KẾT QUẢ  AUC 0.838 ± .002   AP 0.442 ± .012   macro-F1 0.679
-```
-
-**Cache:** điểm TF-IDF lưu ở `data/processed/text_cache/`, khóa theo
-(split, seed) + vân tay của file split. Chạy lại mà chỉ đổi cây thì mất ~1
-phút thay vì ~30 phút.
-
----
-
-## 4. Hai thí nghiệm chẩn đoán rò rỉ
-
-Hai cái này **không phải ứng viên mô hình**. Chúng đo xem rò rỉ đáng giá bao nhiêu.
-
-### Leak-1 — thêm 3 cột vote
-
-```
-INPUT    19 behavior + useful + funny + cool  =  22 cột
-KHỞI TẠO XGBoost, y hệt E2
-KẾT QUẢ  AUC 0.891 ± .003   (E2: 0.793   →  +0.098)
-Ý NGHĨA  0/8,919 fake có vote, vì review bị lọc bị ẩn nên không ai bấm nút.
-         "Có vote" ≈ "không bị lọc" = chính cái nhãn.
-```
-
-### Leak-2 — đổi sang split `random`
-
-```
-INPUT    19 cột behavior (y hệt E2)
-KHÁC     chỉ đổi split: random thay vì user_disjoint
-KẾT QUẢ  AUC 0.806 ± .002   (E2: 0.793   →  +0.013)
-Ý NGHĨA  43.6% review test có cùng-reviewer nằm trong train; review cùng
-         người trùng nhãn 99.7% → model học thuộc người viết.
-```
-
----
-
-## 5. Hai thí nghiệm về độ bền (cùng model E2, đổi split)
-
-### E2-time
-
-```
-SPLIT    train ≤ 2010 (32,663)  →  test ≥ 2011 (28,967)
-KẾT QUẢ  AUC 0.730 ± .003   AP 0.264
-```
-
-> **CẢNH BÁO — rò rỉ thời gian.** Đặc trưng behavior tính trên toàn bộ dataset,
-> nên `u_n` và `u_active_days` của một review năm 2010 trong train **đã đếm cả
-> hoạt động năm 2012** của người đó. Con số 0.730 là **lạc quan**. Muốn sạch
-> phải tính lại đặc trưng chỉ trong cửa sổ train.
-
-### E2-domain
-
-```
-SPLIT    train nhà hàng (52,309)  →  test khách sạn (4,506)
-         đã loại mọi reviewer khách sạn từng viết review nhà hàng
-KẾT QUẢ  AUC 0.593 ± .007   AP 0.209
-```
-
-> **CẢNH BÁO — phụ thuộc model.** HistGradientBoosting cho 0.51, XGBoost cho
-> 0.59. Luôn ghi kèm tên model khi báo cáo số này.
-
----
-
-## 6. Chỉ số đầu ra — mỗi dòng `runs.csv` chứa gì
-
-```python
-evaluate(y_val, p_val, y_test, p_test, singleton_test)
-```
-
-| Cột | Cách tính |
-|---|---|
-| `auc` | ROC-AUC trên test |
-| `ap` | average precision — **chỉ số chính**, vì chỉ 13.2% là dương |
-| `macro_f1` | tại ngưỡng chọn trên val |
-| `p_at_1pct` | độ chính xác ở 1% điểm cao nhất |
-| `auc_singleton` | AUC riêng cho review từ tài khoản 1-review |
-| `auc_repeat` | AUC riêng cho review từ reviewer nhiều bài |
-| `threshold` | ngưỡng lấy từ val |
-| `n_train`, `n_test`, `seed`, `model`, `features`, `split`, `hypothesis` | siêu dữ liệu |
-
-**Không báo cáo accuracy** — đoán tất cả là thật đã được 86.8%.
-
-Hai cột `auc_singleton` / `auc_repeat` là phát hiện quan trọng nhất:
-
-| | 1-review (76% số fake) | Nhiều review |
+| Name | Columns | Content |
 |---|---|---|
-| E1a text | **0.710** | 0.764 |
-| E2 behavior | 0.642 | **0.805** |
-| E4 gộp | **0.725** | **0.855** |
+| `orig` | 32 | original SpEagle features of `YelpChi.mat` (eCDF values in [0,1]) |
+| `fe` | 180 | 32 original + 148 candidates |
+| `sel` | 93 | 32 original + 61 kept features — the report's "engineered" set |
 
-Text và behavior mạnh ở **hai nhóm ngược nhau**; gộp lại thắng cả hai.
+The 148 candidates form 7 families: `b_` review behavior (rating, deviation, time rank, bursts), `d_`
+content similarity (TF-IDF cosine to reviews by the same reviewer / of the same product), `u_` reviewer
+aggregates, `p_` product aggregates, `t_` linguistic, `s_` VADER sentiment, `e_` 64-dimensional
+TF-IDF+SVD embedding. Selection on validation AP drops `e_`, `t_`, `s_` and keeps `b_ d_ u_ p_` (61 columns).
 
----
+All features are computed over all 67,395 reviews, without labels and without `useful/funny/cool`.
 
-## 7. Chạy lại toàn bộ
+## 3. Baselines (GADBench @ f9aa021)
+
+```
+INPUT    homogeneous DGL graph (union of the 3 relations + self-loops) or heterogeneous (RGCN, HGT, CARE-GNN)
+SETUP    GADBench defaults: 200 epochs, patience 50, lr 0.01, dropout 0
+         compatibility patches: XGBoost ≥ 2 (tree_method='hist'), CPU fallback, Macro-F1 added
+OUTPUT   results/benchmark/trials_baselines_{orig,sel,fe}.csv
+```
+
+28 models × 2 feature sets. HGT runs out of GPU memory (16 GB); CARE-GNN has a single run. Best:
+XGBGraph, AP 86.77 → 94.21 with the engineered features; 26 of 27 baselines gain AP.
+
+## 4. RLA-GNN
+
+```
+INPUT    X (orig or sel), z-score then QuantileTransformer → normal distribution
+         3 binary adjacency matrices, self-loops removed, row-normalized  Â_r
+         15 label features (TRAIN labels only), 5 per relation:
+             log(1+n⁺), log(1+n⁻), (n⁺+0.15)/(n⁺+n⁻+1), log(1+deg), [n⁺>0]
+
+ARCHITECTURE  input MLP: Linear d→256, BN, ReLU, dropout 0.4  (input dropout 0.2)
+              2 RLA layers:  h' = Drop(ReLU(BN(P[W₀h ‖ g₁·W₁Â₁h ‖ g₂·W₂Â₂h ‖ g₃·W₃Â₃h])))
+                             g_r = σ(w_rᵀ[h ‖ W_rÂ_rh] + b_r)   — one gate per node and relation
+              jumping knowledge: [h⁰ ‖ h¹ ‖ h²] (768)  ‖ 15 label features  → 256 → ReLU → 1
+
+TRAINING  AdamW lr 0.01, weight decay 1e-3, at most 1200 epochs, full batch
+          BCE with pos_weight = sqrt(#negative / #positive) on train
+          validation every 2 epochs, early stopping after 200 epochs without a validation-AP gain
+
+OUTPUT   P(fake) for all 45,954 nodes → results/benchmark/preds/{fs}_RLA-GNN_{seed}.npy
+```
+
+The label features are **not** message-passed: a neighbor's label statistics include the label of the
+center node itself, so they enter only at the head.
+
+## 5. RLA-XGB and RLA-Ens
+
+```
+RLA-XGB  Z = [X ‖ Â_r X ‖ Â_r² X (r = 1..3) ‖ 15 label features]   (666 columns with sel)
+         XGBClassifier(2000 trees, depth 7, lr 0.03, subsample 0.8, colsample 0.5,
+                       min_child_weight 2, early stopping 150 on validation aucpr)
+
+RLA-Ens  p = ω·rank(RLA-GNN) + (1−ω)·rank(RLA-XGB),  ω ∈ {0, 0.1, …, 1} chosen by validation AP per seed
+         mean ω: 0.07 (orig), 0.11 (sel)
+```
+
+| | AUC-ROC | AP | Macro-F1 |
+|---|---|---|---|
+| RLA-Ens, orig | 98.54 ± 0.04 | 93.91 ± 0.24 | 91.90 ± 0.36 |
+| RLA-Ens, sel | 99.46 ± 0.02 | 98.18 ± 0.07 | 96.55 ± 0.13 |
+
+> **RLA-GNN-B was removed** (a GNN stacked on cross-fitted XGBoost scores). Its label features were not
+> recomputed per fold, so a held-out review's label still reached its same-reviewer neighbors in train.
+> Check (seed 3407): recomputing them per fold lowers the out-of-fold train AP from 96.25 to 92.31 (orig).
+
+## 6. Ablation and analysis
+
+| Script | What it does | Output |
+|---|---|---|
+| `ablate.py sel …` | removes one component at a time: gates, ego term, JK, merged relations, each relation, hidden 64/128 (3 seeds) | `ablation_sel.csv`, `gates_sel.json` |
+| `feature_analysis.py` | single-feature AUC, XGBoost gain, adding/removing each family (3 seeds) | `feature_analysis.json` |
+| `analysis/subgroup.py` | AP by group: reviews without R-U-R neighbors (4,415 test reviews) and with (4,777) | `subgroup.csv` |
+| `analysis/topk_errors.py` | top-k precision/recall, RLA-Ens error profile, PR curves | `topk.csv`, `pr_curves.png` |
+| `analysis/hotel_check.py` | AP on restaurants only, with/without the hotel flag | stdout |
+| `audit.py` | graph statistics, vote leak, the 1,820 mislabeled nodes | `audit.json` |
+
+Main findings: merging the three relations lowers AP by 6.23 points; removing the label features lowers it
+by 1.16; for reviews with R-U-R neighbors, AP rises from 70.06 (XGBoost, orig) to 94.01 (RLA-XGB).
+
+## 7. Rerun
 
 ```bash
-python src/download.py && python src/load_data.py && python src/splits.py
-python src/features/behavior.py && python src/features/text.py
-python src/graph/build_edges.py && python src/eda.py
-python scripts/run_baselines.py --seeds 42 43 44 45 46 \
-       --only E1a E2-TREE E4 Leak-1 Leak-2 E2-time E2-domain
-python scripts/summarize.py && python scripts/analyze_graph.py
-python -m pytest tests/ -q          # 13 test
+bash benchmark/setup_env.sh                       # GPU environment, pinned versions
+CUDA_VISIBLE_DEVICES=0 bash benchmark/scripts/run_all.sh
+python -m pytest tests/ -q
 ```
 
-Lần chạy nguội đầy đủ khoảng 45 phút trên CPU laptop; phần lớn thời gian là
-TF-IDF của E4 (5 fold × 5 seed).
-
----
-
-## 8. Ngoài phạm vi 8 thí nghiệm trên
-
-**Trong `src/` vẫn chưa có mô hình deep learning nào.** `torch`, `dgl`,
-`torch_geometric`, `transformers` đều không nằm trong `requirements.txt`;
-`src/models/` chỉ có `baselines.py`. Đồ thị đã dựng xong (`edges.npz`) và đã
-phân tích, nhưng chưa có mô hình nào *học* trên đó — E3 chỉ là phép chia tỷ lệ,
-không có tham số.
-
-**Benchmark trong báo cáo nằm ở chỗ khác.**
-`notebooks/gadbench_yelpchi.ipynb` chạy code chính thức của GADBench
-(NeurIPS 2023) — đây mới là Table 4 của báo cáo. Notebook tự dựng môi trường
-Python 3.11 riêng bằng `uv`, nên **không đụng gì tới `requirements.txt`** và
-không file nào trong `src/` phải import torch hay dgl.
-
-Kết quả chính: XGBoost 0.811 AUC thắng cả 22 mô hình, không GNN nào vào gần hơn
-0.064 AUC. GCN và SGC gần như ngẫu nhiên (0.555, 0.526) trong khi GraphSAGE và
-GT thì không (0.731, 0.742) — hai cái sập đúng là hai cái trộn node với hàng xóm
-của nó. Đó là lý do E4 (0.838 trên split user-disjoint của pipeline này) và
-XGBoost (0.811 trên đồ thị benchmark) đều là mốc thật mà GNN đề xuất phải vượt,
-chứ không phải bài khởi động.
-
-Notebook được commit với **output đã xoá**. Lần chạy lại ngày 27/11 cho số khác
-(XGBoost 0.952 thay vì 0.811) và **không được lấy** — số đó giữ ở phần phụ lục cuối
-`results/gadbench_yelpchi.md`. Chốt lại hai lần chạy này là việc phải làm trước báo
-cáo cuối kỳ.
-
-GNN đề xuất, RoBERTa và các phương pháp link analysis vẫn thuộc tuần 11–16.
+To regenerate only the tables and figures from the committed results (CPU), see the README, *Reproduce*.

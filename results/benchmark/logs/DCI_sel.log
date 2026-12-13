@@ -1,0 +1,2223 @@
+tensor(32167) tensor(4595) tensor(9192)
+False
+<class 'models.gnn.DCI'>
+tensor(1.4391, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.4129, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3964, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3841, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3745, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3647, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3560, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3474, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3388, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3312, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3234, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3148, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3062, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2963, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2860, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2742, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2632, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2510, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2380, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2252, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1004, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0671, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0322, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9980, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9708, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9494, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9383, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9253, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9203, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9134, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9076, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9093, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8918, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8760, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8554, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8386, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8142, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8014, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7916, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7933, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7671, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7602, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7432, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7325, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7301, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7006, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6889, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6786, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6628, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6581, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6495, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6189, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6236, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6123, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5914, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5905, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5666, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5567, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5625, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5524, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5482, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5243, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5115, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5043, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5006, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4939, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4937, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4884, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4944, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4853, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4665, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4607, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4749, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4320, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4514, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4383, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4242, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4225, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4251, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4101, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4378, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4022, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4188, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3921, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4072, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4068, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3804, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3722, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3936, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3978, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3785, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3768, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3597, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3817, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3549, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3649, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3466, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3722, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3529, device='cuda:0', grad_fn=<DivBackward0>)
+Loss 0.7323, Val AUC 0.4605, PRC 0.1257, RecK 0.1014, test AUC 0.4807, PRC 0.1322, RecK 0.1223
+Loss 0.6653, Val AUC 0.7213, PRC 0.3572, RecK 0.3733, test AUC 0.7007, PRC 0.3390, RecK 0.3646
+Loss 0.6149, Val AUC 0.7647, PRC 0.4042, RecK 0.4009, test AUC 0.7556, PRC 0.3818, RecK 0.3931
+Loss 0.5138, Val AUC 0.8167, PRC 0.4375, RecK 0.4332, test AUC 0.8262, PRC 0.4450, RecK 0.4238
+Loss 0.5038, Val AUC 0.8252, PRC 0.4601, RecK 0.4286, test AUC 0.8334, PRC 0.4686, RecK 0.4523
+Loss 0.4986, Val AUC 0.8304, PRC 0.4692, RecK 0.4439, test AUC 0.8374, PRC 0.4798, RecK 0.4631
+Loss 0.4908, Val AUC 0.8338, PRC 0.4749, RecK 0.4470, test AUC 0.8402, PRC 0.4877, RecK 0.4738
+Loss 0.4839, Val AUC 0.8370, PRC 0.4791, RecK 0.4409, test AUC 0.8438, PRC 0.4963, RecK 0.4769
+Loss 0.4780, Val AUC 0.8406, PRC 0.4871, RecK 0.4547, test AUC 0.8483, PRC 0.5047, RecK 0.4815
+Loss 0.4715, Val AUC 0.8437, PRC 0.4951, RecK 0.4578, test AUC 0.8527, PRC 0.5127, RecK 0.4862
+Loss 0.4679, Val AUC 0.8461, PRC 0.5031, RecK 0.4654, test AUC 0.8564, PRC 0.5198, RecK 0.4862
+Loss 0.4653, Val AUC 0.8482, PRC 0.5067, RecK 0.4777, test AUC 0.8589, PRC 0.5240, RecK 0.4977
+Loss 0.4606, Val AUC 0.8506, PRC 0.5091, RecK 0.4793, test AUC 0.8606, PRC 0.5252, RecK 0.5008
+Loss 0.4564, Val AUC 0.8531, PRC 0.5119, RecK 0.4946, test AUC 0.8618, PRC 0.5266, RecK 0.5077
+Loss 0.4523, Val AUC 0.8556, PRC 0.5182, RecK 0.4946, test AUC 0.8631, PRC 0.5310, RecK 0.5046
+Loss 0.4477, Val AUC 0.8579, PRC 0.5251, RecK 0.4962, test AUC 0.8644, PRC 0.5370, RecK 0.5038
+Loss 0.4450, Val AUC 0.8601, PRC 0.5318, RecK 0.4962, test AUC 0.8658, PRC 0.5424, RecK 0.5038
+Loss 0.4421, Val AUC 0.8620, PRC 0.5372, RecK 0.5008, test AUC 0.8675, PRC 0.5473, RecK 0.5100
+Loss 0.4384, Val AUC 0.8643, PRC 0.5430, RecK 0.5038, test AUC 0.8700, PRC 0.5535, RecK 0.5208
+Loss 0.4352, Val AUC 0.8668, PRC 0.5469, RecK 0.5054, test AUC 0.8729, PRC 0.5610, RecK 0.5231
+Loss 0.4317, Val AUC 0.8688, PRC 0.5496, RecK 0.5084, test AUC 0.8756, PRC 0.5664, RecK 0.5262
+Loss 0.4240, Val AUC 0.8734, PRC 0.5533, RecK 0.5284, test AUC 0.8806, PRC 0.5707, RecK 0.5369
+Loss 0.4211, Val AUC 0.8752, PRC 0.5600, RecK 0.5253, test AUC 0.8818, PRC 0.5744, RecK 0.5438
+Loss 0.4181, Val AUC 0.8763, PRC 0.5668, RecK 0.5315, test AUC 0.8824, PRC 0.5782, RecK 0.5431
+Loss 0.4158, Val AUC 0.8771, PRC 0.5716, RecK 0.5361, test AUC 0.8831, PRC 0.5830, RecK 0.5431
+Loss 0.4130, Val AUC 0.8781, PRC 0.5783, RecK 0.5422, test AUC 0.8842, PRC 0.5890, RecK 0.5431
+Loss 0.4103, Val AUC 0.8791, PRC 0.5834, RecK 0.5469, test AUC 0.8857, PRC 0.5955, RecK 0.5515
+Loss 0.4075, Val AUC 0.8800, PRC 0.5871, RecK 0.5530, test AUC 0.8873, PRC 0.6021, RecK 0.5577
+Loss 0.4050, Val AUC 0.8807, PRC 0.5900, RecK 0.5530, test AUC 0.8889, PRC 0.6087, RecK 0.5646
+Loss 0.4027, Val AUC 0.8813, PRC 0.5925, RecK 0.5561, test AUC 0.8900, PRC 0.6148, RecK 0.5692
+Loss 0.4000, Val AUC 0.8820, PRC 0.5954, RecK 0.5515, test AUC 0.8910, PRC 0.6211, RecK 0.5715
+Loss 0.3974, Val AUC 0.8830, PRC 0.5986, RecK 0.5453, test AUC 0.8920, PRC 0.6266, RecK 0.5731
+Loss 0.3949, Val AUC 0.8840, PRC 0.6010, RecK 0.5438, test AUC 0.8929, PRC 0.6307, RecK 0.5731
+Loss 0.3924, Val AUC 0.8850, PRC 0.6040, RecK 0.5453, test AUC 0.8937, PRC 0.6339, RecK 0.5700
+Loss 0.3901, Val AUC 0.8860, PRC 0.6055, RecK 0.5484, test AUC 0.8946, PRC 0.6369, RecK 0.5685
+Loss 0.3876, Val AUC 0.8868, PRC 0.6069, RecK 0.5576, test AUC 0.8955, PRC 0.6389, RecK 0.5715
+Loss 0.3853, Val AUC 0.8878, PRC 0.6098, RecK 0.5637, test AUC 0.8962, PRC 0.6415, RecK 0.5715
+Loss 0.3830, Val AUC 0.8890, PRC 0.6142, RecK 0.5668, test AUC 0.8970, PRC 0.6449, RecK 0.5723
+Loss 0.3805, Val AUC 0.8902, PRC 0.6171, RecK 0.5622, test AUC 0.8979, PRC 0.6477, RecK 0.5746
+Loss 0.3782, Val AUC 0.8911, PRC 0.6186, RecK 0.5622, test AUC 0.8988, PRC 0.6506, RecK 0.5769
+Loss 0.3758, Val AUC 0.8917, PRC 0.6214, RecK 0.5622, test AUC 0.8997, PRC 0.6540, RecK 0.5785
+Loss 0.3735, Val AUC 0.8919, PRC 0.6239, RecK 0.5622, test AUC 0.9005, PRC 0.6566, RecK 0.5800
+Loss 0.3708, Val AUC 0.8930, PRC 0.6269, RecK 0.5684, test AUC 0.9011, PRC 0.6591, RecK 0.5800
+Loss 0.3684, Val AUC 0.8941, PRC 0.6284, RecK 0.5684, test AUC 0.9017, PRC 0.6602, RecK 0.5838
+Loss 0.3660, Val AUC 0.8950, PRC 0.6308, RecK 0.5714, test AUC 0.9022, PRC 0.6619, RecK 0.5885
+Loss 0.3636, Val AUC 0.8957, PRC 0.6332, RecK 0.5760, test AUC 0.9029, PRC 0.6645, RecK 0.5938
+Loss 0.3613, Val AUC 0.8964, PRC 0.6346, RecK 0.5837, test AUC 0.9037, PRC 0.6667, RecK 0.5954
+Loss 0.3590, Val AUC 0.8973, PRC 0.6367, RecK 0.5806, test AUC 0.9042, PRC 0.6691, RecK 0.5992
+Loss 0.3571, Val AUC 0.8980, PRC 0.6405, RecK 0.5899, test AUC 0.9047, PRC 0.6712, RecK 0.6008
+Loss 0.3561, Val AUC 0.8988, PRC 0.6433, RecK 0.5899, test AUC 0.9050, PRC 0.6726, RecK 0.6038
+Loss 0.3594, Val AUC 0.8991, PRC 0.6460, RecK 0.5960, test AUC 0.9058, PRC 0.6746, RecK 0.5992
+Loss 0.3652, Val AUC 0.8996, PRC 0.6478, RecK 0.5960, test AUC 0.9054, PRC 0.6745, RecK 0.6031
+Loss 0.3566, Val AUC 0.9001, PRC 0.6498, RecK 0.6006, test AUC 0.9069, PRC 0.6770, RecK 0.6000
+Loss 0.3464, Val AUC 0.9009, PRC 0.6503, RecK 0.6006, test AUC 0.9084, PRC 0.6805, RecK 0.6046
+Loss 0.3465, Val AUC 0.9011, PRC 0.6523, RecK 0.6006, test AUC 0.9088, PRC 0.6821, RecK 0.6046
+Loss 0.3471, Val AUC 0.9015, PRC 0.6537, RecK 0.5991, test AUC 0.9086, PRC 0.6824, RecK 0.6038
+Loss 0.3393, Val AUC 0.9021, PRC 0.6540, RecK 0.5975, test AUC 0.9092, PRC 0.6833, RecK 0.6062
+Loss 0.3438, Val AUC 0.9023, PRC 0.6550, RecK 0.6006, test AUC 0.9096, PRC 0.6844, RecK 0.6023
+Loss 0.3367, Val AUC 0.9024, PRC 0.6564, RecK 0.5914, test AUC 0.9095, PRC 0.6855, RecK 0.6085
+Loss 0.3380, Val AUC 0.9023, PRC 0.6570, RecK 0.5945, test AUC 0.9096, PRC 0.6862, RecK 0.6077
+Loss 0.3361, Val AUC 0.9028, PRC 0.6573, RecK 0.5945, test AUC 0.9103, PRC 0.6873, RecK 0.6062
+Loss 0.3320, Val AUC 0.9032, PRC 0.6582, RecK 0.5960, test AUC 0.9105, PRC 0.6879, RecK 0.6054
+Loss 0.3341, Val AUC 0.9032, PRC 0.6594, RecK 0.6037, test AUC 0.9102, PRC 0.6878, RecK 0.6069
+Loss 0.3286, Val AUC 0.9037, PRC 0.6610, RecK 0.6022, test AUC 0.9108, PRC 0.6892, RecK 0.6115
+Loss 0.3236, Val AUC 0.9038, PRC 0.6615, RecK 0.6083, test AUC 0.9111, PRC 0.6906, RecK 0.6138
+Loss 0.3245, Val AUC 0.9041, PRC 0.6631, RecK 0.6098, test AUC 0.9114, PRC 0.6917, RecK 0.6115
+Loss 0.3196, Val AUC 0.9038, PRC 0.6638, RecK 0.6129, test AUC 0.9119, PRC 0.6938, RecK 0.6131
+Loss 0.3167, Val AUC 0.9032, PRC 0.6642, RecK 0.6098, test AUC 0.9115, PRC 0.6939, RecK 0.6185
+Loss 0.3146, Val AUC 0.9034, PRC 0.6646, RecK 0.6098, test AUC 0.9117, PRC 0.6939, RecK 0.6192
+Loss 0.3145, Val AUC 0.9038, PRC 0.6647, RecK 0.6052, test AUC 0.9120, PRC 0.6944, RecK 0.6185
+Loss 0.3123, Val AUC 0.9032, PRC 0.6659, RecK 0.6083, test AUC 0.9117, PRC 0.6949, RecK 0.6192
+Loss 0.3099, Val AUC 0.9033, PRC 0.6661, RecK 0.6114, test AUC 0.9120, PRC 0.6961, RecK 0.6169
+Loss 0.3081, Val AUC 0.9032, PRC 0.6662, RecK 0.6098, test AUC 0.9119, PRC 0.6957, RecK 0.6177
+Loss 0.3059, Val AUC 0.9037, PRC 0.6676, RecK 0.6114, test AUC 0.9123, PRC 0.6970, RecK 0.6185
+Loss 0.3040, Val AUC 0.9036, PRC 0.6682, RecK 0.6114, test AUC 0.9122, PRC 0.6972, RecK 0.6192
+Loss 0.3022, Val AUC 0.9040, PRC 0.6687, RecK 0.6129, test AUC 0.9124, PRC 0.6979, RecK 0.6208
+Loss 0.3008, Val AUC 0.9037, PRC 0.6696, RecK 0.6144, test AUC 0.9120, PRC 0.6978, RecK 0.6200
+Loss 0.2990, Val AUC 0.9045, PRC 0.6702, RecK 0.6144, test AUC 0.9126, PRC 0.6986, RecK 0.6208
+Loss 0.2971, Val AUC 0.9044, PRC 0.6716, RecK 0.6160, test AUC 0.9124, PRC 0.6988, RecK 0.6215
+Loss 0.2955, Val AUC 0.9045, PRC 0.6721, RecK 0.6160, test AUC 0.9124, PRC 0.6995, RecK 0.6246
+Loss 0.2941, Val AUC 0.9046, PRC 0.6721, RecK 0.6206, test AUC 0.9125, PRC 0.6995, RecK 0.6238
+Loss 0.2931, Val AUC 0.9047, PRC 0.6731, RecK 0.6190, test AUC 0.9125, PRC 0.6999, RecK 0.6238
+Loss 0.2923, Val AUC 0.9051, PRC 0.6737, RecK 0.6206, test AUC 0.9130, PRC 0.7010, RecK 0.6246
+Loss 0.2921, Val AUC 0.9046, PRC 0.6737, RecK 0.6221, test AUC 0.9127, PRC 0.7006, RecK 0.6254
+Loss 0.2934, Val AUC 0.9055, PRC 0.6738, RecK 0.6283, test AUC 0.9134, PRC 0.7014, RecK 0.6262
+Loss 0.2963, Val AUC 0.9042, PRC 0.6741, RecK 0.6237, test AUC 0.9123, PRC 0.7006, RecK 0.6254
+Loss 0.3017, Val AUC 0.9061, PRC 0.6752, RecK 0.6283, test AUC 0.9138, PRC 0.7028, RecK 0.6262
+Loss 0.2978, Val AUC 0.9050, PRC 0.6757, RecK 0.6267, test AUC 0.9128, PRC 0.7015, RecK 0.6277
+Loss 0.2882, Val AUC 0.9063, PRC 0.6773, RecK 0.6283, test AUC 0.9141, PRC 0.7044, RecK 0.6254
+Loss 0.2828, Val AUC 0.9057, PRC 0.6775, RecK 0.6206, test AUC 0.9130, PRC 0.7025, RecK 0.6262
+Loss 0.2768, Val AUC 0.9068, PRC 0.6787, RecK 0.6283, test AUC 0.9139, PRC 0.7035, RecK 0.6238
+Loss 0.2727, Val AUC 0.9065, PRC 0.6794, RecK 0.6252, test AUC 0.9138, PRC 0.7042, RecK 0.6277
+Loss 0.2727, Val AUC 0.9064, PRC 0.6798, RecK 0.6267, test AUC 0.9136, PRC 0.7037, RecK 0.6277
+Loss 0.2745, Val AUC 0.9070, PRC 0.6801, RecK 0.6283, test AUC 0.9141, PRC 0.7042, RecK 0.6300
+Loss 0.2693, Val AUC 0.9067, PRC 0.6802, RecK 0.6252, test AUC 0.9139, PRC 0.7046, RecK 0.6315
+Loss 0.2682, Val AUC 0.9069, PRC 0.6807, RecK 0.6267, test AUC 0.9139, PRC 0.7044, RecK 0.6315
+Loss 0.2692, Val AUC 0.9071, PRC 0.6810, RecK 0.6252, test AUC 0.9142, PRC 0.7049, RecK 0.6323
+Loss 0.2646, Val AUC 0.9073, PRC 0.6816, RecK 0.6237, test AUC 0.9141, PRC 0.7041, RecK 0.6315
+Loss 0.2594, Val AUC 0.9073, PRC 0.6835, RecK 0.6237, test AUC 0.9145, PRC 0.7049, RecK 0.6392
+Loss 0.2693, Val AUC 0.9077, PRC 0.6839, RecK 0.6267, test AUC 0.9148, PRC 0.7058, RecK 0.6377
+Loss 0.2617, Val AUC 0.9078, PRC 0.6866, RecK 0.6283, test AUC 0.9150, PRC 0.7086, RecK 0.6377
+Loss 0.2364, Val AUC 0.9082, PRC 0.6873, RecK 0.6283, test AUC 0.9160, PRC 0.7125, RecK 0.6469
+tensor(32167) tensor(4595) tensor(9192)
+False
+<class 'models.gnn.DCI'>
+tensor(1.4679, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.4291, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.4033, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3877, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3798, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3745, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3696, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3622, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3532, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3443, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3336, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3229, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3126, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3010, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2882, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2763, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2624, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2484, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2328, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2171, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1184, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0877, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0547, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0251, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9917, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9683, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9473, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9381, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9298, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9157, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9058, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8925, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8845, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8685, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8464, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8240, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8020, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7848, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7783, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7513, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7509, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7397, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7288, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7146, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6785, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6658, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6509, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6314, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6253, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6082, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5914, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5834, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5790, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5660, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5722, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5441, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5242, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5287, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5085, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4956, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4931, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4793, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4694, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4655, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4615, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4648, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4305, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4336, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4270, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4320, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4556, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4316, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4210, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4230, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4018, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3846, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3939, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3803, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3690, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3777, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3748, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3850, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3575, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3863, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3592, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3484, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3653, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3669, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3613, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3501, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3520, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3826, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3519, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3536, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3180, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3525, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3445, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3499, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3341, device='cuda:0', grad_fn=<DivBackward0>)
+Loss 0.7465, Val AUC 0.4296, PRC 0.1168, RecK 0.0814, test AUC 0.4274, PRC 0.1174, RecK 0.0931
+Loss 0.6748, Val AUC 0.6570, PRC 0.2704, RecK 0.2888, test AUC 0.6370, PRC 0.2609, RecK 0.2923
+Loss 0.6522, Val AUC 0.7483, PRC 0.4068, RecK 0.3963, test AUC 0.7382, PRC 0.3763, RecK 0.3931
+Loss 0.6208, Val AUC 0.7712, PRC 0.4310, RecK 0.4147, test AUC 0.7628, PRC 0.4009, RecK 0.4046
+Loss 0.5219, Val AUC 0.8162, PRC 0.4325, RecK 0.4270, test AUC 0.8231, PRC 0.4334, RecK 0.4192
+Loss 0.5107, Val AUC 0.8181, PRC 0.4403, RecK 0.4209, test AUC 0.8274, PRC 0.4440, RecK 0.4300
+Loss 0.5094, Val AUC 0.8217, PRC 0.4478, RecK 0.4224, test AUC 0.8323, PRC 0.4563, RecK 0.4331
+Loss 0.5005, Val AUC 0.8267, PRC 0.4545, RecK 0.4316, test AUC 0.8376, PRC 0.4659, RecK 0.4462
+Loss 0.4959, Val AUC 0.8309, PRC 0.4586, RecK 0.4332, test AUC 0.8419, PRC 0.4733, RecK 0.4469
+Loss 0.4894, Val AUC 0.8352, PRC 0.4665, RecK 0.4439, test AUC 0.8470, PRC 0.4839, RecK 0.4585
+Loss 0.4760, Val AUC 0.8403, PRC 0.4835, RecK 0.4578, test AUC 0.8527, PRC 0.4976, RecK 0.4685
+Loss 0.4656, Val AUC 0.8451, PRC 0.5008, RecK 0.4624, test AUC 0.8579, PRC 0.5122, RecK 0.4769
+Loss 0.4611, Val AUC 0.8489, PRC 0.5149, RecK 0.4700, test AUC 0.8615, PRC 0.5244, RecK 0.4838
+Loss 0.4565, Val AUC 0.8521, PRC 0.5233, RecK 0.4808, test AUC 0.8639, PRC 0.5333, RecK 0.4946
+Loss 0.4527, Val AUC 0.8551, PRC 0.5291, RecK 0.4885, test AUC 0.8658, PRC 0.5395, RecK 0.5123
+Loss 0.4509, Val AUC 0.8579, PRC 0.5328, RecK 0.4931, test AUC 0.8673, PRC 0.5434, RecK 0.5192
+Loss 0.4478, Val AUC 0.8604, PRC 0.5390, RecK 0.4946, test AUC 0.8685, PRC 0.5472, RecK 0.5254
+Loss 0.4436, Val AUC 0.8626, PRC 0.5424, RecK 0.4977, test AUC 0.8695, PRC 0.5511, RecK 0.5246
+Loss 0.4401, Val AUC 0.8648, PRC 0.5462, RecK 0.5023, test AUC 0.8708, PRC 0.5563, RecK 0.5308
+Loss 0.4362, Val AUC 0.8670, PRC 0.5513, RecK 0.5069, test AUC 0.8728, PRC 0.5632, RecK 0.5346
+Loss 0.4327, Val AUC 0.8685, PRC 0.5537, RecK 0.5100, test AUC 0.8745, PRC 0.5681, RecK 0.5400
+Loss 0.4309, Val AUC 0.8693, PRC 0.5545, RecK 0.5100, test AUC 0.8756, PRC 0.5701, RecK 0.5377
+Loss 0.4292, Val AUC 0.8701, PRC 0.5568, RecK 0.5115, test AUC 0.8768, PRC 0.5736, RecK 0.5415
+Loss 0.4269, Val AUC 0.8710, PRC 0.5595, RecK 0.5084, test AUC 0.8777, PRC 0.5774, RecK 0.5438
+Loss 0.4250, Val AUC 0.8719, PRC 0.5634, RecK 0.5161, test AUC 0.8785, PRC 0.5810, RecK 0.5454
+Loss 0.4227, Val AUC 0.8729, PRC 0.5660, RecK 0.5207, test AUC 0.8793, PRC 0.5843, RecK 0.5415
+Loss 0.4201, Val AUC 0.8738, PRC 0.5688, RecK 0.5223, test AUC 0.8802, PRC 0.5873, RecK 0.5408
+Loss 0.4182, Val AUC 0.8748, PRC 0.5723, RecK 0.5238, test AUC 0.8809, PRC 0.5903, RecK 0.5408
+Loss 0.4163, Val AUC 0.8759, PRC 0.5765, RecK 0.5300, test AUC 0.8815, PRC 0.5941, RecK 0.5477
+Loss 0.4149, Val AUC 0.8770, PRC 0.5807, RecK 0.5422, test AUC 0.8818, PRC 0.5977, RecK 0.5477
+Loss 0.4136, Val AUC 0.8778, PRC 0.5832, RecK 0.5392, test AUC 0.8824, PRC 0.5998, RecK 0.5477
+Loss 0.4116, Val AUC 0.8783, PRC 0.5847, RecK 0.5407, test AUC 0.8833, PRC 0.6015, RecK 0.5485
+Loss 0.4097, Val AUC 0.8787, PRC 0.5860, RecK 0.5392, test AUC 0.8843, PRC 0.6033, RecK 0.5508
+Loss 0.4075, Val AUC 0.8793, PRC 0.5874, RecK 0.5453, test AUC 0.8851, PRC 0.6061, RecK 0.5538
+Loss 0.4057, Val AUC 0.8798, PRC 0.5890, RecK 0.5453, test AUC 0.8859, PRC 0.6092, RecK 0.5531
+Loss 0.4038, Val AUC 0.8803, PRC 0.5895, RecK 0.5499, test AUC 0.8868, PRC 0.6114, RecK 0.5515
+Loss 0.4021, Val AUC 0.8807, PRC 0.5900, RecK 0.5484, test AUC 0.8876, PRC 0.6135, RecK 0.5523
+Loss 0.4002, Val AUC 0.8816, PRC 0.5926, RecK 0.5469, test AUC 0.8885, PRC 0.6165, RecK 0.5546
+Loss 0.3982, Val AUC 0.8822, PRC 0.5957, RecK 0.5453, test AUC 0.8892, PRC 0.6195, RecK 0.5562
+Loss 0.3960, Val AUC 0.8824, PRC 0.5962, RecK 0.5499, test AUC 0.8901, PRC 0.6222, RecK 0.5569
+Loss 0.3941, Val AUC 0.8826, PRC 0.5972, RecK 0.5438, test AUC 0.8908, PRC 0.6247, RecK 0.5554
+Loss 0.3923, Val AUC 0.8834, PRC 0.6006, RecK 0.5438, test AUC 0.8913, PRC 0.6278, RecK 0.5615
+Loss 0.3904, Val AUC 0.8844, PRC 0.6033, RecK 0.5407, test AUC 0.8920, PRC 0.6305, RecK 0.5654
+Loss 0.3883, Val AUC 0.8852, PRC 0.6061, RecK 0.5407, test AUC 0.8928, PRC 0.6332, RecK 0.5654
+Loss 0.3862, Val AUC 0.8861, PRC 0.6093, RecK 0.5469, test AUC 0.8937, PRC 0.6368, RecK 0.5677
+Loss 0.3840, Val AUC 0.8868, PRC 0.6116, RecK 0.5515, test AUC 0.8946, PRC 0.6393, RecK 0.5708
+Loss 0.3820, Val AUC 0.8875, PRC 0.6140, RecK 0.5484, test AUC 0.8954, PRC 0.6420, RecK 0.5715
+Loss 0.3799, Val AUC 0.8884, PRC 0.6163, RecK 0.5545, test AUC 0.8963, PRC 0.6455, RecK 0.5715
+Loss 0.3778, Val AUC 0.8887, PRC 0.6184, RecK 0.5530, test AUC 0.8975, PRC 0.6480, RecK 0.5800
+Loss 0.3758, Val AUC 0.8897, PRC 0.6227, RecK 0.5591, test AUC 0.8983, PRC 0.6523, RecK 0.5800
+Loss 0.3738, Val AUC 0.8903, PRC 0.6252, RecK 0.5607, test AUC 0.8993, PRC 0.6551, RecK 0.5831
+Loss 0.3719, Val AUC 0.8914, PRC 0.6293, RecK 0.5607, test AUC 0.8997, PRC 0.6590, RecK 0.5838
+Loss 0.3701, Val AUC 0.8918, PRC 0.6306, RecK 0.5591, test AUC 0.9008, PRC 0.6604, RecK 0.5862
+Loss 0.3685, Val AUC 0.8934, PRC 0.6336, RecK 0.5591, test AUC 0.9012, PRC 0.6639, RecK 0.5885
+Loss 0.3647, Val AUC 0.8949, PRC 0.6368, RecK 0.5622, test AUC 0.9021, PRC 0.6672, RecK 0.5923
+Loss 0.3617, Val AUC 0.8950, PRC 0.6371, RecK 0.5637, test AUC 0.9030, PRC 0.6683, RecK 0.5985
+Loss 0.3587, Val AUC 0.8961, PRC 0.6406, RecK 0.5699, test AUC 0.9035, PRC 0.6708, RecK 0.5992
+Loss 0.3567, Val AUC 0.8970, PRC 0.6428, RecK 0.5699, test AUC 0.9039, PRC 0.6720, RecK 0.6008
+Loss 0.3554, Val AUC 0.8973, PRC 0.6441, RecK 0.5745, test AUC 0.9045, PRC 0.6729, RecK 0.6038
+Loss 0.3548, Val AUC 0.8982, PRC 0.6477, RecK 0.5760, test AUC 0.9049, PRC 0.6755, RecK 0.6023
+Loss 0.3525, Val AUC 0.8994, PRC 0.6513, RecK 0.5745, test AUC 0.9059, PRC 0.6781, RecK 0.6054
+Loss 0.3487, Val AUC 0.8994, PRC 0.6517, RecK 0.5760, test AUC 0.9069, PRC 0.6794, RecK 0.6085
+Loss 0.3451, Val AUC 0.8999, PRC 0.6551, RecK 0.5806, test AUC 0.9075, PRC 0.6823, RecK 0.6115
+Loss 0.3440, Val AUC 0.9003, PRC 0.6571, RecK 0.5791, test AUC 0.9077, PRC 0.6837, RecK 0.6108
+Loss 0.3431, Val AUC 0.9012, PRC 0.6597, RecK 0.5760, test AUC 0.9084, PRC 0.6860, RecK 0.6100
+Loss 0.3362, Val AUC 0.9020, PRC 0.6628, RecK 0.5883, test AUC 0.9095, PRC 0.6891, RecK 0.6123
+Loss 0.3343, Val AUC 0.9024, PRC 0.6637, RecK 0.5883, test AUC 0.9100, PRC 0.6904, RecK 0.6131
+Loss 0.3338, Val AUC 0.9027, PRC 0.6651, RecK 0.5837, test AUC 0.9110, PRC 0.6932, RecK 0.6131
+Loss 0.3286, Val AUC 0.9032, PRC 0.6670, RecK 0.5806, test AUC 0.9117, PRC 0.6949, RecK 0.6162
+Loss 0.3255, Val AUC 0.9035, PRC 0.6679, RecK 0.5868, test AUC 0.9123, PRC 0.6957, RecK 0.6146
+Loss 0.3241, Val AUC 0.9037, PRC 0.6690, RecK 0.5853, test AUC 0.9128, PRC 0.6964, RecK 0.6131
+Loss 0.3238, Val AUC 0.9042, PRC 0.6720, RecK 0.5806, test AUC 0.9129, PRC 0.6973, RecK 0.6177
+Loss 0.3238, Val AUC 0.9043, PRC 0.6725, RecK 0.5853, test AUC 0.9136, PRC 0.6982, RecK 0.6208
+Loss 0.3228, Val AUC 0.9049, PRC 0.6763, RecK 0.5868, test AUC 0.9137, PRC 0.6998, RecK 0.6208
+Loss 0.3169, Val AUC 0.9057, PRC 0.6790, RecK 0.5960, test AUC 0.9146, PRC 0.7009, RecK 0.6215
+Loss 0.3140, Val AUC 0.9059, PRC 0.6801, RecK 0.5960, test AUC 0.9150, PRC 0.7016, RecK 0.6223
+Loss 0.3127, Val AUC 0.9063, PRC 0.6821, RecK 0.6022, test AUC 0.9154, PRC 0.7023, RecK 0.6231
+Loss 0.3126, Val AUC 0.9069, PRC 0.6852, RecK 0.6006, test AUC 0.9156, PRC 0.7033, RecK 0.6215
+Loss 0.3119, Val AUC 0.9075, PRC 0.6877, RecK 0.6037, test AUC 0.9160, PRC 0.7044, RecK 0.6231
+Loss 0.3066, Val AUC 0.9083, PRC 0.6900, RecK 0.6083, test AUC 0.9168, PRC 0.7062, RecK 0.6238
+Loss 0.3016, Val AUC 0.9086, PRC 0.6910, RecK 0.6098, test AUC 0.9176, PRC 0.7079, RecK 0.6262
+Loss 0.3011, Val AUC 0.9091, PRC 0.6926, RecK 0.6129, test AUC 0.9176, PRC 0.7085, RecK 0.6246
+Loss 0.3026, Val AUC 0.9097, PRC 0.6946, RecK 0.6114, test AUC 0.9178, PRC 0.7091, RecK 0.6254
+Loss 0.3021, Val AUC 0.9101, PRC 0.6963, RecK 0.6144, test AUC 0.9181, PRC 0.7105, RecK 0.6285
+Loss 0.2921, Val AUC 0.9105, PRC 0.6966, RecK 0.6160, test AUC 0.9191, PRC 0.7121, RecK 0.6285
+Loss 0.2914, Val AUC 0.9107, PRC 0.6972, RecK 0.6175, test AUC 0.9190, PRC 0.7119, RecK 0.6285
+Loss 0.2940, Val AUC 0.9114, PRC 0.6997, RecK 0.6206, test AUC 0.9193, PRC 0.7131, RecK 0.6331
+Loss 0.2862, Val AUC 0.9116, PRC 0.7005, RecK 0.6206, test AUC 0.9199, PRC 0.7144, RecK 0.6369
+Loss 0.2870, Val AUC 0.9123, PRC 0.7027, RecK 0.6206, test AUC 0.9200, PRC 0.7153, RecK 0.6331
+Loss 0.2818, Val AUC 0.9128, PRC 0.7040, RecK 0.6237, test AUC 0.9205, PRC 0.7162, RecK 0.6331
+Loss 0.2776, Val AUC 0.9128, PRC 0.7047, RecK 0.6206, test AUC 0.9207, PRC 0.7168, RecK 0.6338
+Loss 0.2787, Val AUC 0.9131, PRC 0.7058, RecK 0.6206, test AUC 0.9204, PRC 0.7167, RecK 0.6323
+Loss 0.2791, Val AUC 0.9134, PRC 0.7065, RecK 0.6237, test AUC 0.9205, PRC 0.7171, RecK 0.6369
+Loss 0.2730, Val AUC 0.9135, PRC 0.7073, RecK 0.6206, test AUC 0.9211, PRC 0.7176, RecK 0.6392
+Loss 0.2704, Val AUC 0.9136, PRC 0.7077, RecK 0.6237, test AUC 0.9213, PRC 0.7185, RecK 0.6400
+Loss 0.2713, Val AUC 0.9139, PRC 0.7092, RecK 0.6252, test AUC 0.9210, PRC 0.7188, RecK 0.6415
+Loss 0.2730, Val AUC 0.9139, PRC 0.7097, RecK 0.6267, test AUC 0.9211, PRC 0.7190, RecK 0.6423
+Loss 0.2691, Val AUC 0.9144, PRC 0.7107, RecK 0.6252, test AUC 0.9214, PRC 0.7200, RecK 0.6423
+Loss 0.2630, Val AUC 0.9144, PRC 0.7109, RecK 0.6283, test AUC 0.9217, PRC 0.7210, RecK 0.6477
+Loss 0.2629, Val AUC 0.9144, PRC 0.7114, RecK 0.6267, test AUC 0.9215, PRC 0.7207, RecK 0.6477
+Loss 0.2655, Val AUC 0.9146, PRC 0.7119, RecK 0.6252, test AUC 0.9213, PRC 0.7204, RecK 0.6462
+Loss 0.2654, Val AUC 0.9148, PRC 0.7130, RecK 0.6283, test AUC 0.9213, PRC 0.7205, RecK 0.6438
+Loss 0.2588, Val AUC 0.9149, PRC 0.7131, RecK 0.6252, test AUC 0.9216, PRC 0.7211, RecK 0.6477
+Loss 0.2571, Val AUC 0.9150, PRC 0.7140, RecK 0.6313, test AUC 0.9213, PRC 0.7212, RecK 0.6477
+Loss 0.2597, Val AUC 0.9152, PRC 0.7141, RecK 0.6313, test AUC 0.9210, PRC 0.7207, RecK 0.6477
+Loss 0.2561, Val AUC 0.9157, PRC 0.7150, RecK 0.6283, test AUC 0.9213, PRC 0.7213, RecK 0.6523
+Loss 0.2535, Val AUC 0.9165, PRC 0.7158, RecK 0.6298, test AUC 0.9212, PRC 0.7229, RecK 0.6462
+Loss 0.2480, Val AUC 0.9174, PRC 0.7162, RecK 0.6298, test AUC 0.9208, PRC 0.7234, RecK 0.6508
+Loss 0.2406, Val AUC 0.9181, PRC 0.7175, RecK 0.6375, test AUC 0.9210, PRC 0.7249, RecK 0.6500
+Loss 0.2404, Val AUC 0.9185, PRC 0.7181, RecK 0.6421, test AUC 0.9211, PRC 0.7246, RecK 0.6469
+Loss 0.2338, Val AUC 0.9187, PRC 0.7188, RecK 0.6436, test AUC 0.9216, PRC 0.7254, RecK 0.6508
+Loss 0.2355, Val AUC 0.9185, PRC 0.7190, RecK 0.6436, test AUC 0.9208, PRC 0.7248, RecK 0.6508
+Loss 0.2379, Val AUC 0.9188, PRC 0.7199, RecK 0.6406, test AUC 0.9211, PRC 0.7262, RecK 0.6500
+Loss 0.2306, Val AUC 0.9192, PRC 0.7212, RecK 0.6467, test AUC 0.9214, PRC 0.7280, RecK 0.6538
+Loss 0.2326, Val AUC 0.9193, PRC 0.7230, RecK 0.6467, test AUC 0.9216, PRC 0.7289, RecK 0.6569
+Loss 0.2298, Val AUC 0.9198, PRC 0.7260, RecK 0.6513, test AUC 0.9219, PRC 0.7299, RecK 0.6600
+tensor(32167) tensor(4595) tensor(9192)
+False
+<class 'models.gnn.DCI'>
+tensor(1.4245, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3904, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3766, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3731, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3690, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3619, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3522, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3401, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3302, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3203, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3106, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3016, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2924, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2824, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2724, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2608, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2477, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2345, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2221, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2080, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1387, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1154, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0690, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0423, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0063, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9737, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9710, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9465, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9265, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9156, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9189, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9029, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8884, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8811, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8629, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8370, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8156, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7978, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7918, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7797, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7673, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7426, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7547, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7304, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7224, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6926, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6754, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6647, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6598, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6468, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6268, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6238, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6060, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5877, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6086, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5862, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5697, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5706, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5482, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5546, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5427, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5391, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5224, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5075, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4901, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4958, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4859, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4750, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4862, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4686, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4466, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4458, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4507, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4385, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4510, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4247, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4290, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4281, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4436, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4242, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4174, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4113, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4114, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3993, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4067, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3830, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4037, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3745, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3746, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3853, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4043, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3713, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3653, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3834, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3519, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3750, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3591, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3715, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3725, device='cuda:0', grad_fn=<DivBackward0>)
+Loss 0.9788, Val AUC 0.4956, PRC 0.1332, RecK 0.1106, test AUC 0.5127, PRC 0.1389, RecK 0.1354
+Loss 0.6963, Val AUC 0.5716, PRC 0.1564, RecK 0.1152, test AUC 0.5881, PRC 0.1621, RecK 0.1292
+Loss 0.6825, Val AUC 0.7256, PRC 0.3040, RecK 0.3287, test AUC 0.7208, PRC 0.3034, RecK 0.3400
+Loss 0.6550, Val AUC 0.7474, PRC 0.3383, RecK 0.3794, test AUC 0.7374, PRC 0.3393, RecK 0.3662
+Loss 0.6128, Val AUC 0.7563, PRC 0.3430, RecK 0.3717, test AUC 0.7465, PRC 0.3412, RecK 0.3669
+Loss 0.5838, Val AUC 0.7680, PRC 0.3540, RecK 0.3779, test AUC 0.7609, PRC 0.3491, RecK 0.3815
+Loss 0.5689, Val AUC 0.7821, PRC 0.3675, RecK 0.3932, test AUC 0.7787, PRC 0.3645, RecK 0.3877
+Loss 0.5590, Val AUC 0.7933, PRC 0.3821, RecK 0.3994, test AUC 0.7931, PRC 0.3797, RecK 0.3923
+Loss 0.5451, Val AUC 0.7998, PRC 0.3911, RecK 0.3948, test AUC 0.8025, PRC 0.3906, RecK 0.3962
+Loss 0.5289, Val AUC 0.8040, PRC 0.3983, RecK 0.3978, test AUC 0.8088, PRC 0.4003, RecK 0.3977
+Loss 0.5194, Val AUC 0.8075, PRC 0.4084, RecK 0.4055, test AUC 0.8137, PRC 0.4111, RecK 0.3985
+Loss 0.5187, Val AUC 0.8110, PRC 0.4192, RecK 0.4117, test AUC 0.8184, PRC 0.4227, RecK 0.4069
+Loss 0.5175, Val AUC 0.8152, PRC 0.4311, RecK 0.4132, test AUC 0.8234, PRC 0.4357, RecK 0.4208
+Loss 0.5091, Val AUC 0.8201, PRC 0.4455, RecK 0.4194, test AUC 0.8285, PRC 0.4492, RecK 0.4346
+Loss 0.4978, Val AUC 0.8246, PRC 0.4581, RecK 0.4393, test AUC 0.8332, PRC 0.4621, RecK 0.4454
+Loss 0.4904, Val AUC 0.8283, PRC 0.4678, RecK 0.4378, test AUC 0.8368, PRC 0.4730, RecK 0.4531
+Loss 0.4880, Val AUC 0.8308, PRC 0.4742, RecK 0.4409, test AUC 0.8390, PRC 0.4811, RecK 0.4623
+Loss 0.4872, Val AUC 0.8324, PRC 0.4800, RecK 0.4470, test AUC 0.8406, PRC 0.4876, RecK 0.4638
+Loss 0.4846, Val AUC 0.8341, PRC 0.4851, RecK 0.4485, test AUC 0.8422, PRC 0.4935, RecK 0.4669
+Loss 0.4801, Val AUC 0.8359, PRC 0.4898, RecK 0.4455, test AUC 0.8441, PRC 0.4993, RecK 0.4746
+Loss 0.4756, Val AUC 0.8380, PRC 0.4942, RecK 0.4424, test AUC 0.8463, PRC 0.5050, RecK 0.4708
+Loss 0.4727, Val AUC 0.8403, PRC 0.4998, RecK 0.4501, test AUC 0.8488, PRC 0.5115, RecK 0.4777
+Loss 0.4706, Val AUC 0.8428, PRC 0.5057, RecK 0.4562, test AUC 0.8514, PRC 0.5178, RecK 0.4823
+Loss 0.4678, Val AUC 0.8449, PRC 0.5107, RecK 0.4654, test AUC 0.8536, PRC 0.5238, RecK 0.4846
+Loss 0.4640, Val AUC 0.8466, PRC 0.5162, RecK 0.4731, test AUC 0.8553, PRC 0.5282, RecK 0.4838
+Loss 0.4603, Val AUC 0.8479, PRC 0.5195, RecK 0.4731, test AUC 0.8566, PRC 0.5306, RecK 0.4854
+Loss 0.4580, Val AUC 0.8489, PRC 0.5222, RecK 0.4747, test AUC 0.8577, PRC 0.5325, RecK 0.4846
+Loss 0.4565, Val AUC 0.8503, PRC 0.5245, RecK 0.4747, test AUC 0.8590, PRC 0.5355, RecK 0.4885
+Loss 0.4542, Val AUC 0.8520, PRC 0.5272, RecK 0.4808, test AUC 0.8607, PRC 0.5393, RecK 0.4923
+Loss 0.4510, Val AUC 0.8539, PRC 0.5298, RecK 0.4839, test AUC 0.8626, PRC 0.5438, RecK 0.4946
+Loss 0.4482, Val AUC 0.8556, PRC 0.5314, RecK 0.4885, test AUC 0.8644, PRC 0.5479, RecK 0.5015
+Loss 0.4464, Val AUC 0.8571, PRC 0.5334, RecK 0.4900, test AUC 0.8659, PRC 0.5515, RecK 0.5015
+Loss 0.4445, Val AUC 0.8587, PRC 0.5362, RecK 0.4962, test AUC 0.8674, PRC 0.5550, RecK 0.5108
+Loss 0.4417, Val AUC 0.8605, PRC 0.5392, RecK 0.4962, test AUC 0.8690, PRC 0.5584, RecK 0.5169
+Loss 0.4389, Val AUC 0.8623, PRC 0.5435, RecK 0.4977, test AUC 0.8704, PRC 0.5610, RecK 0.5154
+Loss 0.4370, Val AUC 0.8636, PRC 0.5465, RecK 0.5023, test AUC 0.8715, PRC 0.5631, RecK 0.5231
+Loss 0.4357, Val AUC 0.8645, PRC 0.5488, RecK 0.5069, test AUC 0.8724, PRC 0.5650, RecK 0.5238
+Loss 0.4337, Val AUC 0.8654, PRC 0.5519, RecK 0.5100, test AUC 0.8736, PRC 0.5683, RecK 0.5254
+Loss 0.4313, Val AUC 0.8664, PRC 0.5560, RecK 0.5100, test AUC 0.8749, PRC 0.5725, RecK 0.5315
+Loss 0.4293, Val AUC 0.8669, PRC 0.5592, RecK 0.5161, test AUC 0.8762, PRC 0.5769, RecK 0.5308
+Loss 0.4278, Val AUC 0.8671, PRC 0.5613, RecK 0.5146, test AUC 0.8771, PRC 0.5801, RecK 0.5285
+Loss 0.4261, Val AUC 0.8671, PRC 0.5619, RecK 0.5131, test AUC 0.8778, PRC 0.5813, RecK 0.5254
+Loss 0.4245, Val AUC 0.8674, PRC 0.5630, RecK 0.5177, test AUC 0.8784, PRC 0.5822, RecK 0.5285
+Loss 0.4229, Val AUC 0.8682, PRC 0.5653, RecK 0.5192, test AUC 0.8792, PRC 0.5840, RecK 0.5300
+Loss 0.4213, Val AUC 0.8694, PRC 0.5683, RecK 0.5177, test AUC 0.8800, PRC 0.5868, RecK 0.5346
+Loss 0.4197, Val AUC 0.8705, PRC 0.5715, RecK 0.5223, test AUC 0.8808, PRC 0.5895, RecK 0.5354
+Loss 0.4185, Val AUC 0.8715, PRC 0.5740, RecK 0.5269, test AUC 0.8813, PRC 0.5914, RecK 0.5377
+Loss 0.4169, Val AUC 0.8721, PRC 0.5753, RecK 0.5330, test AUC 0.8820, PRC 0.5929, RecK 0.5377
+Loss 0.4153, Val AUC 0.8724, PRC 0.5762, RecK 0.5330, test AUC 0.8826, PRC 0.5939, RecK 0.5354
+Loss 0.4115, Val AUC 0.8736, PRC 0.5788, RecK 0.5376, test AUC 0.8840, PRC 0.5967, RecK 0.5400
+Loss 0.4101, Val AUC 0.8748, PRC 0.5812, RecK 0.5407, test AUC 0.8845, PRC 0.6000, RecK 0.5408
+Loss 0.4089, Val AUC 0.8756, PRC 0.5836, RecK 0.5438, test AUC 0.8850, PRC 0.6026, RecK 0.5415
+Loss 0.4074, Val AUC 0.8762, PRC 0.5849, RecK 0.5453, test AUC 0.8855, PRC 0.6043, RecK 0.5446
+Loss 0.4060, Val AUC 0.8765, PRC 0.5855, RecK 0.5453, test AUC 0.8860, PRC 0.6055, RecK 0.5454
+Loss 0.4047, Val AUC 0.8768, PRC 0.5864, RecK 0.5499, test AUC 0.8864, PRC 0.6066, RecK 0.5446
+Loss 0.4034, Val AUC 0.8774, PRC 0.5881, RecK 0.5561, test AUC 0.8868, PRC 0.6086, RecK 0.5454
+Loss 0.4020, Val AUC 0.8785, PRC 0.5910, RecK 0.5545, test AUC 0.8873, PRC 0.6109, RecK 0.5485
+Loss 0.4006, Val AUC 0.8794, PRC 0.5931, RecK 0.5591, test AUC 0.8877, PRC 0.6128, RecK 0.5500
+Loss 0.3994, Val AUC 0.8802, PRC 0.5944, RecK 0.5591, test AUC 0.8881, PRC 0.6140, RecK 0.5500
+Loss 0.3980, Val AUC 0.8808, PRC 0.5953, RecK 0.5607, test AUC 0.8885, PRC 0.6154, RecK 0.5531
+Loss 0.3966, Val AUC 0.8811, PRC 0.5962, RecK 0.5545, test AUC 0.8890, PRC 0.6170, RecK 0.5562
+Loss 0.3954, Val AUC 0.8816, PRC 0.5978, RecK 0.5515, test AUC 0.8894, PRC 0.6182, RecK 0.5585
+Loss 0.3939, Val AUC 0.8824, PRC 0.6005, RecK 0.5545, test AUC 0.8899, PRC 0.6198, RecK 0.5608
+Loss 0.3926, Val AUC 0.8834, PRC 0.6031, RecK 0.5561, test AUC 0.8903, PRC 0.6215, RecK 0.5600
+Loss 0.3913, Val AUC 0.8842, PRC 0.6057, RecK 0.5591, test AUC 0.8908, PRC 0.6234, RecK 0.5592
+Loss 0.3899, Val AUC 0.8847, PRC 0.6074, RecK 0.5607, test AUC 0.8913, PRC 0.6252, RecK 0.5631
+Loss 0.3885, Val AUC 0.8849, PRC 0.6077, RecK 0.5591, test AUC 0.8919, PRC 0.6268, RecK 0.5623
+Loss 0.3872, Val AUC 0.8853, PRC 0.6087, RecK 0.5576, test AUC 0.8925, PRC 0.6287, RecK 0.5623
+Loss 0.3857, Val AUC 0.8861, PRC 0.6103, RecK 0.5591, test AUC 0.8929, PRC 0.6306, RecK 0.5631
+Loss 0.3844, Val AUC 0.8869, PRC 0.6123, RecK 0.5607, test AUC 0.8933, PRC 0.6322, RecK 0.5638
+Loss 0.3829, Val AUC 0.8872, PRC 0.6133, RecK 0.5622, test AUC 0.8939, PRC 0.6341, RecK 0.5638
+Loss 0.3815, Val AUC 0.8874, PRC 0.6147, RecK 0.5653, test AUC 0.8945, PRC 0.6359, RecK 0.5654
+Loss 0.3801, Val AUC 0.8878, PRC 0.6161, RecK 0.5653, test AUC 0.8950, PRC 0.6378, RecK 0.5654
+Loss 0.3786, Val AUC 0.8884, PRC 0.6175, RecK 0.5699, test AUC 0.8956, PRC 0.6396, RecK 0.5669
+Loss 0.3772, Val AUC 0.8888, PRC 0.6183, RecK 0.5699, test AUC 0.8963, PRC 0.6412, RecK 0.5669
+Loss 0.3757, Val AUC 0.8890, PRC 0.6188, RecK 0.5637, test AUC 0.8969, PRC 0.6431, RecK 0.5700
+Loss 0.3742, Val AUC 0.8892, PRC 0.6198, RecK 0.5668, test AUC 0.8973, PRC 0.6445, RecK 0.5723
+Loss 0.3727, Val AUC 0.8896, PRC 0.6211, RecK 0.5668, test AUC 0.8978, PRC 0.6459, RecK 0.5746
+Loss 0.3712, Val AUC 0.8900, PRC 0.6221, RecK 0.5653, test AUC 0.8983, PRC 0.6473, RecK 0.5754
+Loss 0.3697, Val AUC 0.8902, PRC 0.6233, RecK 0.5607, test AUC 0.8988, PRC 0.6488, RecK 0.5746
+Loss 0.3682, Val AUC 0.8904, PRC 0.6234, RecK 0.5622, test AUC 0.8993, PRC 0.6501, RecK 0.5762
+Loss 0.3667, Val AUC 0.8909, PRC 0.6245, RecK 0.5637, test AUC 0.8998, PRC 0.6518, RecK 0.5785
+Loss 0.3651, Val AUC 0.8915, PRC 0.6264, RecK 0.5668, test AUC 0.9001, PRC 0.6533, RecK 0.5823
+Loss 0.3635, Val AUC 0.8917, PRC 0.6275, RecK 0.5668, test AUC 0.9005, PRC 0.6547, RecK 0.5831
+Loss 0.3619, Val AUC 0.8920, PRC 0.6290, RecK 0.5699, test AUC 0.9009, PRC 0.6561, RecK 0.5846
+Loss 0.3603, Val AUC 0.8924, PRC 0.6307, RecK 0.5730, test AUC 0.9013, PRC 0.6573, RecK 0.5869
+Loss 0.3588, Val AUC 0.8926, PRC 0.6319, RecK 0.5760, test AUC 0.9017, PRC 0.6587, RecK 0.5892
+Loss 0.3572, Val AUC 0.8928, PRC 0.6321, RecK 0.5791, test AUC 0.9022, PRC 0.6602, RecK 0.5908
+Loss 0.3556, Val AUC 0.8931, PRC 0.6329, RecK 0.5791, test AUC 0.9027, PRC 0.6614, RecK 0.5900
+Loss 0.3540, Val AUC 0.8936, PRC 0.6346, RecK 0.5791, test AUC 0.9032, PRC 0.6630, RecK 0.5908
+Loss 0.3513, Val AUC 0.8942, PRC 0.6359, RecK 0.5745, test AUC 0.9042, PRC 0.6658, RecK 0.5985
+Loss 0.3531, Val AUC 0.8946, PRC 0.6376, RecK 0.5745, test AUC 0.9048, PRC 0.6677, RecK 0.5938
+Loss 0.3471, Val AUC 0.8953, PRC 0.6386, RecK 0.5714, test AUC 0.9059, PRC 0.6693, RecK 0.6031
+Loss 0.3439, Val AUC 0.8957, PRC 0.6396, RecK 0.5776, test AUC 0.9064, PRC 0.6704, RecK 0.6008
+Loss 0.3431, Val AUC 0.8958, PRC 0.6402, RecK 0.5745, test AUC 0.9069, PRC 0.6728, RecK 0.5992
+Loss 0.3390, Val AUC 0.8962, PRC 0.6405, RecK 0.5745, test AUC 0.9076, PRC 0.6738, RecK 0.5985
+Loss 0.3386, Val AUC 0.8965, PRC 0.6421, RecK 0.5714, test AUC 0.9080, PRC 0.6762, RecK 0.6015
+Loss 0.3347, Val AUC 0.8971, PRC 0.6431, RecK 0.5776, test AUC 0.9086, PRC 0.6768, RecK 0.6023
+Loss 0.3343, Val AUC 0.8974, PRC 0.6434, RecK 0.5791, test AUC 0.9089, PRC 0.6774, RecK 0.6023
+Loss 0.3343, Val AUC 0.8971, PRC 0.6441, RecK 0.5699, test AUC 0.9090, PRC 0.6793, RecK 0.6062
+Loss 0.3318, Val AUC 0.8979, PRC 0.6457, RecK 0.5806, test AUC 0.9096, PRC 0.6798, RecK 0.6046
+Loss 0.3290, Val AUC 0.8981, PRC 0.6469, RecK 0.5776, test AUC 0.9098, PRC 0.6818, RecK 0.6062
+Loss 0.3285, Val AUC 0.8980, PRC 0.6471, RecK 0.5730, test AUC 0.9100, PRC 0.6830, RecK 0.6077
+Loss 0.3267, Val AUC 0.8981, PRC 0.6475, RecK 0.5760, test AUC 0.9104, PRC 0.6848, RecK 0.6077
+Loss 0.3239, Val AUC 0.8988, PRC 0.6492, RecK 0.5806, test AUC 0.9108, PRC 0.6855, RecK 0.6100
+Loss 0.3221, Val AUC 0.8989, PRC 0.6502, RecK 0.5791, test AUC 0.9110, PRC 0.6868, RecK 0.6108
+Loss 0.3216, Val AUC 0.8988, PRC 0.6506, RecK 0.5776, test AUC 0.9111, PRC 0.6881, RecK 0.6123
+Loss 0.3215, Val AUC 0.8994, PRC 0.6514, RecK 0.5899, test AUC 0.9113, PRC 0.6882, RecK 0.6138
+Loss 0.3206, Val AUC 0.8992, PRC 0.6527, RecK 0.5791, test AUC 0.9113, PRC 0.6895, RecK 0.6115
+Loss 0.3189, Val AUC 0.9001, PRC 0.6533, RecK 0.5929, test AUC 0.9116, PRC 0.6895, RecK 0.6131
+Loss 0.3164, Val AUC 0.8999, PRC 0.6548, RecK 0.5883, test AUC 0.9117, PRC 0.6911, RecK 0.6123
+Loss 0.3142, Val AUC 0.9002, PRC 0.6552, RecK 0.5883, test AUC 0.9119, PRC 0.6917, RecK 0.6131
+Loss 0.3127, Val AUC 0.9004, PRC 0.6567, RecK 0.5883, test AUC 0.9121, PRC 0.6925, RecK 0.6131
+Loss 0.3118, Val AUC 0.9005, PRC 0.6578, RecK 0.5868, test AUC 0.9123, PRC 0.6934, RecK 0.6138
+Loss 0.3117, Val AUC 0.9010, PRC 0.6581, RecK 0.5868, test AUC 0.9126, PRC 0.6933, RecK 0.6115
+Loss 0.3125, Val AUC 0.9007, PRC 0.6597, RecK 0.5806, test AUC 0.9124, PRC 0.6944, RecK 0.6154
+Loss 0.3151, Val AUC 0.9016, PRC 0.6599, RecK 0.5883, test AUC 0.9127, PRC 0.6930, RecK 0.6138
+Loss 0.3159, Val AUC 0.9009, PRC 0.6618, RecK 0.5822, test AUC 0.9124, PRC 0.6950, RecK 0.6138
+Loss 0.3066, Val AUC 0.9022, PRC 0.6658, RecK 0.5791, test AUC 0.9132, PRC 0.6965, RecK 0.6146
+Loss 0.3075, Val AUC 0.9019, PRC 0.6669, RecK 0.5868, test AUC 0.9131, PRC 0.6979, RecK 0.6208
+Loss 0.2989, Val AUC 0.9029, PRC 0.6682, RecK 0.5899, test AUC 0.9140, PRC 0.6995, RecK 0.6200
+Loss 0.3000, Val AUC 0.9026, PRC 0.6690, RecK 0.5899, test AUC 0.9138, PRC 0.6997, RecK 0.6223
+Loss 0.2998, Val AUC 0.9027, PRC 0.6706, RecK 0.5883, test AUC 0.9139, PRC 0.7006, RecK 0.6254
+Loss 0.2955, Val AUC 0.9038, PRC 0.6712, RecK 0.5929, test AUC 0.9144, PRC 0.6997, RecK 0.6208
+Loss 0.2938, Val AUC 0.9038, PRC 0.6715, RecK 0.5945, test AUC 0.9146, PRC 0.7009, RecK 0.6231
+Loss 0.2953, Val AUC 0.9031, PRC 0.6718, RecK 0.5899, test AUC 0.9143, PRC 0.7017, RecK 0.6285
+Loss 0.2932, Val AUC 0.9037, PRC 0.6736, RecK 0.5914, test AUC 0.9146, PRC 0.7016, RecK 0.6292
+Loss 0.2889, Val AUC 0.9047, PRC 0.6751, RecK 0.5960, test AUC 0.9149, PRC 0.7003, RecK 0.6323
+Loss 0.2895, Val AUC 0.9044, PRC 0.6759, RecK 0.5991, test AUC 0.9150, PRC 0.7015, RecK 0.6315
+Loss 0.2885, Val AUC 0.9048, PRC 0.6774, RecK 0.6006, test AUC 0.9152, PRC 0.7019, RecK 0.6338
+Loss 0.2862, Val AUC 0.9056, PRC 0.6776, RecK 0.6037, test AUC 0.9155, PRC 0.7012, RecK 0.6323
+Loss 0.2827, Val AUC 0.9055, PRC 0.6788, RecK 0.6052, test AUC 0.9159, PRC 0.7034, RecK 0.6369
+Loss 0.2842, Val AUC 0.9065, PRC 0.6792, RecK 0.6037, test AUC 0.9163, PRC 0.7028, RecK 0.6400
+Loss 0.2837, Val AUC 0.9059, PRC 0.6808, RecK 0.6052, test AUC 0.9164, PRC 0.7053, RecK 0.6431
+Loss 0.2802, Val AUC 0.9061, PRC 0.6813, RecK 0.6098, test AUC 0.9168, PRC 0.7066, RecK 0.6431
+Loss 0.2773, Val AUC 0.9071, PRC 0.6817, RecK 0.6114, test AUC 0.9173, PRC 0.7059, RecK 0.6431
+Loss 0.2752, Val AUC 0.9068, PRC 0.6822, RecK 0.6083, test AUC 0.9173, PRC 0.7069, RecK 0.6423
+Loss 0.2744, Val AUC 0.9073, PRC 0.6836, RecK 0.6129, test AUC 0.9172, PRC 0.7064, RecK 0.6438
+Loss 0.2771, Val AUC 0.9080, PRC 0.6836, RecK 0.6144, test AUC 0.9172, PRC 0.7047, RecK 0.6392
+Loss 0.2774, Val AUC 0.9070, PRC 0.6851, RecK 0.6160, test AUC 0.9172, PRC 0.7086, RecK 0.6469
+Loss 0.2750, Val AUC 0.9079, PRC 0.6874, RecK 0.6144, test AUC 0.9176, PRC 0.7100, RecK 0.6446
+Loss 0.2673, Val AUC 0.9085, PRC 0.6879, RecK 0.6175, test AUC 0.9181, PRC 0.7109, RecK 0.6454
+Loss 0.2671, Val AUC 0.9087, PRC 0.6890, RecK 0.6175, test AUC 0.9180, PRC 0.7113, RecK 0.6469
+Loss 0.2695, Val AUC 0.9086, PRC 0.6905, RecK 0.6175, test AUC 0.9180, PRC 0.7123, RecK 0.6462
+Loss 0.2666, Val AUC 0.9086, PRC 0.6906, RecK 0.6190, test AUC 0.9181, PRC 0.7125, RecK 0.6454
+Loss 0.2637, Val AUC 0.9099, PRC 0.6919, RecK 0.6144, test AUC 0.9185, PRC 0.7111, RecK 0.6438
+Loss 0.2615, Val AUC 0.9098, PRC 0.6933, RecK 0.6221, test AUC 0.9184, PRC 0.7125, RecK 0.6485
+Loss 0.2625, Val AUC 0.9093, PRC 0.6938, RecK 0.6190, test AUC 0.9180, PRC 0.7122, RecK 0.6469
+Loss 0.2634, Val AUC 0.9100, PRC 0.6962, RecK 0.6206, test AUC 0.9183, PRC 0.7132, RecK 0.6477
+Loss 0.2594, Val AUC 0.9107, PRC 0.6979, RecK 0.6175, test AUC 0.9186, PRC 0.7141, RecK 0.6462
+Loss 0.2543, Val AUC 0.9113, PRC 0.6993, RecK 0.6206, test AUC 0.9188, PRC 0.7152, RecK 0.6492
+Loss 0.2558, Val AUC 0.9110, PRC 0.6994, RecK 0.6160, test AUC 0.9187, PRC 0.7159, RecK 0.6500
+Loss 0.2576, Val AUC 0.9117, PRC 0.7017, RecK 0.6206, test AUC 0.9188, PRC 0.7170, RecK 0.6492
+Loss 0.2556, Val AUC 0.9121, PRC 0.7024, RecK 0.6206, test AUC 0.9190, PRC 0.7173, RecK 0.6485
+Loss 0.2493, Val AUC 0.9124, PRC 0.7031, RecK 0.6175, test AUC 0.9194, PRC 0.7185, RecK 0.6546
+tensor(32167) tensor(4595) tensor(9192)
+False
+<class 'models.gnn.DCI'>
+tensor(1.3999, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3860, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3754, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3659, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3569, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3481, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3396, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3306, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3202, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3100, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2990, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2863, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2731, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2584, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2426, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2267, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2087, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1892, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1707, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1487, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0793, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0294, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0003, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9588, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9289, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9051, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8909, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8738, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8669, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8557, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8355, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8224, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7999, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7831, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7718, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7527, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7437, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7398, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7140, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7071, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6790, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6585, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6571, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6396, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6361, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6032, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5911, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5970, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5768, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5724, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5636, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5458, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5543, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5295, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5075, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5239, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4926, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5003, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5056, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4880, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4742, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4740, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4520, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4554, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4364, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4196, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4420, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4379, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4186, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4243, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3926, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4116, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4223, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3997, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3979, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3991, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3770, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3933, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3846, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3786, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3827, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3682, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3655, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3484, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3780, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3609, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3519, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3512, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3468, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3547, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3512, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3387, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3592, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3480, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3250, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3198, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3600, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3232, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3226, device='cuda:0', grad_fn=<DivBackward0>)
+Loss 0.8555, Val AUC 0.3936, PRC 0.1133, RecK 0.1198, test AUC 0.4040, PRC 0.1164, RecK 0.1269
+Loss 0.7016, Val AUC 0.5498, PRC 0.1690, RecK 0.1813, test AUC 0.5538, PRC 0.1719, RecK 0.1808
+Loss 0.6753, Val AUC 0.6820, PRC 0.2748, RecK 0.2919, test AUC 0.6743, PRC 0.2490, RecK 0.2815
+Loss 0.6258, Val AUC 0.7356, PRC 0.3311, RecK 0.3425, test AUC 0.7307, PRC 0.3053, RecK 0.3392
+Loss 0.5937, Val AUC 0.7619, PRC 0.3480, RecK 0.3717, test AUC 0.7597, PRC 0.3316, RecK 0.3569
+Loss 0.5766, Val AUC 0.7820, PRC 0.3568, RecK 0.3687, test AUC 0.7833, PRC 0.3437, RecK 0.3646
+Loss 0.5596, Val AUC 0.7928, PRC 0.3667, RecK 0.3779, test AUC 0.7976, PRC 0.3552, RecK 0.3731
+Loss 0.5389, Val AUC 0.7974, PRC 0.3790, RecK 0.3932, test AUC 0.8040, PRC 0.3682, RecK 0.3854
+Loss 0.5258, Val AUC 0.8002, PRC 0.3923, RecK 0.3963, test AUC 0.8083, PRC 0.3846, RecK 0.3877
+Loss 0.5238, Val AUC 0.8040, PRC 0.4102, RecK 0.4040, test AUC 0.8128, PRC 0.4028, RecK 0.3954
+Loss 0.5210, Val AUC 0.8096, PRC 0.4292, RecK 0.4117, test AUC 0.8182, PRC 0.4208, RecK 0.4023
+Loss 0.5125, Val AUC 0.8159, PRC 0.4462, RecK 0.4240, test AUC 0.8238, PRC 0.4368, RecK 0.4154
+Loss 0.5066, Val AUC 0.8213, PRC 0.4589, RecK 0.4332, test AUC 0.8284, PRC 0.4502, RecK 0.4285
+Loss 0.5045, Val AUC 0.8256, PRC 0.4674, RecK 0.4439, test AUC 0.8316, PRC 0.4611, RecK 0.4492
+Loss 0.4986, Val AUC 0.8289, PRC 0.4747, RecK 0.4439, test AUC 0.8347, PRC 0.4715, RecK 0.4538
+Loss 0.4891, Val AUC 0.8314, PRC 0.4807, RecK 0.4424, test AUC 0.8377, PRC 0.4795, RecK 0.4477
+Loss 0.4824, Val AUC 0.8334, PRC 0.4839, RecK 0.4439, test AUC 0.8407, PRC 0.4870, RecK 0.4469
+Loss 0.4793, Val AUC 0.8359, PRC 0.4888, RecK 0.4393, test AUC 0.8440, PRC 0.4945, RecK 0.4477
+Loss 0.4756, Val AUC 0.8392, PRC 0.4964, RecK 0.4485, test AUC 0.8474, PRC 0.5038, RecK 0.4554
+Loss 0.4718, Val AUC 0.8421, PRC 0.5052, RecK 0.4593, test AUC 0.8501, PRC 0.5131, RecK 0.4638
+Loss 0.4703, Val AUC 0.8440, PRC 0.5120, RecK 0.4670, test AUC 0.8516, PRC 0.5186, RecK 0.4677
+Loss 0.4688, Val AUC 0.8455, PRC 0.5159, RecK 0.4685, test AUC 0.8525, PRC 0.5207, RecK 0.4654
+Loss 0.4646, Val AUC 0.8471, PRC 0.5182, RecK 0.4716, test AUC 0.8534, PRC 0.5228, RecK 0.4700
+Loss 0.4604, Val AUC 0.8490, PRC 0.5204, RecK 0.4700, test AUC 0.8546, PRC 0.5253, RecK 0.4723
+Loss 0.4581, Val AUC 0.8508, PRC 0.5235, RecK 0.4777, test AUC 0.8557, PRC 0.5290, RecK 0.4738
+Loss 0.4554, Val AUC 0.8528, PRC 0.5271, RecK 0.4839, test AUC 0.8573, PRC 0.5333, RecK 0.4777
+Loss 0.4516, Val AUC 0.8551, PRC 0.5317, RecK 0.4885, test AUC 0.8596, PRC 0.5389, RecK 0.4908
+Loss 0.4485, Val AUC 0.8576, PRC 0.5363, RecK 0.4900, test AUC 0.8625, PRC 0.5445, RecK 0.4992
+Loss 0.4462, Val AUC 0.8598, PRC 0.5394, RecK 0.4931, test AUC 0.8654, PRC 0.5495, RecK 0.5077
+Loss 0.4431, Val AUC 0.8618, PRC 0.5418, RecK 0.4916, test AUC 0.8680, PRC 0.5541, RecK 0.5138
+Loss 0.4402, Val AUC 0.8633, PRC 0.5433, RecK 0.4946, test AUC 0.8702, PRC 0.5580, RecK 0.5185
+Loss 0.4381, Val AUC 0.8648, PRC 0.5458, RecK 0.4977, test AUC 0.8719, PRC 0.5605, RecK 0.5238
+Loss 0.4353, Val AUC 0.8665, PRC 0.5493, RecK 0.5038, test AUC 0.8734, PRC 0.5633, RecK 0.5231
+Loss 0.4320, Val AUC 0.8683, PRC 0.5534, RecK 0.5023, test AUC 0.8744, PRC 0.5655, RecK 0.5192
+Loss 0.4299, Val AUC 0.8698, PRC 0.5575, RecK 0.5054, test AUC 0.8751, PRC 0.5673, RecK 0.5177
+Loss 0.4279, Val AUC 0.8710, PRC 0.5613, RecK 0.5115, test AUC 0.8756, PRC 0.5684, RecK 0.5223
+Loss 0.4255, Val AUC 0.8721, PRC 0.5642, RecK 0.5069, test AUC 0.8765, PRC 0.5694, RecK 0.5238
+Loss 0.4236, Val AUC 0.8731, PRC 0.5662, RecK 0.5146, test AUC 0.8776, PRC 0.5709, RecK 0.5246
+Loss 0.4215, Val AUC 0.8741, PRC 0.5680, RecK 0.5223, test AUC 0.8789, PRC 0.5737, RecK 0.5323
+Loss 0.4191, Val AUC 0.8751, PRC 0.5708, RecK 0.5253, test AUC 0.8803, PRC 0.5780, RecK 0.5377
+Loss 0.4172, Val AUC 0.8760, PRC 0.5741, RecK 0.5284, test AUC 0.8814, PRC 0.5828, RecK 0.5408
+Loss 0.4149, Val AUC 0.8768, PRC 0.5774, RecK 0.5361, test AUC 0.8823, PRC 0.5878, RecK 0.5438
+Loss 0.4128, Val AUC 0.8775, PRC 0.5805, RecK 0.5361, test AUC 0.8831, PRC 0.5920, RecK 0.5438
+Loss 0.4111, Val AUC 0.8781, PRC 0.5833, RecK 0.5361, test AUC 0.8838, PRC 0.5963, RecK 0.5500
+Loss 0.4090, Val AUC 0.8789, PRC 0.5870, RecK 0.5376, test AUC 0.8848, PRC 0.6010, RecK 0.5531
+Loss 0.4071, Val AUC 0.8798, PRC 0.5907, RecK 0.5392, test AUC 0.8859, PRC 0.6061, RecK 0.5538
+Loss 0.4049, Val AUC 0.8804, PRC 0.5942, RecK 0.5422, test AUC 0.8869, PRC 0.6106, RecK 0.5569
+Loss 0.4029, Val AUC 0.8811, PRC 0.5970, RecK 0.5469, test AUC 0.8877, PRC 0.6146, RecK 0.5577
+Loss 0.4010, Val AUC 0.8818, PRC 0.5997, RecK 0.5561, test AUC 0.8883, PRC 0.6185, RecK 0.5592
+Loss 0.3990, Val AUC 0.8824, PRC 0.6017, RecK 0.5576, test AUC 0.8889, PRC 0.6214, RecK 0.5600
+Loss 0.3969, Val AUC 0.8828, PRC 0.6028, RecK 0.5622, test AUC 0.8895, PRC 0.6241, RecK 0.5631
+Loss 0.3948, Val AUC 0.8832, PRC 0.6035, RecK 0.5576, test AUC 0.8903, PRC 0.6262, RecK 0.5638
+Loss 0.3929, Val AUC 0.8835, PRC 0.6047, RecK 0.5576, test AUC 0.8910, PRC 0.6282, RecK 0.5654
+Loss 0.3909, Val AUC 0.8839, PRC 0.6059, RecK 0.5545, test AUC 0.8917, PRC 0.6304, RecK 0.5692
+Loss 0.3890, Val AUC 0.8846, PRC 0.6079, RecK 0.5530, test AUC 0.8925, PRC 0.6329, RecK 0.5738
+Loss 0.3870, Val AUC 0.8853, PRC 0.6118, RecK 0.5561, test AUC 0.8931, PRC 0.6360, RecK 0.5754
+Loss 0.3850, Val AUC 0.8861, PRC 0.6158, RecK 0.5576, test AUC 0.8938, PRC 0.6388, RecK 0.5777
+Loss 0.3830, Val AUC 0.8868, PRC 0.6194, RecK 0.5622, test AUC 0.8943, PRC 0.6414, RecK 0.5762
+Loss 0.3810, Val AUC 0.8873, PRC 0.6219, RecK 0.5622, test AUC 0.8948, PRC 0.6433, RecK 0.5808
+Loss 0.3791, Val AUC 0.8879, PRC 0.6241, RecK 0.5668, test AUC 0.8953, PRC 0.6452, RecK 0.5800
+Loss 0.3771, Val AUC 0.8887, PRC 0.6257, RecK 0.5745, test AUC 0.8957, PRC 0.6470, RecK 0.5800
+Loss 0.3752, Val AUC 0.8893, PRC 0.6274, RecK 0.5776, test AUC 0.8961, PRC 0.6485, RecK 0.5777
+Loss 0.3733, Val AUC 0.8899, PRC 0.6298, RecK 0.5776, test AUC 0.8967, PRC 0.6506, RecK 0.5769
+Loss 0.3714, Val AUC 0.8905, PRC 0.6326, RecK 0.5806, test AUC 0.8973, PRC 0.6524, RecK 0.5777
+Loss 0.3695, Val AUC 0.8911, PRC 0.6346, RecK 0.5806, test AUC 0.8980, PRC 0.6539, RecK 0.5792
+Loss 0.3677, Val AUC 0.8916, PRC 0.6367, RecK 0.5776, test AUC 0.8986, PRC 0.6551, RecK 0.5808
+Loss 0.3658, Val AUC 0.8920, PRC 0.6379, RecK 0.5791, test AUC 0.8992, PRC 0.6564, RecK 0.5838
+Loss 0.3640, Val AUC 0.8923, PRC 0.6395, RecK 0.5822, test AUC 0.8998, PRC 0.6584, RecK 0.5838
+Loss 0.3621, Val AUC 0.8929, PRC 0.6409, RecK 0.5868, test AUC 0.9002, PRC 0.6601, RecK 0.5862
+Loss 0.3602, Val AUC 0.8935, PRC 0.6418, RecK 0.5868, test AUC 0.9006, PRC 0.6614, RecK 0.5854
+Loss 0.3584, Val AUC 0.8940, PRC 0.6433, RecK 0.5853, test AUC 0.9011, PRC 0.6629, RecK 0.5892
+Loss 0.3566, Val AUC 0.8944, PRC 0.6441, RecK 0.5899, test AUC 0.9016, PRC 0.6643, RecK 0.5900
+Loss 0.3548, Val AUC 0.8947, PRC 0.6455, RecK 0.5883, test AUC 0.9022, PRC 0.6658, RecK 0.5900
+Loss 0.3519, Val AUC 0.8956, PRC 0.6482, RecK 0.5914, test AUC 0.9033, PRC 0.6686, RecK 0.5938
+Loss 0.3539, Val AUC 0.8960, PRC 0.6520, RecK 0.5899, test AUC 0.9042, PRC 0.6719, RecK 0.5969
+Loss 0.3462, Val AUC 0.8969, PRC 0.6540, RecK 0.5899, test AUC 0.9054, PRC 0.6738, RecK 0.5985
+Loss 0.3434, Val AUC 0.8972, PRC 0.6548, RecK 0.5960, test AUC 0.9058, PRC 0.6753, RecK 0.5977
+Loss 0.3434, Val AUC 0.8977, PRC 0.6571, RecK 0.5929, test AUC 0.9064, PRC 0.6772, RecK 0.6008
+Loss 0.3384, Val AUC 0.8983, PRC 0.6585, RecK 0.5991, test AUC 0.9067, PRC 0.6781, RecK 0.6015
+Loss 0.3394, Val AUC 0.8986, PRC 0.6594, RecK 0.6022, test AUC 0.9069, PRC 0.6785, RecK 0.6015
+Loss 0.3392, Val AUC 0.8985, PRC 0.6614, RecK 0.5975, test AUC 0.9072, PRC 0.6790, RecK 0.6038
+Loss 0.3335, Val AUC 0.8990, PRC 0.6615, RecK 0.5991, test AUC 0.9080, PRC 0.6810, RecK 0.6046
+Loss 0.3344, Val AUC 0.8991, PRC 0.6641, RecK 0.5991, test AUC 0.9082, PRC 0.6823, RecK 0.6031
+Loss 0.3286, Val AUC 0.8998, PRC 0.6647, RecK 0.5991, test AUC 0.9086, PRC 0.6839, RecK 0.6062
+Loss 0.3288, Val AUC 0.8999, PRC 0.6656, RecK 0.5991, test AUC 0.9088, PRC 0.6846, RecK 0.6054
+Loss 0.3256, Val AUC 0.9005, PRC 0.6669, RecK 0.6037, test AUC 0.9092, PRC 0.6850, RecK 0.6077
+Loss 0.3232, Val AUC 0.9006, PRC 0.6671, RecK 0.6052, test AUC 0.9093, PRC 0.6857, RecK 0.6108
+Loss 0.3226, Val AUC 0.9009, PRC 0.6677, RecK 0.6114, test AUC 0.9093, PRC 0.6860, RecK 0.6108
+Loss 0.3181, Val AUC 0.9011, PRC 0.6687, RecK 0.6144, test AUC 0.9097, PRC 0.6867, RecK 0.6115
+Loss 0.3130, Val AUC 0.9009, PRC 0.6692, RecK 0.6206, test AUC 0.9101, PRC 0.6886, RecK 0.6054
+Loss 0.3072, Val AUC 0.9010, PRC 0.6697, RecK 0.6206, test AUC 0.9104, PRC 0.6897, RecK 0.6069
+Loss 0.3059, Val AUC 0.9012, PRC 0.6707, RecK 0.6206, test AUC 0.9104, PRC 0.6903, RecK 0.6085
+Loss 0.3049, Val AUC 0.9012, PRC 0.6717, RecK 0.6237, test AUC 0.9104, PRC 0.6908, RecK 0.6100
+Loss 0.3046, Val AUC 0.9011, PRC 0.6725, RecK 0.6252, test AUC 0.9106, PRC 0.6918, RecK 0.6085
+Loss 0.3153, Val AUC 0.9011, PRC 0.6740, RecK 0.6237, test AUC 0.9108, PRC 0.6923, RecK 0.6115
+Loss 0.3084, Val AUC 0.9020, PRC 0.6782, RecK 0.6206, test AUC 0.9118, PRC 0.6950, RecK 0.6169
+Loss 0.3071, Val AUC 0.9021, PRC 0.6783, RecK 0.6237, test AUC 0.9116, PRC 0.6957, RecK 0.6208
+Loss 0.2955, Val AUC 0.9029, PRC 0.6802, RecK 0.6221, test AUC 0.9125, PRC 0.6975, RecK 0.6231
+Loss 0.2968, Val AUC 0.9030, PRC 0.6802, RecK 0.6252, test AUC 0.9128, PRC 0.6988, RecK 0.6238
+Loss 0.2916, Val AUC 0.9029, PRC 0.6814, RecK 0.6267, test AUC 0.9128, PRC 0.6993, RecK 0.6246
+Loss 0.2962, Val AUC 0.9030, PRC 0.6840, RecK 0.6313, test AUC 0.9128, PRC 0.6997, RecK 0.6277
+Loss 0.2915, Val AUC 0.9033, PRC 0.6847, RecK 0.6298, test AUC 0.9129, PRC 0.7007, RecK 0.6292
+Loss 0.2837, Val AUC 0.9041, PRC 0.6857, RecK 0.6283, test AUC 0.9134, PRC 0.7027, RecK 0.6315
+Loss 0.2822, Val AUC 0.9043, PRC 0.6863, RecK 0.6313, test AUC 0.9135, PRC 0.7037, RecK 0.6300
+Loss 0.2796, Val AUC 0.9043, PRC 0.6865, RecK 0.6267, test AUC 0.9136, PRC 0.7041, RecK 0.6285
+Loss 0.2760, Val AUC 0.9048, PRC 0.6874, RecK 0.6283, test AUC 0.9137, PRC 0.7045, RecK 0.6354
+Loss 0.2750, Val AUC 0.9051, PRC 0.6877, RecK 0.6252, test AUC 0.9138, PRC 0.7048, RecK 0.6338
+Loss 0.2717, Val AUC 0.9054, PRC 0.6890, RecK 0.6313, test AUC 0.9137, PRC 0.7058, RecK 0.6354
+Loss 0.2706, Val AUC 0.9057, PRC 0.6898, RecK 0.6298, test AUC 0.9135, PRC 0.7055, RecK 0.6369
+Loss 0.2687, Val AUC 0.9058, PRC 0.6899, RecK 0.6313, test AUC 0.9137, PRC 0.7063, RecK 0.6346
+Loss 0.2672, Val AUC 0.9061, PRC 0.6901, RecK 0.6359, test AUC 0.9136, PRC 0.7059, RecK 0.6392
+Loss 0.2658, Val AUC 0.9062, PRC 0.6911, RecK 0.6359, test AUC 0.9136, PRC 0.7063, RecK 0.6408
+Loss 0.2634, Val AUC 0.9063, PRC 0.6914, RecK 0.6375, test AUC 0.9134, PRC 0.7064, RecK 0.6400
+Loss 0.2629, Val AUC 0.9064, PRC 0.6921, RecK 0.6436, test AUC 0.9136, PRC 0.7068, RecK 0.6362
+Loss 0.2678, Val AUC 0.9066, PRC 0.6930, RecK 0.6406, test AUC 0.9139, PRC 0.7071, RecK 0.6400
+Loss 0.2830, Val AUC 0.9071, PRC 0.6950, RecK 0.6436, test AUC 0.9143, PRC 0.7085, RecK 0.6400
+Loss 0.2629, Val AUC 0.9080, PRC 0.6976, RecK 0.6467, test AUC 0.9153, PRC 0.7114, RecK 0.6415
+Loss 0.2696, Val AUC 0.9073, PRC 0.6983, RecK 0.6421, test AUC 0.9145, PRC 0.7103, RecK 0.6392
+Loss 0.2529, Val AUC 0.9087, PRC 0.7005, RecK 0.6421, test AUC 0.9150, PRC 0.7135, RecK 0.6446
+Loss 0.2536, Val AUC 0.9086, PRC 0.7007, RecK 0.6513, test AUC 0.9143, PRC 0.7115, RecK 0.6438
+Loss 0.2475, Val AUC 0.9093, PRC 0.7011, RecK 0.6528, test AUC 0.9145, PRC 0.7131, RecK 0.6408
+Loss 0.2443, Val AUC 0.9096, PRC 0.7025, RecK 0.6513, test AUC 0.9150, PRC 0.7147, RecK 0.6431
+Loss 0.2419, Val AUC 0.9098, PRC 0.7034, RecK 0.6482, test AUC 0.9151, PRC 0.7151, RecK 0.6431
+Loss 0.2417, Val AUC 0.9100, PRC 0.7037, RecK 0.6498, test AUC 0.9149, PRC 0.7148, RecK 0.6438
+Loss 0.2403, Val AUC 0.9101, PRC 0.7043, RecK 0.6452, test AUC 0.9149, PRC 0.7153, RecK 0.6462
+Loss 0.2384, Val AUC 0.9102, PRC 0.7043, RecK 0.6513, test AUC 0.9148, PRC 0.7150, RecK 0.6431
+tensor(32167) tensor(4595) tensor(9192)
+False
+<class 'models.gnn.DCI'>
+tensor(1.4833, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.4364, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.4063, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3889, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3790, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3741, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3673, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3595, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3510, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3398, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3298, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3199, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3109, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3026, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2946, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2870, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2774, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2666, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2553, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2423, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1161, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0922, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0598, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0289, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0022, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9742, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9574, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9475, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9350, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9291, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9209, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9116, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9010, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8849, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8659, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8527, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8347, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8196, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8054, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8013, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8005, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7869, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7771, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7530, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7392, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7211, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7135, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7011, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6854, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6759, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6684, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6429, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6414, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6363, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6169, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6221, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6099, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5782, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5661, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5654, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5798, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5449, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5474, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5505, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5397, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5112, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5140, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4852, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4964, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5118, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4829, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4885, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4693, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4812, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4385, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4491, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4366, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4363, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4259, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4283, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4393, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4300, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4173, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4132, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3967, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4005, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3875, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3774, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3689, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3814, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3773, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3636, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3898, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3502, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3738, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3584, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3706, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3674, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3529, device='cuda:0', grad_fn=<DivBackward0>)
+Loss 0.8280, Val AUC 0.5743, PRC 0.1514, RecK 0.1229, test AUC 0.5857, PRC 0.1571, RecK 0.1408
+Loss 0.6880, Val AUC 0.7270, PRC 0.2612, RecK 0.3088, test AUC 0.7332, PRC 0.2688, RecK 0.3038
+Loss 0.6381, Val AUC 0.7773, PRC 0.3981, RecK 0.4132, test AUC 0.7664, PRC 0.3865, RecK 0.3977
+Loss 0.5868, Val AUC 0.7845, PRC 0.4063, RecK 0.4255, test AUC 0.7713, PRC 0.3888, RecK 0.4023
+Loss 0.5758, Val AUC 0.7920, PRC 0.4103, RecK 0.4163, test AUC 0.7816, PRC 0.3954, RecK 0.4038
+Loss 0.5626, Val AUC 0.8064, PRC 0.4254, RecK 0.4163, test AUC 0.8005, PRC 0.4141, RecK 0.4177
+Loss 0.5324, Val AUC 0.8175, PRC 0.4425, RecK 0.4270, test AUC 0.8175, PRC 0.4360, RecK 0.4346
+Loss 0.5101, Val AUC 0.8213, PRC 0.4539, RecK 0.4316, test AUC 0.8258, PRC 0.4516, RecK 0.4431
+Loss 0.5085, Val AUC 0.8212, PRC 0.4564, RecK 0.4347, test AUC 0.8280, PRC 0.4582, RecK 0.4377
+Loss 0.5081, Val AUC 0.8241, PRC 0.4604, RecK 0.4255, test AUC 0.8335, PRC 0.4713, RecK 0.4408
+Loss 0.4938, Val AUC 0.8296, PRC 0.4697, RecK 0.4347, test AUC 0.8394, PRC 0.4831, RecK 0.4508
+Loss 0.4837, Val AUC 0.8352, PRC 0.4786, RecK 0.4378, test AUC 0.8448, PRC 0.4932, RecK 0.4577
+Loss 0.4811, Val AUC 0.8394, PRC 0.4870, RecK 0.4578, test AUC 0.8484, PRC 0.5006, RecK 0.4677
+Loss 0.4788, Val AUC 0.8421, PRC 0.4933, RecK 0.4608, test AUC 0.8503, PRC 0.5060, RecK 0.4769
+Loss 0.4724, Val AUC 0.8445, PRC 0.4990, RecK 0.4639, test AUC 0.8517, PRC 0.5108, RecK 0.4769
+Loss 0.4654, Val AUC 0.8472, PRC 0.5054, RecK 0.4654, test AUC 0.8540, PRC 0.5159, RecK 0.4823
+Loss 0.4619, Val AUC 0.8503, PRC 0.5124, RecK 0.4731, test AUC 0.8574, PRC 0.5234, RecK 0.4892
+Loss 0.4591, Val AUC 0.8538, PRC 0.5201, RecK 0.4854, test AUC 0.8614, PRC 0.5326, RecK 0.4923
+Loss 0.4542, Val AUC 0.8568, PRC 0.5284, RecK 0.4977, test AUC 0.8647, PRC 0.5417, RecK 0.5023
+Loss 0.4503, Val AUC 0.8590, PRC 0.5342, RecK 0.5038, test AUC 0.8668, PRC 0.5481, RecK 0.5138
+Loss 0.4489, Val AUC 0.8610, PRC 0.5383, RecK 0.5115, test AUC 0.8680, PRC 0.5529, RecK 0.5192
+Loss 0.4468, Val AUC 0.8635, PRC 0.5453, RecK 0.5146, test AUC 0.8693, PRC 0.5584, RecK 0.5246
+Loss 0.4428, Val AUC 0.8662, PRC 0.5529, RecK 0.5207, test AUC 0.8709, PRC 0.5643, RecK 0.5292
+Loss 0.4393, Val AUC 0.8687, PRC 0.5593, RecK 0.5192, test AUC 0.8722, PRC 0.5682, RecK 0.5277
+Loss 0.4379, Val AUC 0.8703, PRC 0.5611, RecK 0.5192, test AUC 0.8729, PRC 0.5696, RecK 0.5238
+Loss 0.4364, Val AUC 0.8713, PRC 0.5623, RecK 0.5146, test AUC 0.8734, PRC 0.5695, RecK 0.5200
+Loss 0.4337, Val AUC 0.8720, PRC 0.5630, RecK 0.5115, test AUC 0.8741, PRC 0.5689, RecK 0.5215
+Loss 0.4259, Val AUC 0.8747, PRC 0.5655, RecK 0.5346, test AUC 0.8780, PRC 0.5692, RecK 0.5308
+Loss 0.4241, Val AUC 0.8757, PRC 0.5718, RecK 0.5438, test AUC 0.8790, PRC 0.5750, RecK 0.5308
+Loss 0.4228, Val AUC 0.8766, PRC 0.5785, RecK 0.5484, test AUC 0.8799, PRC 0.5808, RecK 0.5331
+Loss 0.4209, Val AUC 0.8775, PRC 0.5841, RecK 0.5469, test AUC 0.8809, PRC 0.5851, RecK 0.5377
+Loss 0.4190, Val AUC 0.8780, PRC 0.5888, RecK 0.5422, test AUC 0.8818, PRC 0.5881, RecK 0.5362
+Loss 0.4179, Val AUC 0.8784, PRC 0.5912, RecK 0.5422, test AUC 0.8825, PRC 0.5908, RecK 0.5400
+Loss 0.4166, Val AUC 0.8789, PRC 0.5943, RecK 0.5361, test AUC 0.8830, PRC 0.5943, RecK 0.5431
+Loss 0.4145, Val AUC 0.8796, PRC 0.5977, RecK 0.5376, test AUC 0.8837, PRC 0.5981, RecK 0.5415
+Loss 0.4128, Val AUC 0.8804, PRC 0.5999, RecK 0.5392, test AUC 0.8843, PRC 0.6007, RecK 0.5400
+Loss 0.4114, Val AUC 0.8810, PRC 0.6003, RecK 0.5484, test AUC 0.8849, PRC 0.6021, RecK 0.5415
+Loss 0.4095, Val AUC 0.8814, PRC 0.6007, RecK 0.5515, test AUC 0.8856, PRC 0.6028, RecK 0.5423
+Loss 0.4082, Val AUC 0.8819, PRC 0.6016, RecK 0.5545, test AUC 0.8864, PRC 0.6038, RecK 0.5431
+Loss 0.4068, Val AUC 0.8823, PRC 0.6038, RecK 0.5576, test AUC 0.8871, PRC 0.6061, RecK 0.5454
+Loss 0.4049, Val AUC 0.8831, PRC 0.6079, RecK 0.5561, test AUC 0.8878, PRC 0.6100, RecK 0.5446
+Loss 0.4035, Val AUC 0.8836, PRC 0.6110, RecK 0.5545, test AUC 0.8885, PRC 0.6140, RecK 0.5531
+Loss 0.4019, Val AUC 0.8841, PRC 0.6148, RecK 0.5576, test AUC 0.8892, PRC 0.6173, RecK 0.5531
+Loss 0.4001, Val AUC 0.8845, PRC 0.6178, RecK 0.5576, test AUC 0.8899, PRC 0.6198, RecK 0.5554
+Loss 0.3988, Val AUC 0.8848, PRC 0.6198, RecK 0.5591, test AUC 0.8905, PRC 0.6224, RecK 0.5577
+Loss 0.3970, Val AUC 0.8851, PRC 0.6212, RecK 0.5591, test AUC 0.8910, PRC 0.6253, RecK 0.5577
+Loss 0.3956, Val AUC 0.8854, PRC 0.6219, RecK 0.5607, test AUC 0.8915, PRC 0.6279, RecK 0.5577
+Loss 0.3939, Val AUC 0.8856, PRC 0.6225, RecK 0.5668, test AUC 0.8921, PRC 0.6298, RecK 0.5577
+Loss 0.3923, Val AUC 0.8860, PRC 0.6241, RecK 0.5622, test AUC 0.8928, PRC 0.6317, RecK 0.5569
+Loss 0.3908, Val AUC 0.8865, PRC 0.6253, RecK 0.5591, test AUC 0.8935, PRC 0.6337, RecK 0.5592
+Loss 0.3891, Val AUC 0.8870, PRC 0.6262, RecK 0.5622, test AUC 0.8939, PRC 0.6359, RecK 0.5631
+Loss 0.3877, Val AUC 0.8875, PRC 0.6269, RecK 0.5668, test AUC 0.8944, PRC 0.6376, RecK 0.5638
+Loss 0.3859, Val AUC 0.8880, PRC 0.6282, RecK 0.5668, test AUC 0.8950, PRC 0.6390, RecK 0.5646
+Loss 0.3844, Val AUC 0.8884, PRC 0.6291, RecK 0.5668, test AUC 0.8956, PRC 0.6402, RecK 0.5638
+Loss 0.3828, Val AUC 0.8886, PRC 0.6294, RecK 0.5653, test AUC 0.8960, PRC 0.6412, RecK 0.5669
+Loss 0.3813, Val AUC 0.8888, PRC 0.6303, RecK 0.5668, test AUC 0.8965, PRC 0.6425, RecK 0.5677
+Loss 0.3796, Val AUC 0.8894, PRC 0.6325, RecK 0.5668, test AUC 0.8972, PRC 0.6438, RecK 0.5654
+Loss 0.3780, Val AUC 0.8898, PRC 0.6339, RecK 0.5684, test AUC 0.8978, PRC 0.6456, RecK 0.5692
+Loss 0.3765, Val AUC 0.8901, PRC 0.6348, RecK 0.5730, test AUC 0.8982, PRC 0.6472, RecK 0.5700
+Loss 0.3747, Val AUC 0.8904, PRC 0.6363, RecK 0.5699, test AUC 0.8989, PRC 0.6486, RecK 0.5708
+Loss 0.3731, Val AUC 0.8906, PRC 0.6375, RecK 0.5684, test AUC 0.8994, PRC 0.6498, RecK 0.5762
+Loss 0.3714, Val AUC 0.8909, PRC 0.6387, RecK 0.5684, test AUC 0.8997, PRC 0.6513, RecK 0.5792
+Loss 0.3696, Val AUC 0.8916, PRC 0.6407, RecK 0.5668, test AUC 0.9002, PRC 0.6530, RecK 0.5777
+Loss 0.3680, Val AUC 0.8921, PRC 0.6424, RecK 0.5714, test AUC 0.9006, PRC 0.6542, RecK 0.5769
+Loss 0.3663, Val AUC 0.8924, PRC 0.6432, RecK 0.5668, test AUC 0.9008, PRC 0.6556, RecK 0.5815
+Loss 0.3644, Val AUC 0.8926, PRC 0.6438, RecK 0.5730, test AUC 0.9013, PRC 0.6566, RecK 0.5854
+Loss 0.3626, Val AUC 0.8928, PRC 0.6439, RecK 0.5730, test AUC 0.9015, PRC 0.6576, RecK 0.5885
+Loss 0.3609, Val AUC 0.8931, PRC 0.6442, RecK 0.5745, test AUC 0.9017, PRC 0.6583, RecK 0.5900
+Loss 0.3592, Val AUC 0.8937, PRC 0.6458, RecK 0.5806, test AUC 0.9023, PRC 0.6597, RecK 0.5900
+Loss 0.3578, Val AUC 0.8940, PRC 0.6461, RecK 0.5822, test AUC 0.9024, PRC 0.6609, RecK 0.5869
+Loss 0.3570, Val AUC 0.8949, PRC 0.6483, RecK 0.5883, test AUC 0.9034, PRC 0.6619, RecK 0.5946
+Loss 0.3562, Val AUC 0.8962, PRC 0.6509, RecK 0.5945, test AUC 0.9045, PRC 0.6647, RecK 0.5969
+Loss 0.3519, Val AUC 0.8962, PRC 0.6509, RecK 0.5945, test AUC 0.9041, PRC 0.6659, RecK 0.5923
+Loss 0.3483, Val AUC 0.8973, PRC 0.6540, RecK 0.5991, test AUC 0.9051, PRC 0.6679, RecK 0.5977
+Loss 0.3480, Val AUC 0.8979, PRC 0.6558, RecK 0.6022, test AUC 0.9057, PRC 0.6689, RecK 0.6008
+Loss 0.3466, Val AUC 0.8987, PRC 0.6588, RecK 0.6022, test AUC 0.9063, PRC 0.6707, RecK 0.6015
+Loss 0.3401, Val AUC 0.8992, PRC 0.6599, RecK 0.6037, test AUC 0.9062, PRC 0.6735, RecK 0.6031
+Loss 0.3402, Val AUC 0.8996, PRC 0.6617, RecK 0.6052, test AUC 0.9069, PRC 0.6749, RecK 0.6015
+Loss 0.3386, Val AUC 0.8996, PRC 0.6625, RecK 0.6037, test AUC 0.9076, PRC 0.6774, RecK 0.6054
+Loss 0.3322, Val AUC 0.8999, PRC 0.6640, RecK 0.6022, test AUC 0.9077, PRC 0.6799, RecK 0.6069
+Loss 0.3311, Val AUC 0.9000, PRC 0.6650, RecK 0.6068, test AUC 0.9078, PRC 0.6804, RecK 0.6092
+Loss 0.3321, Val AUC 0.9005, PRC 0.6661, RecK 0.6129, test AUC 0.9083, PRC 0.6813, RecK 0.6062
+Loss 0.3308, Val AUC 0.9010, PRC 0.6684, RecK 0.6160, test AUC 0.9088, PRC 0.6829, RecK 0.6062
+Loss 0.3218, Val AUC 0.9009, PRC 0.6693, RecK 0.6114, test AUC 0.9086, PRC 0.6841, RecK 0.6062
+Loss 0.3217, Val AUC 0.9010, PRC 0.6702, RecK 0.6114, test AUC 0.9087, PRC 0.6841, RecK 0.6069
+Loss 0.3246, Val AUC 0.9025, PRC 0.6741, RecK 0.6206, test AUC 0.9093, PRC 0.6859, RecK 0.6085
+Loss 0.3164, Val AUC 0.9026, PRC 0.6758, RecK 0.6221, test AUC 0.9096, PRC 0.6878, RecK 0.6077
+Loss 0.3173, Val AUC 0.9028, PRC 0.6763, RecK 0.6206, test AUC 0.9093, PRC 0.6872, RecK 0.6077
+Loss 0.3160, Val AUC 0.9019, PRC 0.6763, RecK 0.6144, test AUC 0.9084, PRC 0.6885, RecK 0.6146
+Loss 0.3122, Val AUC 0.9042, PRC 0.6798, RecK 0.6206, test AUC 0.9101, PRC 0.6901, RecK 0.6108
+Loss 0.3078, Val AUC 0.9038, PRC 0.6801, RecK 0.6175, test AUC 0.9097, PRC 0.6903, RecK 0.6169
+Loss 0.3030, Val AUC 0.9042, PRC 0.6803, RecK 0.6098, test AUC 0.9102, PRC 0.6933, RecK 0.6192
+Loss 0.2987, Val AUC 0.9043, PRC 0.6805, RecK 0.6083, test AUC 0.9101, PRC 0.6948, RecK 0.6192
+Loss 0.2900, Val AUC 0.9051, PRC 0.6809, RecK 0.6175, test AUC 0.9110, PRC 0.6982, RecK 0.6208
+Loss 0.2748, Val AUC 0.9055, PRC 0.6811, RecK 0.6221, test AUC 0.9124, PRC 0.7028, RecK 0.6262
+Loss 0.2752, Val AUC 0.9055, PRC 0.6815, RecK 0.6237, test AUC 0.9123, PRC 0.7033, RecK 0.6231
+Loss 0.2769, Val AUC 0.9052, PRC 0.6828, RecK 0.6283, test AUC 0.9123, PRC 0.7038, RecK 0.6254
+Loss 0.2705, Val AUC 0.9055, PRC 0.6833, RecK 0.6237, test AUC 0.9128, PRC 0.7051, RecK 0.6246
+Loss 0.2733, Val AUC 0.9056, PRC 0.6842, RecK 0.6237, test AUC 0.9125, PRC 0.7060, RecK 0.6277
+Loss 0.2730, Val AUC 0.9056, PRC 0.6845, RecK 0.6283, test AUC 0.9127, PRC 0.7054, RecK 0.6262
+Loss 0.2675, Val AUC 0.9063, PRC 0.6857, RecK 0.6344, test AUC 0.9130, PRC 0.7073, RecK 0.6277
+Loss 0.2634, Val AUC 0.9066, PRC 0.6865, RecK 0.6359, test AUC 0.9131, PRC 0.7073, RecK 0.6292
+Loss 0.2580, Val AUC 0.9068, PRC 0.6867, RecK 0.6298, test AUC 0.9135, PRC 0.7084, RecK 0.6292
+tensor(32167) tensor(4595) tensor(9192)
+False
+<class 'models.gnn.DCI'>
+tensor(1.4385, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.4055, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3851, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3751, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3703, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3675, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3622, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3548, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3468, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3373, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3287, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3195, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3114, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3023, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2927, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2831, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2724, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2614, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2489, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2351, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1221, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0998, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0792, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0457, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0140, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9907, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9692, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9507, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9370, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9305, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9184, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9069, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8948, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8797, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8551, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8397, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8192, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7977, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7817, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7661, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7613, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7468, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7331, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7116, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6916, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6812, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6624, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6583, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6376, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6282, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6154, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5874, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5918, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5735, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5614, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5650, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5446, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5317, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5155, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4919, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5099, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5097, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4909, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4833, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4734, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4635, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4582, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4444, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4288, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4227, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4304, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4162, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4164, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4288, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4337, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4259, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4277, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4069, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4003, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3920, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3833, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3931, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3787, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3729, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4039, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3700, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3753, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3777, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3580, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3736, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3747, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3642, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3518, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3563, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3505, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3330, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3460, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3622, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3233, device='cuda:0', grad_fn=<DivBackward0>)
+Loss 0.8806, Val AUC 0.4326, PRC 0.1202, RecK 0.1137, test AUC 0.4358, PRC 0.1222, RecK 0.1346
+Loss 0.7356, Val AUC 0.5526, PRC 0.1523, RecK 0.1352, test AUC 0.5497, PRC 0.1509, RecK 0.1400
+Loss 0.6744, Val AUC 0.7110, PRC 0.3185, RecK 0.3779, test AUC 0.6894, PRC 0.3022, RecK 0.3400
+Loss 0.6142, Val AUC 0.7633, PRC 0.3850, RecK 0.4178, test AUC 0.7476, PRC 0.3679, RecK 0.3962
+Loss 0.5844, Val AUC 0.7852, PRC 0.3961, RecK 0.4224, test AUC 0.7791, PRC 0.3946, RecK 0.4062
+Loss 0.5497, Val AUC 0.8054, PRC 0.3984, RecK 0.4255, test AUC 0.8091, PRC 0.4086, RecK 0.4162
+Loss 0.5288, Val AUC 0.8076, PRC 0.4023, RecK 0.4101, test AUC 0.8140, PRC 0.4133, RecK 0.4123
+Loss 0.5192, Val AUC 0.8083, PRC 0.4076, RecK 0.4009, test AUC 0.8161, PRC 0.4185, RecK 0.4192
+Loss 0.5207, Val AUC 0.8100, PRC 0.4177, RecK 0.4009, test AUC 0.8186, PRC 0.4265, RecK 0.4177
+Loss 0.5196, Val AUC 0.8137, PRC 0.4321, RecK 0.4071, test AUC 0.8227, PRC 0.4378, RecK 0.4269
+Loss 0.5103, Val AUC 0.8184, PRC 0.4476, RecK 0.4132, test AUC 0.8277, PRC 0.4507, RecK 0.4354
+Loss 0.5012, Val AUC 0.8231, PRC 0.4600, RecK 0.4301, test AUC 0.8325, PRC 0.4641, RecK 0.4462
+Loss 0.4972, Val AUC 0.8273, PRC 0.4698, RecK 0.4363, test AUC 0.8365, PRC 0.4768, RecK 0.4538
+Loss 0.4929, Val AUC 0.8307, PRC 0.4771, RecK 0.4409, test AUC 0.8398, PRC 0.4855, RecK 0.4638
+Loss 0.4848, Val AUC 0.8335, PRC 0.4803, RecK 0.4424, test AUC 0.8426, PRC 0.4910, RecK 0.4677
+Loss 0.4773, Val AUC 0.8358, PRC 0.4813, RecK 0.4485, test AUC 0.8450, PRC 0.4948, RecK 0.4669
+Loss 0.4738, Val AUC 0.8381, PRC 0.4830, RecK 0.4485, test AUC 0.8474, PRC 0.4975, RecK 0.4700
+Loss 0.4721, Val AUC 0.8410, PRC 0.4879, RecK 0.4516, test AUC 0.8501, PRC 0.5018, RecK 0.4708
+Loss 0.4692, Val AUC 0.8440, PRC 0.4960, RecK 0.4485, test AUC 0.8527, PRC 0.5084, RecK 0.4715
+Loss 0.4657, Val AUC 0.8469, PRC 0.5062, RecK 0.4654, test AUC 0.8549, PRC 0.5164, RecK 0.4746
+Loss 0.4624, Val AUC 0.8498, PRC 0.5158, RecK 0.4716, test AUC 0.8568, PRC 0.5235, RecK 0.4808
+Loss 0.4587, Val AUC 0.8527, PRC 0.5238, RecK 0.4793, test AUC 0.8583, PRC 0.5287, RecK 0.4869
+Loss 0.4547, Val AUC 0.8550, PRC 0.5305, RecK 0.4869, test AUC 0.8591, PRC 0.5320, RecK 0.4877
+Loss 0.4514, Val AUC 0.8568, PRC 0.5353, RecK 0.4900, test AUC 0.8597, PRC 0.5340, RecK 0.4908
+Loss 0.4492, Val AUC 0.8585, PRC 0.5398, RecK 0.4946, test AUC 0.8608, PRC 0.5366, RecK 0.4954
+Loss 0.4468, Val AUC 0.8607, PRC 0.5445, RecK 0.5023, test AUC 0.8628, PRC 0.5410, RecK 0.5031
+Loss 0.4436, Val AUC 0.8632, PRC 0.5485, RecK 0.5115, test AUC 0.8654, PRC 0.5468, RecK 0.5085
+Loss 0.4407, Val AUC 0.8654, PRC 0.5523, RecK 0.5100, test AUC 0.8679, PRC 0.5529, RecK 0.5162
+Loss 0.4388, Val AUC 0.8668, PRC 0.5548, RecK 0.5146, test AUC 0.8698, PRC 0.5578, RecK 0.5200
+Loss 0.4368, Val AUC 0.8679, PRC 0.5558, RecK 0.5146, test AUC 0.8713, PRC 0.5613, RecK 0.5277
+Loss 0.4340, Val AUC 0.8689, PRC 0.5567, RecK 0.5177, test AUC 0.8727, PRC 0.5637, RecK 0.5308
+Loss 0.4311, Val AUC 0.8697, PRC 0.5579, RecK 0.5192, test AUC 0.8739, PRC 0.5649, RecK 0.5308
+Loss 0.4286, Val AUC 0.8703, PRC 0.5600, RecK 0.5223, test AUC 0.8749, PRC 0.5660, RecK 0.5300
+Loss 0.4265, Val AUC 0.8711, PRC 0.5635, RecK 0.5207, test AUC 0.8756, PRC 0.5675, RecK 0.5308
+Loss 0.4245, Val AUC 0.8722, PRC 0.5683, RecK 0.5284, test AUC 0.8766, PRC 0.5709, RecK 0.5331
+Loss 0.4224, Val AUC 0.8734, PRC 0.5724, RecK 0.5346, test AUC 0.8779, PRC 0.5754, RecK 0.5400
+Loss 0.4202, Val AUC 0.8745, PRC 0.5759, RecK 0.5392, test AUC 0.8793, PRC 0.5803, RecK 0.5408
+Loss 0.4180, Val AUC 0.8753, PRC 0.5777, RecK 0.5392, test AUC 0.8806, PRC 0.5841, RecK 0.5415
+Loss 0.4164, Val AUC 0.8759, PRC 0.5790, RecK 0.5392, test AUC 0.8816, PRC 0.5872, RecK 0.5438
+Loss 0.4144, Val AUC 0.8766, PRC 0.5810, RecK 0.5453, test AUC 0.8827, PRC 0.5902, RecK 0.5462
+Loss 0.4120, Val AUC 0.8776, PRC 0.5847, RecK 0.5453, test AUC 0.8837, PRC 0.5930, RecK 0.5508
+Loss 0.4101, Val AUC 0.8784, PRC 0.5880, RecK 0.5438, test AUC 0.8846, PRC 0.5952, RecK 0.5515
+Loss 0.4083, Val AUC 0.8789, PRC 0.5894, RecK 0.5453, test AUC 0.8855, PRC 0.5971, RecK 0.5515
+Loss 0.4030, Val AUC 0.8801, PRC 0.5909, RecK 0.5499, test AUC 0.8880, PRC 0.6049, RecK 0.5515
+Loss 0.4012, Val AUC 0.8810, PRC 0.5933, RecK 0.5545, test AUC 0.8890, PRC 0.6084, RecK 0.5538
+Loss 0.3994, Val AUC 0.8815, PRC 0.5962, RecK 0.5530, test AUC 0.8898, PRC 0.6111, RecK 0.5562
+Loss 0.3977, Val AUC 0.8818, PRC 0.5984, RecK 0.5561, test AUC 0.8903, PRC 0.6132, RecK 0.5577
+Loss 0.3960, Val AUC 0.8822, PRC 0.6009, RecK 0.5591, test AUC 0.8910, PRC 0.6156, RecK 0.5600
+Loss 0.3943, Val AUC 0.8830, PRC 0.6028, RecK 0.5576, test AUC 0.8917, PRC 0.6181, RecK 0.5577
+Loss 0.3925, Val AUC 0.8837, PRC 0.6043, RecK 0.5561, test AUC 0.8922, PRC 0.6201, RecK 0.5554
+Loss 0.3907, Val AUC 0.8842, PRC 0.6057, RecK 0.5607, test AUC 0.8928, PRC 0.6216, RecK 0.5562
+Loss 0.3889, Val AUC 0.8847, PRC 0.6081, RecK 0.5576, test AUC 0.8935, PRC 0.6231, RecK 0.5585
+Loss 0.3871, Val AUC 0.8854, PRC 0.6108, RecK 0.5591, test AUC 0.8942, PRC 0.6248, RecK 0.5608
+Loss 0.3852, Val AUC 0.8861, PRC 0.6127, RecK 0.5545, test AUC 0.8949, PRC 0.6263, RecK 0.5623
+Loss 0.3834, Val AUC 0.8866, PRC 0.6132, RecK 0.5545, test AUC 0.8956, PRC 0.6280, RecK 0.5592
+Loss 0.3816, Val AUC 0.8871, PRC 0.6142, RecK 0.5576, test AUC 0.8963, PRC 0.6295, RecK 0.5600
+Loss 0.3796, Val AUC 0.8877, PRC 0.6169, RecK 0.5622, test AUC 0.8969, PRC 0.6309, RecK 0.5600
+Loss 0.3777, Val AUC 0.8880, PRC 0.6187, RecK 0.5637, test AUC 0.8974, PRC 0.6325, RecK 0.5646
+Loss 0.3757, Val AUC 0.8883, PRC 0.6192, RecK 0.5637, test AUC 0.8979, PRC 0.6344, RecK 0.5654
+Loss 0.3738, Val AUC 0.8887, PRC 0.6198, RecK 0.5668, test AUC 0.8985, PRC 0.6361, RecK 0.5615
+Loss 0.3718, Val AUC 0.8891, PRC 0.6218, RecK 0.5637, test AUC 0.8990, PRC 0.6377, RecK 0.5638
+Loss 0.3699, Val AUC 0.8895, PRC 0.6245, RecK 0.5637, test AUC 0.8996, PRC 0.6393, RecK 0.5677
+Loss 0.3679, Val AUC 0.8898, PRC 0.6264, RecK 0.5668, test AUC 0.9001, PRC 0.6411, RecK 0.5654
+Loss 0.3660, Val AUC 0.8901, PRC 0.6279, RecK 0.5668, test AUC 0.9005, PRC 0.6433, RecK 0.5677
+Loss 0.3642, Val AUC 0.8903, PRC 0.6295, RecK 0.5714, test AUC 0.9010, PRC 0.6450, RecK 0.5677
+Loss 0.3623, Val AUC 0.8906, PRC 0.6324, RecK 0.5745, test AUC 0.9015, PRC 0.6468, RecK 0.5715
+Loss 0.3604, Val AUC 0.8907, PRC 0.6344, RecK 0.5730, test AUC 0.9021, PRC 0.6489, RecK 0.5723
+Loss 0.3586, Val AUC 0.8911, PRC 0.6359, RecK 0.5745, test AUC 0.9027, PRC 0.6511, RecK 0.5692
+Loss 0.3569, Val AUC 0.8910, PRC 0.6374, RecK 0.5730, test AUC 0.9030, PRC 0.6519, RecK 0.5762
+Loss 0.3557, Val AUC 0.8921, PRC 0.6407, RecK 0.5760, test AUC 0.9035, PRC 0.6540, RecK 0.5715
+Loss 0.3533, Val AUC 0.8931, PRC 0.6440, RecK 0.5791, test AUC 0.9038, PRC 0.6549, RecK 0.5754
+Loss 0.3500, Val AUC 0.8927, PRC 0.6453, RecK 0.5806, test AUC 0.9039, PRC 0.6546, RecK 0.5754
+Loss 0.3480, Val AUC 0.8931, PRC 0.6473, RecK 0.5837, test AUC 0.9042, PRC 0.6555, RecK 0.5746
+Loss 0.3475, Val AUC 0.8940, PRC 0.6493, RecK 0.5837, test AUC 0.9047, PRC 0.6572, RecK 0.5831
+Loss 0.3439, Val AUC 0.8946, PRC 0.6521, RecK 0.5868, test AUC 0.9053, PRC 0.6598, RecK 0.5815
+Loss 0.3410, Val AUC 0.8946, PRC 0.6535, RecK 0.5914, test AUC 0.9056, PRC 0.6608, RecK 0.5808
+Loss 0.3397, Val AUC 0.8948, PRC 0.6550, RecK 0.5914, test AUC 0.9060, PRC 0.6615, RecK 0.5815
+Loss 0.3392, Val AUC 0.8961, PRC 0.6573, RecK 0.5945, test AUC 0.9068, PRC 0.6629, RecK 0.5823
+Loss 0.3378, Val AUC 0.8950, PRC 0.6576, RecK 0.5945, test AUC 0.9064, PRC 0.6629, RecK 0.5869
+Loss 0.3354, Val AUC 0.8967, PRC 0.6594, RecK 0.5960, test AUC 0.9074, PRC 0.6657, RecK 0.5815
+Loss 0.3329, Val AUC 0.8963, PRC 0.6598, RecK 0.5945, test AUC 0.9075, PRC 0.6671, RecK 0.5869
+Loss 0.3314, Val AUC 0.8963, PRC 0.6609, RecK 0.5945, test AUC 0.9077, PRC 0.6676, RecK 0.5892
+Loss 0.3308, Val AUC 0.8971, PRC 0.6618, RecK 0.5960, test AUC 0.9083, PRC 0.6686, RecK 0.5885
+Loss 0.3291, Val AUC 0.8978, PRC 0.6627, RecK 0.5991, test AUC 0.9087, PRC 0.6696, RecK 0.5885
+Loss 0.3267, Val AUC 0.8967, PRC 0.6633, RecK 0.5991, test AUC 0.9085, PRC 0.6708, RecK 0.5900
+Loss 0.3239, Val AUC 0.8977, PRC 0.6641, RecK 0.6006, test AUC 0.9094, PRC 0.6729, RecK 0.5869
+Loss 0.3219, Val AUC 0.8975, PRC 0.6646, RecK 0.5991, test AUC 0.9094, PRC 0.6734, RecK 0.5915
+Loss 0.3206, Val AUC 0.8991, PRC 0.6666, RecK 0.6006, test AUC 0.9107, PRC 0.6774, RecK 0.5931
+Loss 0.3138, Val AUC 0.8989, PRC 0.6669, RecK 0.6022, test AUC 0.9110, PRC 0.6796, RecK 0.5985
+Loss 0.3116, Val AUC 0.8986, PRC 0.6671, RecK 0.6022, test AUC 0.9110, PRC 0.6805, RecK 0.5985
+Loss 0.3113, Val AUC 0.8979, PRC 0.6672, RecK 0.6006, test AUC 0.9106, PRC 0.6808, RecK 0.5977
+Loss 0.3119, Val AUC 0.8996, PRC 0.6689, RecK 0.6037, test AUC 0.9115, PRC 0.6821, RecK 0.5969
+Loss 0.3097, Val AUC 0.9001, PRC 0.6708, RecK 0.6022, test AUC 0.9118, PRC 0.6827, RecK 0.6000
+Loss 0.3060, Val AUC 0.8985, PRC 0.6710, RecK 0.5991, test AUC 0.9112, PRC 0.6827, RecK 0.6054
+Loss 0.3034, Val AUC 0.8992, PRC 0.6724, RecK 0.5991, test AUC 0.9118, PRC 0.6843, RecK 0.6038
+Loss 0.3027, Val AUC 0.8997, PRC 0.6735, RecK 0.6037, test AUC 0.9119, PRC 0.6851, RecK 0.6054
+Loss 0.3041, Val AUC 0.9004, PRC 0.6745, RecK 0.6083, test AUC 0.9123, PRC 0.6854, RecK 0.6015
+Loss 0.3007, Val AUC 0.9008, PRC 0.6775, RecK 0.6068, test AUC 0.9126, PRC 0.6869, RecK 0.6085
+Loss 0.2945, Val AUC 0.8996, PRC 0.6784, RecK 0.6022, test AUC 0.9122, PRC 0.6880, RecK 0.6108
+Loss 0.2950, Val AUC 0.9002, PRC 0.6797, RecK 0.6037, test AUC 0.9125, PRC 0.6889, RecK 0.6115
+Loss 0.2966, Val AUC 0.9006, PRC 0.6804, RecK 0.6068, test AUC 0.9127, PRC 0.6895, RecK 0.6077
+Loss 0.2935, Val AUC 0.8988, PRC 0.6806, RecK 0.6006, test AUC 0.9119, PRC 0.6893, RecK 0.6162
+Loss 0.2896, Val AUC 0.9000, PRC 0.6820, RecK 0.6037, test AUC 0.9128, PRC 0.6911, RecK 0.6123
+Loss 0.2876, Val AUC 0.8996, PRC 0.6821, RecK 0.5975, test AUC 0.9124, PRC 0.6905, RecK 0.6138
+Loss 0.2871, Val AUC 0.9004, PRC 0.6831, RecK 0.6037, test AUC 0.9132, PRC 0.6915, RecK 0.6138
+Loss 0.2836, Val AUC 0.8991, PRC 0.6833, RecK 0.6006, test AUC 0.9124, PRC 0.6909, RecK 0.6162
+Loss 0.2811, Val AUC 0.8996, PRC 0.6836, RecK 0.6006, test AUC 0.9128, PRC 0.6919, RecK 0.6169
+Loss 0.2833, Val AUC 0.8986, PRC 0.6839, RecK 0.6022, test AUC 0.9120, PRC 0.6911, RecK 0.6215
+Loss 0.2771, Val AUC 0.8994, PRC 0.6856, RecK 0.6037, test AUC 0.9123, PRC 0.6926, RecK 0.6169
+Loss 0.2744, Val AUC 0.9001, PRC 0.6870, RecK 0.6006, test AUC 0.9130, PRC 0.6938, RecK 0.6169
+Loss 0.2754, Val AUC 0.9007, PRC 0.6876, RecK 0.6006, test AUC 0.9137, PRC 0.6961, RecK 0.6231
+Loss 0.2702, Val AUC 0.8998, PRC 0.6895, RecK 0.6037, test AUC 0.9125, PRC 0.6947, RecK 0.6223
+Loss 0.2697, Val AUC 0.8991, PRC 0.6896, RecK 0.6083, test AUC 0.9123, PRC 0.6950, RecK 0.6215
+Loss 0.2624, Val AUC 0.9003, PRC 0.6908, RecK 0.6144, test AUC 0.9130, PRC 0.6965, RecK 0.6192
+Loss 0.2552, Val AUC 0.8998, PRC 0.6914, RecK 0.6144, test AUC 0.9129, PRC 0.6976, RecK 0.6146
+Loss 0.2539, Val AUC 0.8997, PRC 0.6918, RecK 0.6144, test AUC 0.9129, PRC 0.6975, RecK 0.6177
+Loss 0.2549, Val AUC 0.8989, PRC 0.6921, RecK 0.6114, test AUC 0.9128, PRC 0.6983, RecK 0.6192
+Loss 0.2391, Val AUC 0.8990, PRC 0.6923, RecK 0.6129, test AUC 0.9131, PRC 0.6997, RecK 0.6238
+Loss 0.2397, Val AUC 0.8997, PRC 0.6929, RecK 0.6206, test AUC 0.9134, PRC 0.6998, RecK 0.6231
+Loss 0.2373, Val AUC 0.8992, PRC 0.6935, RecK 0.6206, test AUC 0.9136, PRC 0.7019, RecK 0.6285
+Loss 0.2386, Val AUC 0.9006, PRC 0.6939, RecK 0.6237, test AUC 0.9145, PRC 0.7032, RecK 0.6231
+tensor(32167) tensor(4595) tensor(9192)
+False
+<class 'models.gnn.DCI'>
+tensor(1.5528, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.4766, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.4255, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3968, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3833, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3793, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3760, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3725, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3656, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3560, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3443, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3320, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3192, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3085, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2977, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2874, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2778, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2678, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2585, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2495, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1545, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1264, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0966, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0664, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0383, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0208, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0024, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9864, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9701, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9595, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9500, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9343, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9208, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9122, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8976, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8862, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8717, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8573, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8413, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8256, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8186, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7988, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7836, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7789, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7561, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7579, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7465, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7163, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6999, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6961, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6758, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6639, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6579, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6407, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6217, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6239, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6028, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6019, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5907, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5746, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5771, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5571, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5492, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5547, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5397, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5366, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5324, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5144, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4970, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5006, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4826, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4893, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4762, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4938, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4510, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4590, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4639, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4381, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4498, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4380, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4348, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4192, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4187, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4067, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4107, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4180, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4091, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3982, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3960, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3762, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3827, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3729, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3590, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4002, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3995, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3718, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3730, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3850, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3575, device='cuda:0', grad_fn=<DivBackward0>)
+Loss 0.7522, Val AUC 0.5182, PRC 0.1688, RecK 0.1905, test AUC 0.5104, PRC 0.1598, RecK 0.1685
+Loss 0.7052, Val AUC 0.6622, PRC 0.1942, RecK 0.1951, test AUC 0.6735, PRC 0.2009, RecK 0.2115
+Loss 0.6237, Val AUC 0.7643, PRC 0.3413, RecK 0.3579, test AUC 0.7724, PRC 0.3483, RecK 0.3500
+Loss 0.5915, Val AUC 0.7815, PRC 0.3828, RecK 0.3886, test AUC 0.7865, PRC 0.3832, RecK 0.3877
+Loss 0.5646, Val AUC 0.7950, PRC 0.4141, RecK 0.4101, test AUC 0.8001, PRC 0.4121, RecK 0.4085
+Loss 0.5333, Val AUC 0.8040, PRC 0.4211, RecK 0.4163, test AUC 0.8095, PRC 0.4224, RecK 0.4269
+Loss 0.5223, Val AUC 0.8096, PRC 0.4237, RecK 0.4194, test AUC 0.8160, PRC 0.4268, RecK 0.4292
+Loss 0.5217, Val AUC 0.8144, PRC 0.4324, RecK 0.4270, test AUC 0.8222, PRC 0.4353, RecK 0.4331
+Loss 0.5149, Val AUC 0.8182, PRC 0.4442, RecK 0.4301, test AUC 0.8277, PRC 0.4479, RecK 0.4362
+Loss 0.5090, Val AUC 0.8206, PRC 0.4564, RecK 0.4378, test AUC 0.8318, PRC 0.4610, RecK 0.4431
+Loss 0.5031, Val AUC 0.8238, PRC 0.4676, RecK 0.4301, test AUC 0.8358, PRC 0.4741, RecK 0.4462
+Loss 0.4919, Val AUC 0.8282, PRC 0.4766, RecK 0.4424, test AUC 0.8405, PRC 0.4859, RecK 0.4554
+Loss 0.4801, Val AUC 0.8330, PRC 0.4844, RecK 0.4409, test AUC 0.8452, PRC 0.4959, RecK 0.4585
+Loss 0.4734, Val AUC 0.8374, PRC 0.4912, RecK 0.4424, test AUC 0.8492, PRC 0.5048, RecK 0.4615
+Loss 0.4700, Val AUC 0.8410, PRC 0.4989, RecK 0.4531, test AUC 0.8523, PRC 0.5132, RecK 0.4662
+Loss 0.4666, Val AUC 0.8440, PRC 0.5068, RecK 0.4593, test AUC 0.8547, PRC 0.5209, RecK 0.4746
+Loss 0.4628, Val AUC 0.8472, PRC 0.5159, RecK 0.4731, test AUC 0.8571, PRC 0.5296, RecK 0.4838
+Loss 0.4590, Val AUC 0.8504, PRC 0.5247, RecK 0.4793, test AUC 0.8597, PRC 0.5381, RecK 0.4908
+Loss 0.4542, Val AUC 0.8536, PRC 0.5324, RecK 0.4823, test AUC 0.8626, PRC 0.5464, RecK 0.5015
+Loss 0.4481, Val AUC 0.8568, PRC 0.5406, RecK 0.4916, test AUC 0.8655, PRC 0.5537, RecK 0.5085
+Loss 0.4429, Val AUC 0.8595, PRC 0.5470, RecK 0.4992, test AUC 0.8681, PRC 0.5603, RecK 0.5131
+Loss 0.4395, Val AUC 0.8619, PRC 0.5534, RecK 0.4992, test AUC 0.8703, PRC 0.5669, RecK 0.5238
+Loss 0.4365, Val AUC 0.8640, PRC 0.5593, RecK 0.5054, test AUC 0.8722, PRC 0.5731, RecK 0.5338
+Loss 0.4337, Val AUC 0.8659, PRC 0.5642, RecK 0.5115, test AUC 0.8739, PRC 0.5784, RecK 0.5331
+Loss 0.4315, Val AUC 0.8677, PRC 0.5687, RecK 0.5161, test AUC 0.8754, PRC 0.5825, RecK 0.5338
+Loss 0.4290, Val AUC 0.8695, PRC 0.5720, RecK 0.5131, test AUC 0.8769, PRC 0.5858, RecK 0.5369
+Loss 0.4258, Val AUC 0.8711, PRC 0.5748, RecK 0.5177, test AUC 0.8782, PRC 0.5882, RecK 0.5377
+Loss 0.4231, Val AUC 0.8725, PRC 0.5781, RecK 0.5207, test AUC 0.8794, PRC 0.5909, RecK 0.5385
+Loss 0.4206, Val AUC 0.8738, PRC 0.5814, RecK 0.5223, test AUC 0.8803, PRC 0.5935, RecK 0.5408
+Loss 0.4180, Val AUC 0.8749, PRC 0.5841, RecK 0.5315, test AUC 0.8811, PRC 0.5959, RecK 0.5423
+Loss 0.4162, Val AUC 0.8758, PRC 0.5858, RecK 0.5315, test AUC 0.8818, PRC 0.5976, RecK 0.5454
+Loss 0.4145, Val AUC 0.8767, PRC 0.5861, RecK 0.5392, test AUC 0.8824, PRC 0.5976, RecK 0.5431
+Loss 0.4125, Val AUC 0.8776, PRC 0.5862, RecK 0.5361, test AUC 0.8831, PRC 0.5969, RecK 0.5462
+Loss 0.4107, Val AUC 0.8787, PRC 0.5881, RecK 0.5361, test AUC 0.8839, PRC 0.5984, RecK 0.5469
+Loss 0.4084, Val AUC 0.8799, PRC 0.5922, RecK 0.5392, test AUC 0.8847, PRC 0.6018, RecK 0.5485
+Loss 0.4062, Val AUC 0.8808, PRC 0.5954, RecK 0.5422, test AUC 0.8854, PRC 0.6047, RecK 0.5485
+Loss 0.4042, Val AUC 0.8813, PRC 0.5964, RecK 0.5392, test AUC 0.8861, PRC 0.6058, RecK 0.5492
+Loss 0.4023, Val AUC 0.8815, PRC 0.5972, RecK 0.5392, test AUC 0.8870, PRC 0.6063, RecK 0.5469
+Loss 0.4006, Val AUC 0.8817, PRC 0.5975, RecK 0.5376, test AUC 0.8879, PRC 0.6075, RecK 0.5492
+Loss 0.3985, Val AUC 0.8824, PRC 0.5994, RecK 0.5438, test AUC 0.8887, PRC 0.6106, RecK 0.5477
+Loss 0.3965, Val AUC 0.8833, PRC 0.6026, RecK 0.5407, test AUC 0.8896, PRC 0.6144, RecK 0.5492
+Loss 0.3942, Val AUC 0.8841, PRC 0.6052, RecK 0.5407, test AUC 0.8907, PRC 0.6181, RecK 0.5508
+Loss 0.3923, Val AUC 0.8847, PRC 0.6080, RecK 0.5407, test AUC 0.8916, PRC 0.6219, RecK 0.5600
+Loss 0.3903, Val AUC 0.8855, PRC 0.6114, RecK 0.5499, test AUC 0.8924, PRC 0.6257, RecK 0.5592
+Loss 0.3885, Val AUC 0.8862, PRC 0.6135, RecK 0.5530, test AUC 0.8932, PRC 0.6291, RecK 0.5638
+Loss 0.3865, Val AUC 0.8868, PRC 0.6157, RecK 0.5561, test AUC 0.8940, PRC 0.6316, RecK 0.5662
+Loss 0.3844, Val AUC 0.8873, PRC 0.6175, RecK 0.5561, test AUC 0.8948, PRC 0.6339, RecK 0.5700
+Loss 0.3823, Val AUC 0.8880, PRC 0.6197, RecK 0.5545, test AUC 0.8955, PRC 0.6363, RecK 0.5662
+Loss 0.3800, Val AUC 0.8883, PRC 0.6213, RecK 0.5545, test AUC 0.8963, PRC 0.6385, RecK 0.5700
+Loss 0.3780, Val AUC 0.8887, PRC 0.6236, RecK 0.5576, test AUC 0.8971, PRC 0.6408, RecK 0.5715
+Loss 0.3758, Val AUC 0.8896, PRC 0.6261, RecK 0.5637, test AUC 0.8979, PRC 0.6438, RecK 0.5723
+Loss 0.3736, Val AUC 0.8902, PRC 0.6289, RecK 0.5622, test AUC 0.8988, PRC 0.6471, RecK 0.5777
+Loss 0.3715, Val AUC 0.8909, PRC 0.6315, RecK 0.5622, test AUC 0.8998, PRC 0.6499, RecK 0.5777
+Loss 0.3693, Val AUC 0.8919, PRC 0.6342, RecK 0.5684, test AUC 0.9007, PRC 0.6533, RecK 0.5823
+Loss 0.3670, Val AUC 0.8926, PRC 0.6362, RecK 0.5699, test AUC 0.9016, PRC 0.6556, RecK 0.5838
+Loss 0.3649, Val AUC 0.8933, PRC 0.6382, RecK 0.5760, test AUC 0.9023, PRC 0.6576, RecK 0.5869
+Loss 0.3627, Val AUC 0.8938, PRC 0.6402, RecK 0.5791, test AUC 0.9030, PRC 0.6599, RecK 0.5908
+Loss 0.3605, Val AUC 0.8941, PRC 0.6416, RecK 0.5822, test AUC 0.9038, PRC 0.6622, RecK 0.5938
+Loss 0.3585, Val AUC 0.8946, PRC 0.6439, RecK 0.5806, test AUC 0.9044, PRC 0.6654, RecK 0.5954
+Loss 0.3569, Val AUC 0.8949, PRC 0.6467, RecK 0.5853, test AUC 0.9053, PRC 0.6676, RecK 0.5931
+Loss 0.3566, Val AUC 0.8956, PRC 0.6486, RecK 0.5853, test AUC 0.9058, PRC 0.6708, RecK 0.5946
+Loss 0.3588, Val AUC 0.8958, PRC 0.6499, RecK 0.5837, test AUC 0.9067, PRC 0.6715, RecK 0.5946
+Loss 0.3583, Val AUC 0.8965, PRC 0.6519, RecK 0.5929, test AUC 0.9070, PRC 0.6751, RecK 0.6023
+Loss 0.3514, Val AUC 0.8969, PRC 0.6531, RecK 0.5868, test AUC 0.9079, PRC 0.6758, RecK 0.6000
+Loss 0.3474, Val AUC 0.8970, PRC 0.6545, RecK 0.5929, test AUC 0.9084, PRC 0.6779, RecK 0.6031
+Loss 0.3507, Val AUC 0.8970, PRC 0.6555, RecK 0.5899, test AUC 0.9085, PRC 0.6794, RecK 0.6008
+Loss 0.3424, Val AUC 0.8975, PRC 0.6565, RecK 0.5853, test AUC 0.9096, PRC 0.6813, RecK 0.6069
+Loss 0.3446, Val AUC 0.8978, PRC 0.6585, RecK 0.5899, test AUC 0.9098, PRC 0.6829, RecK 0.6069
+Loss 0.3431, Val AUC 0.8981, PRC 0.6594, RecK 0.5914, test AUC 0.9104, PRC 0.6831, RecK 0.6077
+Loss 0.3375, Val AUC 0.8986, PRC 0.6610, RecK 0.5914, test AUC 0.9108, PRC 0.6853, RecK 0.6092
+Loss 0.3390, Val AUC 0.8988, PRC 0.6619, RecK 0.5883, test AUC 0.9111, PRC 0.6866, RecK 0.6138
+Loss 0.3382, Val AUC 0.8989, PRC 0.6620, RecK 0.5929, test AUC 0.9118, PRC 0.6873, RecK 0.6123
+Loss 0.3329, Val AUC 0.8989, PRC 0.6640, RecK 0.5929, test AUC 0.9122, PRC 0.6895, RecK 0.6177
+Loss 0.3332, Val AUC 0.8990, PRC 0.6648, RecK 0.5975, test AUC 0.9125, PRC 0.6907, RecK 0.6162
+Loss 0.3288, Val AUC 0.8989, PRC 0.6659, RecK 0.6022, test AUC 0.9134, PRC 0.6939, RecK 0.6185
+Loss 0.3272, Val AUC 0.8989, PRC 0.6660, RecK 0.6037, test AUC 0.9138, PRC 0.6958, RecK 0.6177
+Loss 0.3254, Val AUC 0.8988, PRC 0.6668, RecK 0.6098, test AUC 0.9143, PRC 0.6988, RecK 0.6177
+Loss 0.3220, Val AUC 0.8989, PRC 0.6670, RecK 0.6068, test AUC 0.9147, PRC 0.6997, RecK 0.6223
+Loss 0.3214, Val AUC 0.8990, PRC 0.6671, RecK 0.6037, test AUC 0.9149, PRC 0.7002, RecK 0.6223
+Loss 0.3215, Val AUC 0.8989, PRC 0.6681, RecK 0.6114, test AUC 0.9149, PRC 0.7013, RecK 0.6231
+Loss 0.3196, Val AUC 0.8995, PRC 0.6690, RecK 0.6052, test AUC 0.9153, PRC 0.7014, RecK 0.6246
+Loss 0.3165, Val AUC 0.8995, PRC 0.6703, RecK 0.6083, test AUC 0.9154, PRC 0.7026, RecK 0.6246
+Loss 0.3146, Val AUC 0.8998, PRC 0.6708, RecK 0.6098, test AUC 0.9157, PRC 0.7030, RecK 0.6246
+Loss 0.3140, Val AUC 0.8999, PRC 0.6718, RecK 0.6037, test AUC 0.9159, PRC 0.7039, RecK 0.6269
+Loss 0.3115, Val AUC 0.9001, PRC 0.6727, RecK 0.6068, test AUC 0.9164, PRC 0.7050, RecK 0.6292
+Loss 0.3066, Val AUC 0.9005, PRC 0.6735, RecK 0.6068, test AUC 0.9169, PRC 0.7063, RecK 0.6300
+Loss 0.3046, Val AUC 0.9008, PRC 0.6740, RecK 0.6083, test AUC 0.9170, PRC 0.7070, RecK 0.6315
+Loss 0.3032, Val AUC 0.9009, PRC 0.6742, RecK 0.6098, test AUC 0.9171, PRC 0.7077, RecK 0.6308
+Loss 0.3022, Val AUC 0.9008, PRC 0.6743, RecK 0.6068, test AUC 0.9172, PRC 0.7082, RecK 0.6323
+Loss 0.3034, Val AUC 0.9009, PRC 0.6751, RecK 0.6129, test AUC 0.9174, PRC 0.7093, RecK 0.6315
+Loss 0.3194, Val AUC 0.9010, PRC 0.6755, RecK 0.6114, test AUC 0.9176, PRC 0.7096, RecK 0.6315
+Loss 0.2979, Val AUC 0.9024, PRC 0.6778, RecK 0.6175, test AUC 0.9185, PRC 0.7108, RecK 0.6354
+Loss 0.3014, Val AUC 0.9023, PRC 0.6779, RecK 0.6129, test AUC 0.9184, PRC 0.7109, RecK 0.6331
+Loss 0.2944, Val AUC 0.9024, PRC 0.6784, RecK 0.6175, test AUC 0.9185, PRC 0.7113, RecK 0.6346
+Loss 0.2897, Val AUC 0.9025, PRC 0.6786, RecK 0.6252, test AUC 0.9188, PRC 0.7120, RecK 0.6338
+Loss 0.2995, Val AUC 0.9019, PRC 0.6789, RecK 0.6221, test AUC 0.9184, PRC 0.7118, RecK 0.6362
+Loss 0.2979, Val AUC 0.9021, PRC 0.6796, RecK 0.6221, test AUC 0.9181, PRC 0.7113, RecK 0.6308
+Loss 0.2870, Val AUC 0.9034, PRC 0.6799, RecK 0.6329, test AUC 0.9189, PRC 0.7117, RecK 0.6354
+Loss 0.2934, Val AUC 0.9025, PRC 0.6814, RecK 0.6267, test AUC 0.9186, PRC 0.7123, RecK 0.6338
+Loss 0.2862, Val AUC 0.9036, PRC 0.6814, RecK 0.6329, test AUC 0.9192, PRC 0.7127, RecK 0.6354
+Loss 0.2872, Val AUC 0.9030, PRC 0.6832, RecK 0.6283, test AUC 0.9189, PRC 0.7134, RecK 0.6377
+Loss 0.2807, Val AUC 0.9037, PRC 0.6833, RecK 0.6359, test AUC 0.9193, PRC 0.7138, RecK 0.6377
+Loss 0.2820, Val AUC 0.9036, PRC 0.6845, RecK 0.6359, test AUC 0.9194, PRC 0.7145, RecK 0.6362
+Loss 0.2784, Val AUC 0.9039, PRC 0.6848, RecK 0.6359, test AUC 0.9196, PRC 0.7147, RecK 0.6354
+Loss 0.2784, Val AUC 0.9037, PRC 0.6851, RecK 0.6344, test AUC 0.9196, PRC 0.7151, RecK 0.6415
+Loss 0.2761, Val AUC 0.9038, PRC 0.6856, RecK 0.6344, test AUC 0.9196, PRC 0.7149, RecK 0.6369
+Loss 0.2758, Val AUC 0.9036, PRC 0.6861, RecK 0.6406, test AUC 0.9196, PRC 0.7153, RecK 0.6392
+Loss 0.2736, Val AUC 0.9038, PRC 0.6875, RecK 0.6375, test AUC 0.9197, PRC 0.7153, RecK 0.6377
+Loss 0.2737, Val AUC 0.9036, PRC 0.6878, RecK 0.6436, test AUC 0.9197, PRC 0.7158, RecK 0.6408
+Loss 0.2715, Val AUC 0.9039, PRC 0.6883, RecK 0.6390, test AUC 0.9198, PRC 0.7155, RecK 0.6385
+Loss 0.2677, Val AUC 0.9034, PRC 0.6884, RecK 0.6436, test AUC 0.9199, PRC 0.7165, RecK 0.6392
+Loss 0.2678, Val AUC 0.9037, PRC 0.6887, RecK 0.6421, test AUC 0.9199, PRC 0.7163, RecK 0.6377
+Loss 0.2670, Val AUC 0.9035, PRC 0.6894, RecK 0.6436, test AUC 0.9198, PRC 0.7170, RecK 0.6423
+Loss 0.2656, Val AUC 0.9040, PRC 0.6900, RecK 0.6406, test AUC 0.9199, PRC 0.7169, RecK 0.6385
+Loss 0.2643, Val AUC 0.9040, PRC 0.6903, RecK 0.6406, test AUC 0.9199, PRC 0.7174, RecK 0.6400
+Loss 0.2637, Val AUC 0.9040, PRC 0.6906, RecK 0.6421, test AUC 0.9200, PRC 0.7180, RecK 0.6415
+Loss 0.2635, Val AUC 0.9044, PRC 0.6912, RecK 0.6390, test AUC 0.9201, PRC 0.7179, RecK 0.6400
+Loss 0.2631, Val AUC 0.9044, PRC 0.6919, RecK 0.6436, test AUC 0.9201, PRC 0.7191, RecK 0.6462
+Loss 0.2614, Val AUC 0.9049, PRC 0.6931, RecK 0.6498, test AUC 0.9203, PRC 0.7198, RecK 0.6454
+Loss 0.2604, Val AUC 0.9052, PRC 0.6931, RecK 0.6452, test AUC 0.9204, PRC 0.7194, RecK 0.6431
+Loss 0.2593, Val AUC 0.9050, PRC 0.6941, RecK 0.6498, test AUC 0.9203, PRC 0.7203, RecK 0.6454
+Loss 0.2584, Val AUC 0.9055, PRC 0.6943, RecK 0.6467, test AUC 0.9205, PRC 0.7201, RecK 0.6462
+Loss 0.2575, Val AUC 0.9054, PRC 0.6950, RecK 0.6482, test AUC 0.9205, PRC 0.7206, RecK 0.6485
+Loss 0.2568, Val AUC 0.9058, PRC 0.6952, RecK 0.6467, test AUC 0.9206, PRC 0.7206, RecK 0.6462
+Loss 0.2561, Val AUC 0.9056, PRC 0.6962, RecK 0.6513, test AUC 0.9206, PRC 0.7212, RecK 0.6469
+Loss 0.2564, Val AUC 0.9057, PRC 0.6969, RecK 0.6513, test AUC 0.9208, PRC 0.7221, RecK 0.6500
+Loss 0.2688, Val AUC 0.9053, PRC 0.6975, RecK 0.6498, test AUC 0.9206, PRC 0.7229, RecK 0.6515
+Loss 0.2926, Val AUC 0.9054, PRC 0.6976, RecK 0.6575, test AUC 0.9211, PRC 0.7248, RecK 0.6554
+Loss 0.2530, Val AUC 0.9073, PRC 0.6988, RecK 0.6513, test AUC 0.9221, PRC 0.7247, RecK 0.6531
+Loss 0.2513, Val AUC 0.9071, PRC 0.6995, RecK 0.6544, test AUC 0.9220, PRC 0.7242, RecK 0.6515
+Loss 0.2743, Val AUC 0.9063, PRC 0.7006, RecK 0.6528, test AUC 0.9216, PRC 0.7254, RecK 0.6577
+Loss 0.2655, Val AUC 0.9062, PRC 0.7013, RecK 0.6575, test AUC 0.9213, PRC 0.7233, RecK 0.6562
+Loss 0.2544, Val AUC 0.9067, PRC 0.7024, RecK 0.6559, test AUC 0.9211, PRC 0.7228, RecK 0.6531
+Loss 0.2452, Val AUC 0.9076, PRC 0.7035, RecK 0.6590, test AUC 0.9220, PRC 0.7248, RecK 0.6523
+Loss 0.2418, Val AUC 0.9079, PRC 0.7040, RecK 0.6590, test AUC 0.9220, PRC 0.7249, RecK 0.6562
+Loss 0.2374, Val AUC 0.9084, PRC 0.7041, RecK 0.6575, test AUC 0.9220, PRC 0.7258, RecK 0.6623
+tensor(32167) tensor(4595) tensor(9192)
+False
+<class 'models.gnn.DCI'>
+tensor(1.4382, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.4025, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3841, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3769, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3705, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3633, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3540, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3425, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3310, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3208, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3115, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3025, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2932, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2839, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2732, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2620, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2491, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2360, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2228, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2101, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1847, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1694, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1521, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1330, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1139, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0951, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0786, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0590, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0390, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0178, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9960, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9720, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9476, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9276, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9053, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8833, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8542, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8307, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8052, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7894, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7486, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6977, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6379, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6166, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6110, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6198, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6146, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5930, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5793, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5656, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5442, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5361, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5422, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5322, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5251, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5554, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4974, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5058, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4947, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4841, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4921, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4885, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4768, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4819, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4541, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4562, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4565, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4529, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4525, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4427, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4397, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4339, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4314, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4247, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4107, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4231, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4322, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4074, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4169, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4047, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4026, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4117, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3843, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4035, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4037, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3989, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3897, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3818, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3724, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3782, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3832, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3788, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3617, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3477, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3685, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3718, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3440, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3799, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3653, device='cuda:0', grad_fn=<DivBackward0>)
+Loss 0.7627, Val AUC 0.3874, PRC 0.1068, RecK 0.0461, test AUC 0.3712, PRC 0.1050, RecK 0.0692
+Loss 0.6807, Val AUC 0.6568, PRC 0.2972, RecK 0.2995, test AUC 0.6360, PRC 0.2767, RecK 0.2877
+Loss 0.6519, Val AUC 0.7299, PRC 0.3067, RecK 0.3395, test AUC 0.7184, PRC 0.3052, RecK 0.3554
+Loss 0.6012, Val AUC 0.7770, PRC 0.3259, RecK 0.3856, test AUC 0.7736, PRC 0.3259, RecK 0.3808
+Loss 0.5678, Val AUC 0.8002, PRC 0.3436, RecK 0.3917, test AUC 0.8046, PRC 0.3464, RecK 0.4038
+Loss 0.5528, Val AUC 0.8012, PRC 0.3573, RecK 0.4101, test AUC 0.8066, PRC 0.3590, RecK 0.4054
+Loss 0.5388, Val AUC 0.8075, PRC 0.3940, RecK 0.4071, test AUC 0.8120, PRC 0.4009, RecK 0.4138
+Loss 0.5197, Val AUC 0.8142, PRC 0.4224, RecK 0.4194, test AUC 0.8190, PRC 0.4326, RecK 0.4154
+Loss 0.5056, Val AUC 0.8193, PRC 0.4322, RecK 0.4147, test AUC 0.8253, PRC 0.4475, RecK 0.4200
+Loss 0.5034, Val AUC 0.8236, PRC 0.4392, RecK 0.4163, test AUC 0.8309, PRC 0.4575, RecK 0.4285
+Loss 0.4992, Val AUC 0.8272, PRC 0.4467, RecK 0.4163, test AUC 0.8357, PRC 0.4661, RecK 0.4385
+Loss 0.4882, Val AUC 0.8312, PRC 0.4552, RecK 0.4194, test AUC 0.8406, PRC 0.4743, RecK 0.4500
+Loss 0.4772, Val AUC 0.8358, PRC 0.4643, RecK 0.4316, test AUC 0.8470, PRC 0.4851, RecK 0.4562
+Loss 0.4707, Val AUC 0.8405, PRC 0.4756, RecK 0.4501, test AUC 0.8538, PRC 0.5001, RecK 0.4738
+Loss 0.4683, Val AUC 0.8431, PRC 0.4844, RecK 0.4639, test AUC 0.8572, PRC 0.5148, RecK 0.4869
+Loss 0.4642, Val AUC 0.8465, PRC 0.4950, RecK 0.4731, test AUC 0.8599, PRC 0.5268, RecK 0.4962
+Loss 0.4575, Val AUC 0.8514, PRC 0.5150, RecK 0.4762, test AUC 0.8631, PRC 0.5391, RecK 0.5038
+Loss 0.4530, Val AUC 0.8548, PRC 0.5290, RecK 0.4793, test AUC 0.8639, PRC 0.5446, RecK 0.5031
+Loss 0.4505, Val AUC 0.8566, PRC 0.5350, RecK 0.4869, test AUC 0.8642, PRC 0.5472, RecK 0.5000
+Loss 0.4479, Val AUC 0.8587, PRC 0.5400, RecK 0.4885, test AUC 0.8657, PRC 0.5515, RecK 0.5038
+Loss 0.4442, Val AUC 0.8611, PRC 0.5431, RecK 0.4916, test AUC 0.8677, PRC 0.5564, RecK 0.5069
+Loss 0.4406, Val AUC 0.8632, PRC 0.5466, RecK 0.5023, test AUC 0.8694, PRC 0.5610, RecK 0.5138
+Loss 0.4387, Val AUC 0.8648, PRC 0.5483, RecK 0.5023, test AUC 0.8707, PRC 0.5646, RecK 0.5208
+Loss 0.4376, Val AUC 0.8660, PRC 0.5495, RecK 0.5038, test AUC 0.8718, PRC 0.5667, RecK 0.5277
+Loss 0.4332, Val AUC 0.8679, PRC 0.5501, RecK 0.5084, test AUC 0.8739, PRC 0.5712, RecK 0.5331
+Loss 0.4310, Val AUC 0.8687, PRC 0.5514, RecK 0.5161, test AUC 0.8747, PRC 0.5738, RecK 0.5369
+Loss 0.4294, Val AUC 0.8691, PRC 0.5518, RecK 0.5084, test AUC 0.8750, PRC 0.5751, RecK 0.5354
+Loss 0.4218, Val AUC 0.8718, PRC 0.5521, RecK 0.5131, test AUC 0.8790, PRC 0.5784, RecK 0.5392
+Loss 0.4200, Val AUC 0.8729, PRC 0.5586, RecK 0.5146, test AUC 0.8799, PRC 0.5849, RecK 0.5423
+Loss 0.4183, Val AUC 0.8740, PRC 0.5672, RecK 0.5177, test AUC 0.8807, PRC 0.5930, RecK 0.5438
+Loss 0.4168, Val AUC 0.8750, PRC 0.5741, RecK 0.5223, test AUC 0.8813, PRC 0.5984, RecK 0.5469
+Loss 0.4154, Val AUC 0.8755, PRC 0.5783, RecK 0.5223, test AUC 0.8820, PRC 0.6017, RecK 0.5462
+Loss 0.4139, Val AUC 0.8759, PRC 0.5813, RecK 0.5192, test AUC 0.8828, PRC 0.6032, RecK 0.5477
+Loss 0.4122, Val AUC 0.8763, PRC 0.5846, RecK 0.5192, test AUC 0.8836, PRC 0.6045, RecK 0.5477
+Loss 0.4106, Val AUC 0.8768, PRC 0.5867, RecK 0.5146, test AUC 0.8844, PRC 0.6059, RecK 0.5454
+Loss 0.4091, Val AUC 0.8774, PRC 0.5895, RecK 0.5207, test AUC 0.8852, PRC 0.6082, RecK 0.5469
+Loss 0.4072, Val AUC 0.8783, PRC 0.5923, RecK 0.5238, test AUC 0.8862, PRC 0.6116, RecK 0.5446
+Loss 0.4056, Val AUC 0.8794, PRC 0.5965, RecK 0.5269, test AUC 0.8871, PRC 0.6154, RecK 0.5438
+Loss 0.4041, Val AUC 0.8803, PRC 0.5997, RecK 0.5300, test AUC 0.8878, PRC 0.6189, RecK 0.5438
+Loss 0.4025, Val AUC 0.8810, PRC 0.6033, RecK 0.5315, test AUC 0.8884, PRC 0.6213, RecK 0.5454
+Loss 0.4008, Val AUC 0.8813, PRC 0.6054, RecK 0.5300, test AUC 0.8892, PRC 0.6231, RecK 0.5485
+Loss 0.3993, Val AUC 0.8816, PRC 0.6076, RecK 0.5284, test AUC 0.8899, PRC 0.6245, RecK 0.5500
+Loss 0.3977, Val AUC 0.8820, PRC 0.6097, RecK 0.5300, test AUC 0.8905, PRC 0.6264, RecK 0.5531
+Loss 0.3961, Val AUC 0.8826, PRC 0.6125, RecK 0.5376, test AUC 0.8911, PRC 0.6291, RecK 0.5538
+Loss 0.3945, Val AUC 0.8833, PRC 0.6157, RecK 0.5453, test AUC 0.8915, PRC 0.6310, RecK 0.5546
+Loss 0.3929, Val AUC 0.8836, PRC 0.6177, RecK 0.5469, test AUC 0.8923, PRC 0.6335, RecK 0.5577
+Loss 0.3912, Val AUC 0.8840, PRC 0.6198, RecK 0.5453, test AUC 0.8932, PRC 0.6360, RecK 0.5638
+Loss 0.3895, Val AUC 0.8843, PRC 0.6218, RecK 0.5438, test AUC 0.8940, PRC 0.6387, RecK 0.5692
+Loss 0.3878, Val AUC 0.8846, PRC 0.6233, RecK 0.5469, test AUC 0.8948, PRC 0.6411, RecK 0.5700
+Loss 0.3862, Val AUC 0.8850, PRC 0.6250, RecK 0.5484, test AUC 0.8955, PRC 0.6433, RecK 0.5738
+Loss 0.3846, Val AUC 0.8857, PRC 0.6274, RecK 0.5515, test AUC 0.8961, PRC 0.6450, RecK 0.5746
+Loss 0.3829, Val AUC 0.8865, PRC 0.6302, RecK 0.5484, test AUC 0.8967, PRC 0.6467, RecK 0.5762
+Loss 0.3812, Val AUC 0.8874, PRC 0.6331, RecK 0.5515, test AUC 0.8975, PRC 0.6487, RecK 0.5792
+Loss 0.3795, Val AUC 0.8881, PRC 0.6358, RecK 0.5530, test AUC 0.8982, PRC 0.6506, RecK 0.5808
+Loss 0.3777, Val AUC 0.8887, PRC 0.6388, RecK 0.5515, test AUC 0.8986, PRC 0.6530, RecK 0.5854
+Loss 0.3760, Val AUC 0.8892, PRC 0.6421, RecK 0.5530, test AUC 0.8992, PRC 0.6554, RecK 0.5854
+Loss 0.3743, Val AUC 0.8897, PRC 0.6443, RecK 0.5561, test AUC 0.8999, PRC 0.6582, RecK 0.5877
+Loss 0.3726, Val AUC 0.8902, PRC 0.6466, RecK 0.5530, test AUC 0.9005, PRC 0.6606, RecK 0.5892
+Loss 0.3709, Val AUC 0.8908, PRC 0.6488, RecK 0.5561, test AUC 0.9011, PRC 0.6627, RecK 0.5892
+Loss 0.3692, Val AUC 0.8913, PRC 0.6505, RecK 0.5561, test AUC 0.9016, PRC 0.6644, RecK 0.5923
+Loss 0.3674, Val AUC 0.8918, PRC 0.6527, RecK 0.5607, test AUC 0.9020, PRC 0.6662, RecK 0.5908
+Loss 0.3656, Val AUC 0.8921, PRC 0.6538, RecK 0.5622, test AUC 0.9027, PRC 0.6677, RecK 0.5915
+Loss 0.3638, Val AUC 0.8925, PRC 0.6549, RecK 0.5668, test AUC 0.9033, PRC 0.6693, RecK 0.5931
+Loss 0.3620, Val AUC 0.8930, PRC 0.6561, RecK 0.5684, test AUC 0.9038, PRC 0.6708, RecK 0.5954
+Loss 0.3602, Val AUC 0.8934, PRC 0.6572, RecK 0.5714, test AUC 0.9046, PRC 0.6724, RecK 0.5962
+Loss 0.3584, Val AUC 0.8940, PRC 0.6601, RecK 0.5730, test AUC 0.9052, PRC 0.6745, RecK 0.5969
+Loss 0.3565, Val AUC 0.8945, PRC 0.6620, RecK 0.5791, test AUC 0.9059, PRC 0.6763, RecK 0.5992
+Loss 0.3546, Val AUC 0.8951, PRC 0.6640, RecK 0.5791, test AUC 0.9063, PRC 0.6777, RecK 0.5992
+Loss 0.3527, Val AUC 0.8954, PRC 0.6645, RecK 0.5806, test AUC 0.9071, PRC 0.6791, RecK 0.5977
+Loss 0.3508, Val AUC 0.8959, PRC 0.6663, RecK 0.5822, test AUC 0.9074, PRC 0.6810, RecK 0.5946
+Loss 0.3491, Val AUC 0.8963, PRC 0.6669, RecK 0.5853, test AUC 0.9082, PRC 0.6825, RecK 0.5931
+Loss 0.3483, Val AUC 0.8974, PRC 0.6712, RecK 0.5914, test AUC 0.9081, PRC 0.6846, RecK 0.5969
+Loss 0.3543, Val AUC 0.8986, PRC 0.6730, RecK 0.6006, test AUC 0.9084, PRC 0.6860, RecK 0.5969
+Loss 0.3398, Val AUC 0.8996, PRC 0.6768, RecK 0.5991, test AUC 0.9106, PRC 0.6901, RecK 0.5985
+Loss 0.3453, Val AUC 0.9000, PRC 0.6781, RecK 0.6006, test AUC 0.9101, PRC 0.6903, RecK 0.6015
+Loss 0.3350, Val AUC 0.9009, PRC 0.6814, RecK 0.6022, test AUC 0.9115, PRC 0.6936, RecK 0.6000
+Loss 0.3411, Val AUC 0.9010, PRC 0.6826, RecK 0.6006, test AUC 0.9111, PRC 0.6936, RecK 0.6023
+Loss 0.3314, Val AUC 0.9020, PRC 0.6848, RecK 0.5991, test AUC 0.9126, PRC 0.6963, RecK 0.6062
+Loss 0.3362, Val AUC 0.9024, PRC 0.6860, RecK 0.6037, test AUC 0.9120, PRC 0.6958, RecK 0.6054
+Loss 0.3290, Val AUC 0.9027, PRC 0.6868, RecK 0.6022, test AUC 0.9131, PRC 0.6969, RecK 0.6092
+Loss 0.3283, Val AUC 0.9031, PRC 0.6871, RecK 0.6006, test AUC 0.9132, PRC 0.6970, RecK 0.6077
+Loss 0.3298, Val AUC 0.9034, PRC 0.6887, RecK 0.6037, test AUC 0.9126, PRC 0.6971, RecK 0.6085
+Loss 0.3233, Val AUC 0.9038, PRC 0.6899, RecK 0.6037, test AUC 0.9136, PRC 0.6982, RecK 0.6092
+Loss 0.3234, Val AUC 0.9042, PRC 0.6914, RecK 0.6052, test AUC 0.9135, PRC 0.6989, RecK 0.6100
+Loss 0.3187, Val AUC 0.9045, PRC 0.6923, RecK 0.6037, test AUC 0.9141, PRC 0.7000, RecK 0.6108
+Loss 0.3181, Val AUC 0.9048, PRC 0.6938, RecK 0.6083, test AUC 0.9142, PRC 0.7003, RecK 0.6123
+Loss 0.3144, Val AUC 0.9052, PRC 0.6941, RecK 0.6052, test AUC 0.9147, PRC 0.7012, RecK 0.6154
+Loss 0.3143, Val AUC 0.9054, PRC 0.6946, RecK 0.6052, test AUC 0.9150, PRC 0.7015, RecK 0.6146
+Loss 0.3137, Val AUC 0.9056, PRC 0.6967, RecK 0.6037, test AUC 0.9149, PRC 0.7020, RecK 0.6154
+Loss 0.3106, Val AUC 0.9059, PRC 0.6974, RecK 0.6037, test AUC 0.9154, PRC 0.7029, RecK 0.6169
+Loss 0.3090, Val AUC 0.9061, PRC 0.6981, RecK 0.6052, test AUC 0.9156, PRC 0.7034, RecK 0.6169
+Loss 0.3090, Val AUC 0.9061, PRC 0.6990, RecK 0.6037, test AUC 0.9155, PRC 0.7036, RecK 0.6169
+Loss 0.3050, Val AUC 0.9064, PRC 0.7004, RecK 0.6068, test AUC 0.9156, PRC 0.7041, RecK 0.6192
+Loss 0.3031, Val AUC 0.9066, PRC 0.7010, RecK 0.6083, test AUC 0.9158, PRC 0.7046, RecK 0.6200
+Loss 0.3026, Val AUC 0.9067, PRC 0.7012, RecK 0.6068, test AUC 0.9161, PRC 0.7050, RecK 0.6231
+Loss 0.3021, Val AUC 0.9069, PRC 0.7026, RecK 0.6068, test AUC 0.9160, PRC 0.7054, RecK 0.6262
+Loss 0.2990, Val AUC 0.9072, PRC 0.7036, RecK 0.6083, test AUC 0.9163, PRC 0.7065, RecK 0.6300
+Loss 0.2949, Val AUC 0.9076, PRC 0.7042, RecK 0.6144, test AUC 0.9166, PRC 0.7075, RecK 0.6315
+Loss 0.2934, Val AUC 0.9078, PRC 0.7050, RecK 0.6160, test AUC 0.9167, PRC 0.7081, RecK 0.6354
+Loss 0.2922, Val AUC 0.9079, PRC 0.7054, RecK 0.6160, test AUC 0.9169, PRC 0.7084, RecK 0.6354
+Loss 0.2914, Val AUC 0.9080, PRC 0.7063, RecK 0.6144, test AUC 0.9169, PRC 0.7085, RecK 0.6362
+Loss 0.2933, Val AUC 0.9082, PRC 0.7080, RecK 0.6129, test AUC 0.9171, PRC 0.7090, RecK 0.6362
+Loss 0.3068, Val AUC 0.9086, PRC 0.7101, RecK 0.6098, test AUC 0.9169, PRC 0.7094, RecK 0.6323
+Loss 0.2851, Val AUC 0.9093, PRC 0.7120, RecK 0.6175, test AUC 0.9182, PRC 0.7121, RecK 0.6392
+Loss 0.2921, Val AUC 0.9091, PRC 0.7125, RecK 0.6129, test AUC 0.9177, PRC 0.7115, RecK 0.6369
+Loss 0.2825, Val AUC 0.9100, PRC 0.7152, RecK 0.6160, test AUC 0.9184, PRC 0.7124, RecK 0.6346
+Loss 0.2893, Val AUC 0.9104, PRC 0.7166, RecK 0.6175, test AUC 0.9176, PRC 0.7122, RecK 0.6338
+Loss 0.2788, Val AUC 0.9107, PRC 0.7169, RecK 0.6175, test AUC 0.9191, PRC 0.7134, RecK 0.6369
+Loss 0.2895, Val AUC 0.9104, PRC 0.7175, RecK 0.6252, test AUC 0.9182, PRC 0.7130, RecK 0.6331
+Loss 0.2831, Val AUC 0.9104, PRC 0.7178, RecK 0.6237, test AUC 0.9187, PRC 0.7139, RecK 0.6338
+Loss 0.2756, Val AUC 0.9110, PRC 0.7180, RecK 0.6283, test AUC 0.9187, PRC 0.7143, RecK 0.6354
+Loss 0.2696, Val AUC 0.9111, PRC 0.7186, RecK 0.6298, test AUC 0.9191, PRC 0.7153, RecK 0.6400
+Loss 0.2668, Val AUC 0.9112, PRC 0.7186, RecK 0.6329, test AUC 0.9195, PRC 0.7155, RecK 0.6385
+Loss 0.2655, Val AUC 0.9112, PRC 0.7194, RecK 0.6283, test AUC 0.9193, PRC 0.7154, RecK 0.6377
+Loss 0.2646, Val AUC 0.9110, PRC 0.7200, RecK 0.6298, test AUC 0.9194, PRC 0.7159, RecK 0.6385
+tensor(32167) tensor(4595) tensor(9192)
+False
+<class 'models.gnn.DCI'>
+tensor(1.4242, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3955, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3915, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3855, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3748, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3628, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3527, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3466, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3397, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3317, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3216, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3103, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2992, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2894, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2794, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2683, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2552, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2417, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2260, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2113, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.1408, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0980, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0541, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0203, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9995, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9799, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9678, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9618, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9506, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9465, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9392, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9185, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9018, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8869, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8591, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8509, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8457, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8197, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8192, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8126, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8015, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7655, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7581, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7346, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7316, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7085, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7018, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6899, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6724, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6657, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6528, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6326, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6391, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6325, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6073, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6065, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5893, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5774, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5632, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5646, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5360, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5372, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5307, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5423, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5209, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5036, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4904, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5012, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4875, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4946, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4585, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4791, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4803, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4506, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4703, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4649, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4465, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4600, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4361, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4550, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4265, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4331, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4259, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4130, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4113, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4211, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4028, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4003, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3845, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4074, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4150, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4054, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4220, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3975, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3809, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3846, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3804, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3908, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3694, device='cuda:0', grad_fn=<DivBackward0>)
+Loss 0.7890, Val AUC 0.5071, PRC 0.1389, RecK 0.1290, test AUC 0.5069, PRC 0.1395, RecK 0.1323
+Loss 0.6986, Val AUC 0.6688, PRC 0.2740, RecK 0.3041, test AUC 0.6532, PRC 0.2702, RecK 0.2946
+Loss 0.6469, Val AUC 0.7647, PRC 0.3919, RecK 0.3917, test AUC 0.7612, PRC 0.3758, RecK 0.3862
+Loss 0.5887, Val AUC 0.7854, PRC 0.4087, RecK 0.4040, test AUC 0.7832, PRC 0.3945, RecK 0.4100
+Loss 0.5522, Val AUC 0.8122, PRC 0.4132, RecK 0.4132, test AUC 0.8170, PRC 0.4010, RecK 0.4192
+Loss 0.5302, Val AUC 0.8168, PRC 0.4220, RecK 0.4117, test AUC 0.8250, PRC 0.4129, RecK 0.4223
+Loss 0.5086, Val AUC 0.8187, PRC 0.4330, RecK 0.4178, test AUC 0.8287, PRC 0.4233, RecK 0.4277
+Loss 0.5069, Val AUC 0.8200, PRC 0.4459, RecK 0.4270, test AUC 0.8309, PRC 0.4349, RecK 0.4315
+Loss 0.5095, Val AUC 0.8236, PRC 0.4604, RecK 0.4270, test AUC 0.8346, PRC 0.4503, RecK 0.4362
+Loss 0.4989, Val AUC 0.8285, PRC 0.4703, RecK 0.4316, test AUC 0.8393, PRC 0.4662, RecK 0.4415
+Loss 0.4897, Val AUC 0.8327, PRC 0.4756, RecK 0.4501, test AUC 0.8431, PRC 0.4788, RecK 0.4615
+Loss 0.4880, Val AUC 0.8363, PRC 0.4811, RecK 0.4547, test AUC 0.8459, PRC 0.4883, RecK 0.4708
+Loss 0.4821, Val AUC 0.8399, PRC 0.4890, RecK 0.4562, test AUC 0.8489, PRC 0.4968, RecK 0.4723
+Loss 0.4703, Val AUC 0.8437, PRC 0.4997, RecK 0.4608, test AUC 0.8526, PRC 0.5063, RecK 0.4715
+Loss 0.4627, Val AUC 0.8474, PRC 0.5120, RecK 0.4654, test AUC 0.8563, PRC 0.5163, RecK 0.4715
+Loss 0.4625, Val AUC 0.8500, PRC 0.5205, RecK 0.4762, test AUC 0.8591, PRC 0.5236, RecK 0.4800
+Loss 0.4611, Val AUC 0.8527, PRC 0.5268, RecK 0.4869, test AUC 0.8609, PRC 0.5286, RecK 0.4900
+Loss 0.4564, Val AUC 0.8555, PRC 0.5324, RecK 0.4992, test AUC 0.8625, PRC 0.5345, RecK 0.4962
+Loss 0.4533, Val AUC 0.8583, PRC 0.5389, RecK 0.5008, test AUC 0.8639, PRC 0.5399, RecK 0.5008
+Loss 0.4517, Val AUC 0.8605, PRC 0.5441, RecK 0.4900, test AUC 0.8647, PRC 0.5430, RecK 0.5031
+Loss 0.4478, Val AUC 0.8620, PRC 0.5477, RecK 0.4885, test AUC 0.8651, PRC 0.5439, RecK 0.5046
+Loss 0.4430, Val AUC 0.8629, PRC 0.5496, RecK 0.5008, test AUC 0.8653, PRC 0.5444, RecK 0.5038
+Loss 0.4409, Val AUC 0.8638, PRC 0.5504, RecK 0.4962, test AUC 0.8660, PRC 0.5450, RecK 0.5031
+Loss 0.4399, Val AUC 0.8650, PRC 0.5519, RecK 0.4992, test AUC 0.8675, PRC 0.5469, RecK 0.5046
+Loss 0.4369, Val AUC 0.8665, PRC 0.5530, RecK 0.5008, test AUC 0.8696, PRC 0.5491, RecK 0.5108
+Loss 0.4336, Val AUC 0.8679, PRC 0.5535, RecK 0.5038, test AUC 0.8717, PRC 0.5510, RecK 0.5108
+Loss 0.4313, Val AUC 0.8700, PRC 0.5542, RecK 0.5054, test AUC 0.8748, PRC 0.5536, RecK 0.5208
+Loss 0.4283, Val AUC 0.8709, PRC 0.5562, RecK 0.5100, test AUC 0.8760, PRC 0.5571, RecK 0.5238
+Loss 0.4256, Val AUC 0.8718, PRC 0.5604, RecK 0.5069, test AUC 0.8769, PRC 0.5621, RecK 0.5254
+Loss 0.4242, Val AUC 0.8726, PRC 0.5651, RecK 0.5131, test AUC 0.8774, PRC 0.5674, RecK 0.5269
+Loss 0.4226, Val AUC 0.8734, PRC 0.5703, RecK 0.5223, test AUC 0.8778, PRC 0.5722, RecK 0.5277
+Loss 0.4205, Val AUC 0.8741, PRC 0.5737, RecK 0.5207, test AUC 0.8782, PRC 0.5759, RecK 0.5292
+Loss 0.4193, Val AUC 0.8749, PRC 0.5767, RecK 0.5192, test AUC 0.8790, PRC 0.5795, RecK 0.5300
+Loss 0.4176, Val AUC 0.8759, PRC 0.5793, RecK 0.5238, test AUC 0.8801, PRC 0.5831, RecK 0.5362
+Loss 0.4152, Val AUC 0.8766, PRC 0.5807, RecK 0.5315, test AUC 0.8812, PRC 0.5863, RecK 0.5377
+Loss 0.4135, Val AUC 0.8770, PRC 0.5812, RecK 0.5284, test AUC 0.8820, PRC 0.5885, RecK 0.5423
+Loss 0.4122, Val AUC 0.8774, PRC 0.5825, RecK 0.5253, test AUC 0.8828, PRC 0.5910, RecK 0.5454
+Loss 0.4101, Val AUC 0.8779, PRC 0.5851, RecK 0.5300, test AUC 0.8836, PRC 0.5942, RecK 0.5477
+Loss 0.4085, Val AUC 0.8785, PRC 0.5876, RecK 0.5284, test AUC 0.8844, PRC 0.5975, RecK 0.5462
+Loss 0.4073, Val AUC 0.8790, PRC 0.5898, RecK 0.5284, test AUC 0.8852, PRC 0.6006, RecK 0.5462
+Loss 0.4054, Val AUC 0.8795, PRC 0.5919, RecK 0.5253, test AUC 0.8859, PRC 0.6040, RecK 0.5508
+Loss 0.4038, Val AUC 0.8801, PRC 0.5947, RecK 0.5269, test AUC 0.8868, PRC 0.6076, RecK 0.5538
+Loss 0.4022, Val AUC 0.8807, PRC 0.5974, RecK 0.5330, test AUC 0.8877, PRC 0.6111, RecK 0.5585
+Loss 0.4005, Val AUC 0.8813, PRC 0.6000, RecK 0.5361, test AUC 0.8884, PRC 0.6136, RecK 0.5615
+Loss 0.3991, Val AUC 0.8820, PRC 0.6022, RecK 0.5361, test AUC 0.8891, PRC 0.6171, RecK 0.5608
+Loss 0.3975, Val AUC 0.8829, PRC 0.6047, RecK 0.5392, test AUC 0.8898, PRC 0.6208, RecK 0.5638
+Loss 0.3958, Val AUC 0.8837, PRC 0.6068, RecK 0.5407, test AUC 0.8905, PRC 0.6242, RecK 0.5654
+Loss 0.3943, Val AUC 0.8844, PRC 0.6085, RecK 0.5469, test AUC 0.8911, PRC 0.6261, RecK 0.5669
+Loss 0.3925, Val AUC 0.8850, PRC 0.6097, RecK 0.5499, test AUC 0.8918, PRC 0.6274, RecK 0.5654
+Loss 0.3910, Val AUC 0.8857, PRC 0.6121, RecK 0.5530, test AUC 0.8924, PRC 0.6283, RecK 0.5662
+Loss 0.3894, Val AUC 0.8862, PRC 0.6142, RecK 0.5561, test AUC 0.8930, PRC 0.6293, RecK 0.5662
+Loss 0.3877, Val AUC 0.8870, PRC 0.6176, RecK 0.5545, test AUC 0.8935, PRC 0.6311, RecK 0.5654
+Loss 0.3862, Val AUC 0.8878, PRC 0.6203, RecK 0.5576, test AUC 0.8940, PRC 0.6327, RecK 0.5662
+Loss 0.3844, Val AUC 0.8886, PRC 0.6226, RecK 0.5591, test AUC 0.8945, PRC 0.6343, RecK 0.5715
+Loss 0.3828, Val AUC 0.8894, PRC 0.6255, RecK 0.5591, test AUC 0.8952, PRC 0.6363, RecK 0.5708
+Loss 0.3810, Val AUC 0.8901, PRC 0.6286, RecK 0.5607, test AUC 0.8957, PRC 0.6381, RecK 0.5715
+Loss 0.3793, Val AUC 0.8906, PRC 0.6308, RecK 0.5622, test AUC 0.8962, PRC 0.6399, RecK 0.5715
+Loss 0.3775, Val AUC 0.8913, PRC 0.6328, RecK 0.5637, test AUC 0.8967, PRC 0.6421, RecK 0.5700
+Loss 0.3757, Val AUC 0.8921, PRC 0.6350, RecK 0.5622, test AUC 0.8971, PRC 0.6434, RecK 0.5669
+Loss 0.3738, Val AUC 0.8928, PRC 0.6376, RecK 0.5668, test AUC 0.8975, PRC 0.6451, RecK 0.5692
+Loss 0.3721, Val AUC 0.8934, PRC 0.6403, RecK 0.5745, test AUC 0.8981, PRC 0.6471, RecK 0.5731
+Loss 0.3702, Val AUC 0.8941, PRC 0.6426, RecK 0.5791, test AUC 0.8988, PRC 0.6491, RecK 0.5746
+Loss 0.3684, Val AUC 0.8948, PRC 0.6448, RecK 0.5791, test AUC 0.8996, PRC 0.6513, RecK 0.5769
+Loss 0.3665, Val AUC 0.8954, PRC 0.6471, RecK 0.5806, test AUC 0.9002, PRC 0.6537, RecK 0.5762
+Loss 0.3646, Val AUC 0.8960, PRC 0.6493, RecK 0.5806, test AUC 0.9009, PRC 0.6558, RecK 0.5769
+Loss 0.3627, Val AUC 0.8965, PRC 0.6521, RecK 0.5837, test AUC 0.9015, PRC 0.6575, RecK 0.5769
+Loss 0.3608, Val AUC 0.8969, PRC 0.6546, RecK 0.5853, test AUC 0.9021, PRC 0.6592, RecK 0.5792
+Loss 0.3590, Val AUC 0.8974, PRC 0.6562, RecK 0.5853, test AUC 0.9026, PRC 0.6602, RecK 0.5808
+Loss 0.3572, Val AUC 0.8981, PRC 0.6576, RecK 0.5883, test AUC 0.9032, PRC 0.6615, RecK 0.5815
+Loss 0.3553, Val AUC 0.8987, PRC 0.6601, RecK 0.5945, test AUC 0.9039, PRC 0.6633, RecK 0.5846
+Loss 0.3533, Val AUC 0.8994, PRC 0.6623, RecK 0.5991, test AUC 0.9045, PRC 0.6652, RecK 0.5846
+Loss 0.3514, Val AUC 0.9000, PRC 0.6647, RecK 0.6037, test AUC 0.9051, PRC 0.6669, RecK 0.5862
+Loss 0.3496, Val AUC 0.9004, PRC 0.6667, RecK 0.6006, test AUC 0.9055, PRC 0.6684, RecK 0.5854
+Loss 0.3477, Val AUC 0.9009, PRC 0.6684, RecK 0.6006, test AUC 0.9060, PRC 0.6693, RecK 0.5885
+Loss 0.3458, Val AUC 0.9013, PRC 0.6702, RecK 0.6098, test AUC 0.9065, PRC 0.6702, RecK 0.5900
+Loss 0.3441, Val AUC 0.9020, PRC 0.6717, RecK 0.6052, test AUC 0.9069, PRC 0.6712, RecK 0.5908
+Loss 0.3425, Val AUC 0.9024, PRC 0.6733, RecK 0.6068, test AUC 0.9072, PRC 0.6724, RecK 0.5946
+Loss 0.3417, Val AUC 0.9031, PRC 0.6746, RecK 0.6052, test AUC 0.9078, PRC 0.6739, RecK 0.5931
+Loss 0.3428, Val AUC 0.9027, PRC 0.6753, RecK 0.6083, test AUC 0.9080, PRC 0.6749, RecK 0.5954
+Loss 0.3476, Val AUC 0.9027, PRC 0.6767, RecK 0.6037, test AUC 0.9086, PRC 0.6766, RecK 0.5992
+Loss 0.3380, Val AUC 0.9045, PRC 0.6786, RecK 0.6068, test AUC 0.9095, PRC 0.6782, RecK 0.5938
+Loss 0.3329, Val AUC 0.9046, PRC 0.6800, RecK 0.6114, test AUC 0.9099, PRC 0.6793, RecK 0.5962
+Loss 0.3362, Val AUC 0.9050, PRC 0.6809, RecK 0.6068, test AUC 0.9103, PRC 0.6797, RecK 0.5946
+Loss 0.3280, Val AUC 0.9050, PRC 0.6837, RecK 0.6114, test AUC 0.9106, PRC 0.6809, RecK 0.5992
+Loss 0.3238, Val AUC 0.9055, PRC 0.6857, RecK 0.6175, test AUC 0.9114, PRC 0.6825, RecK 0.6000
+Loss 0.3273, Val AUC 0.9051, PRC 0.6864, RecK 0.6175, test AUC 0.9113, PRC 0.6831, RecK 0.6062
+Loss 0.3277, Val AUC 0.9065, PRC 0.6877, RecK 0.6190, test AUC 0.9117, PRC 0.6838, RecK 0.6008
+Loss 0.3199, Val AUC 0.9060, PRC 0.6882, RecK 0.6144, test AUC 0.9119, PRC 0.6852, RecK 0.6054
+Loss 0.3223, Val AUC 0.9057, PRC 0.6884, RecK 0.6175, test AUC 0.9120, PRC 0.6857, RecK 0.6062
+Loss 0.3235, Val AUC 0.9072, PRC 0.6898, RecK 0.6237, test AUC 0.9124, PRC 0.6866, RecK 0.6046
+Loss 0.3162, Val AUC 0.9064, PRC 0.6901, RecK 0.6206, test AUC 0.9126, PRC 0.6876, RecK 0.6062
+Loss 0.3171, Val AUC 0.9061, PRC 0.6904, RecK 0.6237, test AUC 0.9127, PRC 0.6880, RecK 0.6085
+Loss 0.3193, Val AUC 0.9076, PRC 0.6921, RecK 0.6329, test AUC 0.9130, PRC 0.6886, RecK 0.6092
+Loss 0.3116, Val AUC 0.9070, PRC 0.6930, RecK 0.6237, test AUC 0.9131, PRC 0.6901, RecK 0.6092
+Loss 0.3142, Val AUC 0.9082, PRC 0.6941, RecK 0.6313, test AUC 0.9134, PRC 0.6908, RecK 0.6123
+Loss 0.3075, Val AUC 0.9080, PRC 0.6952, RecK 0.6298, test AUC 0.9139, PRC 0.6930, RecK 0.6146
+Loss 0.3060, Val AUC 0.9083, PRC 0.6953, RecK 0.6313, test AUC 0.9142, PRC 0.6941, RecK 0.6123
+Loss 0.3025, Val AUC 0.9078, PRC 0.6957, RecK 0.6298, test AUC 0.9143, PRC 0.6949, RecK 0.6146
+Loss 0.2994, Val AUC 0.9089, PRC 0.6966, RecK 0.6298, test AUC 0.9145, PRC 0.6961, RecK 0.6138
+Loss 0.2959, Val AUC 0.9085, PRC 0.6970, RecK 0.6313, test AUC 0.9145, PRC 0.6964, RecK 0.6108
+Loss 0.2962, Val AUC 0.9092, PRC 0.6981, RecK 0.6298, test AUC 0.9145, PRC 0.6967, RecK 0.6085
+Loss 0.2968, Val AUC 0.9096, PRC 0.6988, RecK 0.6313, test AUC 0.9146, PRC 0.6970, RecK 0.6069
+Loss 0.2943, Val AUC 0.9096, PRC 0.6995, RecK 0.6298, test AUC 0.9147, PRC 0.6978, RecK 0.6108
+Loss 0.2895, Val AUC 0.9094, PRC 0.7011, RecK 0.6267, test AUC 0.9150, PRC 0.6994, RecK 0.6100
+Loss 0.2867, Val AUC 0.9091, PRC 0.7013, RecK 0.6267, test AUC 0.9148, PRC 0.6996, RecK 0.6085
+Loss 0.2865, Val AUC 0.9095, PRC 0.7024, RecK 0.6267, test AUC 0.9147, PRC 0.6989, RecK 0.6108
+Loss 0.3004, Val AUC 0.9104, PRC 0.7034, RecK 0.6344, test AUC 0.9146, PRC 0.6980, RecK 0.6131
+Loss 0.3112, Val AUC 0.9108, PRC 0.7042, RecK 0.6283, test AUC 0.9150, PRC 0.6983, RecK 0.6200
+Loss 0.2834, Val AUC 0.9094, PRC 0.7056, RecK 0.6267, test AUC 0.9159, PRC 0.7023, RecK 0.6169
+Loss 0.2968, Val AUC 0.9105, PRC 0.7063, RecK 0.6375, test AUC 0.9162, PRC 0.7022, RecK 0.6238
+Loss 0.2902, Val AUC 0.9106, PRC 0.7085, RecK 0.6329, test AUC 0.9157, PRC 0.7015, RecK 0.6169
+Loss 0.2841, Val AUC 0.9106, PRC 0.7088, RecK 0.6359, test AUC 0.9158, PRC 0.7012, RecK 0.6146
+Loss 0.2749, Val AUC 0.9101, PRC 0.7089, RecK 0.6344, test AUC 0.9158, PRC 0.7022, RecK 0.6162
+Loss 0.2650, Val AUC 0.9096, PRC 0.7096, RecK 0.6375, test AUC 0.9155, PRC 0.7026, RecK 0.6192
+Loss 0.2662, Val AUC 0.9102, PRC 0.7100, RecK 0.6375, test AUC 0.9157, PRC 0.7031, RecK 0.6215
+Loss 0.2638, Val AUC 0.9100, PRC 0.7105, RecK 0.6421, test AUC 0.9154, PRC 0.7028, RecK 0.6185
+Loss 0.2541, Val AUC 0.9109, PRC 0.7105, RecK 0.6375, test AUC 0.9174, PRC 0.7110, RecK 0.6300
+tensor(32167) tensor(4595) tensor(9192)
+False
+<class 'models.gnn.DCI'>
+tensor(1.4790, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.4373, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.4119, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3996, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3910, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3834, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3742, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3624, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3511, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3393, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3278, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3168, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.3072, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2974, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2869, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2758, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2647, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2532, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2413, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.2286, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0833, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0617, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0335, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(1.0130, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9799, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9569, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9405, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9182, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9178, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.9038, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8966, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8831, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8744, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8523, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8369, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8212, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.8103, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7963, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7822, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7802, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7673, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7450, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7375, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7211, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.7058, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6853, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6823, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6621, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6515, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6464, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6285, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6174, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.6004, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5872, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5695, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5809, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5618, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5517, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5451, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5407, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5445, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5361, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5202, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5136, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.5027, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4918, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4880, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4941, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4732, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4672, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4521, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4688, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4414, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4535, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4337, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4324, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4295, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4217, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4134, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3995, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4336, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4003, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3898, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3938, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3977, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3770, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3909, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.4019, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3983, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3567, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3539, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3860, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3730, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3751, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3806, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3637, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3573, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3611, device='cuda:0', grad_fn=<DivBackward0>)
+tensor(0.3491, device='cuda:0', grad_fn=<DivBackward0>)
+Loss 0.7651, Val AUC 0.4913, PRC 0.1365, RecK 0.1382, test AUC 0.4614, PRC 0.1266, RecK 0.1215
+Loss 0.6784, Val AUC 0.6788, PRC 0.2830, RecK 0.3303, test AUC 0.6439, PRC 0.2545, RecK 0.3015
+Loss 0.6400, Val AUC 0.7497, PRC 0.3719, RecK 0.3856, test AUC 0.7406, PRC 0.3572, RecK 0.3869
+Loss 0.6044, Val AUC 0.7798, PRC 0.3959, RecK 0.3948, test AUC 0.7760, PRC 0.3910, RecK 0.3954
+Loss 0.5737, Val AUC 0.7901, PRC 0.4037, RecK 0.4055, test AUC 0.7882, PRC 0.4012, RecK 0.4046
+Loss 0.5458, Val AUC 0.8000, PRC 0.4116, RecK 0.4240, test AUC 0.7991, PRC 0.4072, RecK 0.4162
+Loss 0.5317, Val AUC 0.8069, PRC 0.4178, RecK 0.4301, test AUC 0.8087, PRC 0.4146, RecK 0.4231
+Loss 0.5235, Val AUC 0.8115, PRC 0.4255, RecK 0.4270, test AUC 0.8165, PRC 0.4248, RecK 0.4285
+Loss 0.5199, Val AUC 0.8144, PRC 0.4356, RecK 0.4163, test AUC 0.8224, PRC 0.4365, RecK 0.4300
+Loss 0.5106, Val AUC 0.8188, PRC 0.4476, RecK 0.4224, test AUC 0.8284, PRC 0.4510, RecK 0.4431
+Loss 0.5003, Val AUC 0.8240, PRC 0.4586, RecK 0.4301, test AUC 0.8340, PRC 0.4660, RecK 0.4438
+Loss 0.4907, Val AUC 0.8286, PRC 0.4669, RecK 0.4332, test AUC 0.8387, PRC 0.4780, RecK 0.4523
+Loss 0.4837, Val AUC 0.8323, PRC 0.4725, RecK 0.4301, test AUC 0.8425, PRC 0.4867, RecK 0.4531
+Loss 0.4789, Val AUC 0.8360, PRC 0.4791, RecK 0.4363, test AUC 0.8458, PRC 0.4945, RecK 0.4546
+Loss 0.4743, Val AUC 0.8401, PRC 0.4892, RecK 0.4485, test AUC 0.8487, PRC 0.5025, RecK 0.4662
+Loss 0.4700, Val AUC 0.8437, PRC 0.4994, RecK 0.4531, test AUC 0.8516, PRC 0.5102, RecK 0.4715
+Loss 0.4643, Val AUC 0.8474, PRC 0.5086, RecK 0.4624, test AUC 0.8548, PRC 0.5176, RecK 0.4777
+Loss 0.4591, Val AUC 0.8513, PRC 0.5178, RecK 0.4700, test AUC 0.8582, PRC 0.5256, RecK 0.4831
+Loss 0.4535, Val AUC 0.8554, PRC 0.5270, RecK 0.4777, test AUC 0.8612, PRC 0.5334, RecK 0.4977
+Loss 0.4498, Val AUC 0.8587, PRC 0.5333, RecK 0.4900, test AUC 0.8638, PRC 0.5393, RecK 0.5054
+Loss 0.4465, Val AUC 0.8613, PRC 0.5383, RecK 0.4962, test AUC 0.8660, PRC 0.5452, RecK 0.5131
+Loss 0.4442, Val AUC 0.8633, PRC 0.5415, RecK 0.5038, test AUC 0.8679, PRC 0.5505, RecK 0.5162
+Loss 0.4410, Val AUC 0.8649, PRC 0.5435, RecK 0.4977, test AUC 0.8694, PRC 0.5537, RecK 0.5231
+Loss 0.4380, Val AUC 0.8663, PRC 0.5456, RecK 0.5054, test AUC 0.8708, PRC 0.5566, RecK 0.5215
+Loss 0.4348, Val AUC 0.8675, PRC 0.5467, RecK 0.5054, test AUC 0.8721, PRC 0.5596, RecK 0.5246
+Loss 0.4325, Val AUC 0.8686, PRC 0.5482, RecK 0.5038, test AUC 0.8731, PRC 0.5612, RecK 0.5254
+Loss 0.4302, Val AUC 0.8697, PRC 0.5490, RecK 0.5131, test AUC 0.8740, PRC 0.5622, RecK 0.5308
+Loss 0.4281, Val AUC 0.8712, PRC 0.5518, RecK 0.5223, test AUC 0.8751, PRC 0.5635, RecK 0.5285
+Loss 0.4257, Val AUC 0.8727, PRC 0.5552, RecK 0.5253, test AUC 0.8761, PRC 0.5657, RecK 0.5269
+Loss 0.4230, Val AUC 0.8745, PRC 0.5606, RecK 0.5223, test AUC 0.8771, PRC 0.5701, RecK 0.5277
+Loss 0.4208, Val AUC 0.8761, PRC 0.5657, RecK 0.5238, test AUC 0.8781, PRC 0.5744, RecK 0.5277
+Loss 0.4186, Val AUC 0.8773, PRC 0.5692, RecK 0.5238, test AUC 0.8791, PRC 0.5776, RecK 0.5300
+Loss 0.4164, Val AUC 0.8782, PRC 0.5712, RecK 0.5238, test AUC 0.8802, PRC 0.5795, RecK 0.5354
+Loss 0.4145, Val AUC 0.8787, PRC 0.5715, RecK 0.5315, test AUC 0.8813, PRC 0.5803, RecK 0.5400
+Loss 0.4083, Val AUC 0.8798, PRC 0.5735, RecK 0.5315, test AUC 0.8843, PRC 0.5891, RecK 0.5423
+Loss 0.4064, Val AUC 0.8803, PRC 0.5766, RecK 0.5361, test AUC 0.8851, PRC 0.5948, RecK 0.5438
+Loss 0.4046, Val AUC 0.8809, PRC 0.5810, RecK 0.5315, test AUC 0.8862, PRC 0.6005, RecK 0.5485
+Loss 0.4028, Val AUC 0.8814, PRC 0.5840, RecK 0.5300, test AUC 0.8871, PRC 0.6050, RecK 0.5515
+Loss 0.4008, Val AUC 0.8820, PRC 0.5873, RecK 0.5392, test AUC 0.8881, PRC 0.6085, RecK 0.5569
+Loss 0.3987, Val AUC 0.8826, PRC 0.5893, RecK 0.5376, test AUC 0.8891, PRC 0.6120, RecK 0.5562
+Loss 0.3966, Val AUC 0.8833, PRC 0.5923, RecK 0.5422, test AUC 0.8902, PRC 0.6152, RecK 0.5592
+Loss 0.3946, Val AUC 0.8839, PRC 0.5944, RecK 0.5438, test AUC 0.8913, PRC 0.6187, RecK 0.5662
+Loss 0.3925, Val AUC 0.8845, PRC 0.5970, RecK 0.5438, test AUC 0.8924, PRC 0.6223, RecK 0.5677
+Loss 0.3903, Val AUC 0.8852, PRC 0.5995, RecK 0.5438, test AUC 0.8934, PRC 0.6263, RecK 0.5685
+Loss 0.3882, Val AUC 0.8857, PRC 0.6011, RecK 0.5469, test AUC 0.8943, PRC 0.6300, RecK 0.5685
+Loss 0.3863, Val AUC 0.8862, PRC 0.6032, RecK 0.5469, test AUC 0.8950, PRC 0.6340, RecK 0.5700
+Loss 0.3873, Val AUC 0.8864, PRC 0.6047, RecK 0.5484, test AUC 0.8959, PRC 0.6359, RecK 0.5731
+Loss 0.4022, Val AUC 0.8864, PRC 0.6049, RecK 0.5515, test AUC 0.8955, PRC 0.6383, RecK 0.5692
+Loss 0.4087, Val AUC 0.8865, PRC 0.6076, RecK 0.5469, test AUC 0.8967, PRC 0.6365, RecK 0.5708
+Loss 0.3790, Val AUC 0.8872, PRC 0.6113, RecK 0.5453, test AUC 0.8975, PRC 0.6403, RecK 0.5723
+Loss 0.3771, Val AUC 0.8882, PRC 0.6148, RecK 0.5530, test AUC 0.8986, PRC 0.6426, RecK 0.5754
+Loss 0.3735, Val AUC 0.8893, PRC 0.6189, RecK 0.5515, test AUC 0.8996, PRC 0.6472, RecK 0.5792
+Loss 0.3890, Val AUC 0.8893, PRC 0.6200, RecK 0.5530, test AUC 0.8996, PRC 0.6494, RecK 0.5808
+Loss 0.3706, Val AUC 0.8901, PRC 0.6240, RecK 0.5530, test AUC 0.9006, PRC 0.6514, RecK 0.5815
+Loss 0.3825, Val AUC 0.8904, PRC 0.6253, RecK 0.5545, test AUC 0.9010, PRC 0.6508, RecK 0.5846
+Loss 0.3693, Val AUC 0.8909, PRC 0.6288, RecK 0.5561, test AUC 0.9015, PRC 0.6539, RecK 0.5838
+Loss 0.3760, Val AUC 0.8909, PRC 0.6306, RecK 0.5576, test AUC 0.9014, PRC 0.6563, RecK 0.5838
+Loss 0.3679, Val AUC 0.8917, PRC 0.6327, RecK 0.5576, test AUC 0.9022, PRC 0.6582, RecK 0.5831
+Loss 0.3694, Val AUC 0.8923, PRC 0.6328, RecK 0.5591, test AUC 0.9026, PRC 0.6582, RecK 0.5885
+Loss 0.3671, Val AUC 0.8928, PRC 0.6353, RecK 0.5576, test AUC 0.9031, PRC 0.6603, RecK 0.5877
+Loss 0.3635, Val AUC 0.8930, PRC 0.6390, RecK 0.5637, test AUC 0.9033, PRC 0.6628, RecK 0.5877
+Loss 0.3651, Val AUC 0.8932, PRC 0.6409, RecK 0.5684, test AUC 0.9035, PRC 0.6642, RecK 0.5877
+Loss 0.3591, Val AUC 0.8939, PRC 0.6420, RecK 0.5607, test AUC 0.9042, PRC 0.6654, RecK 0.5892
+Loss 0.3621, Val AUC 0.8941, PRC 0.6424, RecK 0.5637, test AUC 0.9045, PRC 0.6661, RecK 0.5892
+Loss 0.3556, Val AUC 0.8943, PRC 0.6447, RecK 0.5637, test AUC 0.9048, PRC 0.6684, RecK 0.5885
+Loss 0.3588, Val AUC 0.8942, PRC 0.6465, RecK 0.5699, test AUC 0.9048, PRC 0.6696, RecK 0.5931
+Loss 0.3526, Val AUC 0.8947, PRC 0.6477, RecK 0.5668, test AUC 0.9055, PRC 0.6712, RecK 0.5962
+Loss 0.3551, Val AUC 0.8951, PRC 0.6482, RecK 0.5653, test AUC 0.9060, PRC 0.6720, RecK 0.5962
+Loss 0.3497, Val AUC 0.8952, PRC 0.6502, RecK 0.5684, test AUC 0.9061, PRC 0.6729, RecK 0.5969
+Loss 0.3517, Val AUC 0.8952, PRC 0.6516, RecK 0.5760, test AUC 0.9061, PRC 0.6735, RecK 0.6008
+Loss 0.3469, Val AUC 0.8958, PRC 0.6529, RecK 0.5745, test AUC 0.9067, PRC 0.6750, RecK 0.5992
+Loss 0.3483, Val AUC 0.8961, PRC 0.6535, RecK 0.5730, test AUC 0.9072, PRC 0.6760, RecK 0.5992
+Loss 0.3440, Val AUC 0.8963, PRC 0.6561, RecK 0.5760, test AUC 0.9074, PRC 0.6773, RecK 0.6000
+Loss 0.3450, Val AUC 0.8962, PRC 0.6570, RecK 0.5776, test AUC 0.9073, PRC 0.6778, RecK 0.6046
+Loss 0.3414, Val AUC 0.8968, PRC 0.6583, RecK 0.5822, test AUC 0.9080, PRC 0.6791, RecK 0.6054
+Loss 0.3415, Val AUC 0.8971, PRC 0.6592, RecK 0.5822, test AUC 0.9083, PRC 0.6801, RecK 0.6054
+Loss 0.3388, Val AUC 0.8971, PRC 0.6609, RecK 0.5837, test AUC 0.9084, PRC 0.6811, RecK 0.6046
+Loss 0.3377, Val AUC 0.8974, PRC 0.6624, RecK 0.5822, test AUC 0.9086, PRC 0.6816, RecK 0.6069
+Loss 0.3364, Val AUC 0.8978, PRC 0.6634, RecK 0.5853, test AUC 0.9091, PRC 0.6819, RecK 0.6085
+Loss 0.3340, Val AUC 0.8981, PRC 0.6649, RecK 0.5853, test AUC 0.9095, PRC 0.6830, RecK 0.6069
+Loss 0.3338, Val AUC 0.8982, PRC 0.6671, RecK 0.5868, test AUC 0.9096, PRC 0.6846, RecK 0.6100
+Loss 0.3309, Val AUC 0.8989, PRC 0.6682, RecK 0.5853, test AUC 0.9102, PRC 0.6861, RecK 0.6069
+Loss 0.3302, Val AUC 0.8994, PRC 0.6690, RecK 0.5899, test AUC 0.9106, PRC 0.6872, RecK 0.6131
+Loss 0.3286, Val AUC 0.8996, PRC 0.6711, RecK 0.5929, test AUC 0.9107, PRC 0.6881, RecK 0.6108
+Loss 0.3264, Val AUC 0.9000, PRC 0.6719, RecK 0.5960, test AUC 0.9111, PRC 0.6889, RecK 0.6123
+Loss 0.3258, Val AUC 0.9005, PRC 0.6727, RecK 0.6006, test AUC 0.9115, PRC 0.6900, RecK 0.6115
+Loss 0.3237, Val AUC 0.9008, PRC 0.6749, RecK 0.6022, test AUC 0.9117, PRC 0.6913, RecK 0.6154
+Loss 0.3220, Val AUC 0.9011, PRC 0.6761, RecK 0.5991, test AUC 0.9119, PRC 0.6925, RecK 0.6146
+Loss 0.3212, Val AUC 0.9015, PRC 0.6769, RecK 0.6022, test AUC 0.9123, PRC 0.6937, RecK 0.6138
+Loss 0.3194, Val AUC 0.9015, PRC 0.6784, RecK 0.6052, test AUC 0.9123, PRC 0.6946, RecK 0.6162
+Loss 0.3176, Val AUC 0.9018, PRC 0.6793, RecK 0.6068, test AUC 0.9125, PRC 0.6950, RecK 0.6162
+Loss 0.3166, Val AUC 0.9021, PRC 0.6793, RecK 0.6037, test AUC 0.9127, PRC 0.6953, RecK 0.6154
+Loss 0.3153, Val AUC 0.9022, PRC 0.6806, RecK 0.6068, test AUC 0.9128, PRC 0.6966, RecK 0.6162
+Loss 0.3134, Val AUC 0.9026, PRC 0.6812, RecK 0.6083, test AUC 0.9131, PRC 0.6975, RecK 0.6169
+Loss 0.3118, Val AUC 0.9028, PRC 0.6819, RecK 0.6098, test AUC 0.9132, PRC 0.6982, RecK 0.6162
+Loss 0.3107, Val AUC 0.9029, PRC 0.6827, RecK 0.6083, test AUC 0.9133, PRC 0.6992, RecK 0.6138
+Loss 0.3083, Val AUC 0.9032, PRC 0.6835, RecK 0.6144, test AUC 0.9135, PRC 0.7007, RecK 0.6162
+Loss 0.3051, Val AUC 0.9037, PRC 0.6840, RecK 0.6160, test AUC 0.9138, PRC 0.7016, RecK 0.6177
+Loss 0.3022, Val AUC 0.9041, PRC 0.6847, RecK 0.6160, test AUC 0.9141, PRC 0.7024, RecK 0.6192
+Loss 0.3008, Val AUC 0.9043, PRC 0.6848, RecK 0.6144, test AUC 0.9142, PRC 0.7026, RecK 0.6185
+Loss 0.2996, Val AUC 0.9042, PRC 0.6857, RecK 0.6175, test AUC 0.9142, PRC 0.7027, RecK 0.6200
+Loss 0.2985, Val AUC 0.9044, PRC 0.6876, RecK 0.6129, test AUC 0.9140, PRC 0.7030, RecK 0.6192
+Loss 0.3147, Val AUC 0.9040, PRC 0.6888, RecK 0.6114, test AUC 0.9133, PRC 0.7019, RecK 0.6177
+Loss 0.3124, Val AUC 0.9055, PRC 0.6928, RecK 0.6129, test AUC 0.9142, PRC 0.7021, RecK 0.6177
+Loss 0.2948, Val AUC 0.9056, PRC 0.6956, RecK 0.6237, test AUC 0.9148, PRC 0.7044, RecK 0.6200
+Loss 0.2979, Val AUC 0.9050, PRC 0.6966, RecK 0.6206, test AUC 0.9142, PRC 0.7059, RecK 0.6154
+Loss 0.2909, Val AUC 0.9054, PRC 0.6971, RecK 0.6283, test AUC 0.9148, PRC 0.7066, RecK 0.6215
+Loss 0.2817, Val AUC 0.9062, PRC 0.6996, RecK 0.6252, test AUC 0.9155, PRC 0.7074, RecK 0.6200
+Loss 0.2869, Val AUC 0.9061, PRC 0.6997, RecK 0.6237, test AUC 0.9155, PRC 0.7066, RecK 0.6185
+Loss 0.2829, Val AUC 0.9056, PRC 0.7013, RecK 0.6344, test AUC 0.9151, PRC 0.7077, RecK 0.6215
+Loss 0.2795, Val AUC 0.9054, PRC 0.7015, RecK 0.6252, test AUC 0.9154, PRC 0.7090, RecK 0.6208
+Loss 0.2516, Val AUC 0.9052, PRC 0.7017, RecK 0.6206, test AUC 0.9170, PRC 0.7161, RecK 0.6254

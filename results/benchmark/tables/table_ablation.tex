@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Ablation of RLA-GNN with the engineered features (test \%, mean $\pm$ standard deviation over $n$ runs; the
+full model and all variants are trained with the same settings). $\Delta$AP is relative to the full model of this table.}
+\label{tab:ablation}
+\begin{tabular}{@{}lccccr@{}}
+\toprule
+Variant & $n$ & AUC-ROC & AP & Macro-F1 & $\Delta$AP \\
+\midrule
+Full RLA-GNN & 3 & 99.31\pmsd{0.05} & 97.60\pmsd{0.21} & 96.22\pmsd{0.17} &  \\
+\addlinespace[2pt]
+without relation gates ($g_{v,r}=1$) & 3 & 99.22\pmsd{0.06} & 97.47\pmsd{0.19} & 95.98\pmsd{0.24} & -0.13 \\
+\addlinespace[2pt]
+without ego separation (GCN-style mean over $A_r+I$) & 3 & 99.39\pmsd{0.03} & 97.76\pmsd{0.05} & 96.09\pmsd{0.16} & +0.16 \\
+\addlinespace[2pt]
+without jumping knowledge (head sees $h^{(2)}$ only) & 3 & 99.31\pmsd{0.18} & 97.63\pmsd{0.27} & 96.09\pmsd{0.26} & +0.04 \\
+\addlinespace[2pt]
+without label-aware features & 5 & 99.03\pmsd{0.07} & 96.43\pmsd{0.43} & 95.20\pmsd{0.28} & -1.16 \\
+\addlinespace[2pt]
+relations merged into one graph & 3 & 97.50\pmsd{0.22} & 91.37\pmsd{0.75} & 90.76\pmsd{0.67} & -6.23 \\
+R-U-R only & 3 & 96.81\pmsd{0.19} & 86.27\pmsd{0.82} & 86.69\pmsd{0.55} & -11.33 \\
+R-T-R only & 3 & 96.71\pmsd{0.16} & 88.39\pmsd{0.78} & 88.56\pmsd{0.77} & -9.20 \\
+R-S-R only & 3 & 97.23\pmsd{0.30} & 90.23\pmsd{1.05} & 89.55\pmsd{1.06} & -7.37 \\
+\addlinespace[2pt]
+hidden size 64 & 3 & 99.30\pmsd{0.05} & 97.22\pmsd{0.30} & 95.36\pmsd{0.46} & -0.37 \\
+hidden size 128 & 3 & 99.34\pmsd{0.13} & 97.75\pmsd{0.25} & 96.10\pmsd{0.21} & +0.15 \\
+\bottomrule
+\end{tabular}
+\end{table}

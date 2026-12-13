@@ -1,0 +1,379 @@
+{
+ "best_gnn_orig": "RGCN",
+ "best_gnn_sel": "RGCN",
+ "n_baselines_run": 27,
+ "stats": {
+  "AMNet|orig": {
+   "AUC-ROC": 82.51,
+   "AP": 48.86,
+   "Macro-F1": 69.39,
+   "n": 10
+  },
+  "BGNN|orig": {
+   "AUC-ROC": 63.3,
+   "AP": 26.2,
+   "Macro-F1": 57.55,
+   "n": 10
+  },
+  "BWGNN|orig": {
+   "AUC-ROC": 84.6,
+   "AP": 54.49,
+   "Macro-F1": 71.84,
+   "n": 10
+  },
+  "BernNet|orig": {
+   "AUC-ROC": 83.04,
+   "AP": 50.17,
+   "Macro-F1": 69.97,
+   "n": 10
+  },
+  "CAREGNN|orig": {
+   "AUC-ROC": 88.64,
+   "AP": 63.09,
+   "Macro-F1": 76.34,
+   "n": 1
+  },
+  "ChebNet|orig": {
+   "AUC-ROC": 83.07,
+   "AP": 49.77,
+   "Macro-F1": 69.63,
+   "n": 10
+  },
+  "DCI|orig": {
+   "AUC-ROC": 78.54,
+   "AP": 40.41,
+   "Macro-F1": 65.93,
+   "n": 10
+  },
+  "GAS|orig": {
+   "AUC-ROC": 78.22,
+   "AP": 37.24,
+   "Macro-F1": 65.07,
+   "n": 10
+  },
+  "GAT|orig": {
+   "AUC-ROC": 80.65,
+   "AP": 45.81,
+   "Macro-F1": 67.88,
+   "n": 10
+  },
+  "GATSep|orig": {
+   "AUC-ROC": 83.98,
+   "AP": 53.88,
+   "Macro-F1": 71.03,
+   "n": 10
+  },
+  "GCN|orig": {
+   "AUC-ROC": 58.27,
+   "AP": 21.59,
+   "Macro-F1": 55.65,
+   "n": 10
+  },
+  "GHRN|orig": {
+   "AUC-ROC": 85.23,
+   "AP": 56.4,
+   "Macro-F1": 72.48,
+   "n": 10
+  },
+  "GIN|orig": {
+   "AUC-ROC": 77.04,
+   "AP": 36.52,
+   "Macro-F1": 64.48,
+   "n": 10
+  },
+  "GT|orig": {
+   "AUC-ROC": 85.07,
+   "AP": 56.71,
+   "Macro-F1": 72.16,
+   "n": 10
+  },
+  "GraphSAGE|orig": {
+   "AUC-ROC": 85.14,
+   "AP": 53.36,
+   "Macro-F1": 71.28,
+   "n": 10
+  },
+  "KNN|orig": {
+   "AUC-ROC": 73.32,
+   "AP": 31.47,
+   "Macro-F1": 64.73,
+   "n": 10
+  },
+  "MLP|orig": {
+   "AUC-ROC": 81.85,
+   "AP": 47.41,
+   "Macro-F1": 68.88,
+   "n": 10
+  },
+  "NA|orig": {
+   "AUC-ROC": 94.03,
+   "AP": 76.21,
+   "Macro-F1": 83.86,
+   "n": 10
+  },
+  "PCGNN|orig": {
+   "AUC-ROC": 79.67,
+   "AP": 43.71,
+   "Macro-F1": 67.43,
+   "n": 10
+  },
+  "PNA|orig": {
+   "AUC-ROC": 74.27,
+   "AP": 30.22,
+   "Macro-F1": 59.78,
+   "n": 10
+  },
+  "RF|orig": {
+   "AUC-ROC": 93.29,
+   "AP": 76.13,
+   "Macro-F1": 82.04,
+   "n": 10
+  },
+  "RFGraph|orig": {
+   "AUC-ROC": 93.42,
+   "AP": 76.62,
+   "Macro-F1": 82.13,
+   "n": 10
+  },
+  "RGCN|orig": {
+   "AUC-ROC": 87.97,
+   "AP": 58.16,
+   "Macro-F1": 74.24,
+   "n": 10
+  },
+  "SGC|orig": {
+   "AUC-ROC": 54.07,
+   "AP": 16.92,
+   "Macro-F1": 53.08,
+   "n": 10
+  },
+  "SVM|orig": {
+   "AUC-ROC": 77.17,
+   "AP": 40.54,
+   "Macro-F1": 66.04,
+   "n": 10
+  },
+  "XGBGraph|orig": {
+   "AUC-ROC": 96.12,
+   "AP": 86.77,
+   "Macro-F1": 87.42,
+   "n": 10
+  },
+  "XGBoost|orig": {
+   "AUC-ROC": 95.24,
+   "AP": 82.66,
+   "Macro-F1": 85.49,
+   "n": 10
+  },
+  "RLA-Ens|orig": {
+   "AUC-ROC": 98.54,
+   "AP": 93.91,
+   "Macro-F1": 91.9,
+   "n": 10
+  },
+  "RLA-GNN|orig": {
+   "AUC-ROC": 96.92,
+   "AP": 88.94,
+   "Macro-F1": 88.43,
+   "n": 10
+  },
+  "RLA-GNN-noLabel|orig": {
+   "AUC-ROC": 96.33,
+   "AP": 85.89,
+   "Macro-F1": 87.49,
+   "n": 5
+  },
+  "RLA-XGB|orig": {
+   "AUC-ROC": 98.49,
+   "AP": 93.63,
+   "Macro-F1": 91.48,
+   "n": 10
+  },
+  "AMNet|sel": {
+   "AUC-ROC": 90.36,
+   "AP": 66.03,
+   "Macro-F1": 76.64,
+   "n": 10
+  },
+  "BGNN|sel": {
+   "AUC-ROC": 72.0,
+   "AP": 30.88,
+   "Macro-F1": 59.79,
+   "n": 10
+  },
+  "BWGNN|sel": {
+   "AUC-ROC": 90.79,
+   "AP": 69.02,
+   "Macro-F1": 77.23,
+   "n": 10
+  },
+  "BernNet|sel": {
+   "AUC-ROC": 89.99,
+   "AP": 64.8,
+   "Macro-F1": 76.02,
+   "n": 10
+  },
+  "CAREGNN|sel": {
+   "AUC-ROC": 87.28,
+   "AP": 52.57,
+   "Macro-F1": 73.1,
+   "n": 1
+  },
+  "ChebNet|sel": {
+   "AUC-ROC": 91.61,
+   "AP": 71.41,
+   "Macro-F1": 78.75,
+   "n": 10
+  },
+  "DCI|sel": {
+   "AUC-ROC": 91.76,
+   "AP": 71.56,
+   "Macro-F1": 79.01,
+   "n": 10
+  },
+  "GAS|sel": {
+   "AUC-ROC": 90.02,
+   "AP": 66.31,
+   "Macro-F1": 76.2,
+   "n": 10
+  },
+  "GAT|sel": {
+   "AUC-ROC": 92.58,
+   "AP": 73.72,
+   "Macro-F1": 80.14,
+   "n": 10
+  },
+  "GATSep|sel": {
+   "AUC-ROC": 92.83,
+   "AP": 75.52,
+   "Macro-F1": 81.46,
+   "n": 10
+  },
+  "GCN|sel": {
+   "AUC-ROC": 67.49,
+   "AP": 29.04,
+   "Macro-F1": 59.04,
+   "n": 10
+  },
+  "GHRN|sel": {
+   "AUC-ROC": 90.68,
+   "AP": 68.82,
+   "Macro-F1": 77.1,
+   "n": 10
+  },
+  "GIN|sel": {
+   "AUC-ROC": 91.25,
+   "AP": 69.4,
+   "Macro-F1": 77.66,
+   "n": 10
+  },
+  "GT|sel": {
+   "AUC-ROC": 93.42,
+   "AP": 78.05,
+   "Macro-F1": 82.78,
+   "n": 10
+  },
+  "GraphSAGE|sel": {
+   "AUC-ROC": 91.25,
+   "AP": 68.62,
+   "Macro-F1": 77.08,
+   "n": 10
+  },
+  "KNN|sel": {
+   "AUC-ROC": 82.36,
+   "AP": 45.56,
+   "Macro-F1": 71.4,
+   "n": 10
+  },
+  "MLP|sel": {
+   "AUC-ROC": 90.24,
+   "AP": 64.14,
+   "Macro-F1": 76.11,
+   "n": 10
+  },
+  "NA|sel": {
+   "AUC-ROC": 96.97,
+   "AP": 86.85,
+   "Macro-F1": 89.12,
+   "n": 10
+  },
+  "PCGNN|sel": {
+   "AUC-ROC": 88.55,
+   "AP": 58.46,
+   "Macro-F1": 75.0,
+   "n": 10
+  },
+  "PNA|sel": {
+   "AUC-ROC": 76.45,
+   "AP": 34.68,
+   "Macro-F1": 61.82,
+   "n": 10
+  },
+  "RF|sel": {
+   "AUC-ROC": 94.71,
+   "AP": 79.52,
+   "Macro-F1": 83.64,
+   "n": 10
+  },
+  "RFGraph|sel": {
+   "AUC-ROC": 95.1,
+   "AP": 82.25,
+   "Macro-F1": 84.62,
+   "n": 10
+  },
+  "RGCN|sel": {
+   "AUC-ROC": 95.37,
+   "AP": 82.01,
+   "Macro-F1": 84.95,
+   "n": 10
+  },
+  "SGC|sel": {
+   "AUC-ROC": 59.31,
+   "AP": 22.38,
+   "Macro-F1": 55.81,
+   "n": 10
+  },
+  "SVM|sel": {
+   "AUC-ROC": 86.63,
+   "AP": 53.78,
+   "Macro-F1": 71.83,
+   "n": 10
+  },
+  "XGBGraph|sel": {
+   "AUC-ROC": 98.37,
+   "AP": 94.21,
+   "Macro-F1": 92.59,
+   "n": 10
+  },
+  "XGBoost|sel": {
+   "AUC-ROC": 97.76,
+   "AP": 91.63,
+   "Macro-F1": 90.47,
+   "n": 10
+  },
+  "RLA-Ens|sel": {
+   "AUC-ROC": 99.46,
+   "AP": 98.18,
+   "Macro-F1": 96.55,
+   "n": 10
+  },
+  "RLA-GNN|sel": {
+   "AUC-ROC": 99.28,
+   "AP": 97.51,
+   "Macro-F1": 95.92,
+   "n": 10
+  },
+  "RLA-GNN-noLabel|sel": {
+   "AUC-ROC": 99.03,
+   "AP": 96.43,
+   "Macro-F1": 95.2,
+   "n": 5
+  },
+  "RLA-XGB|sel": {
+   "AUC-ROC": 99.39,
+   "AP": 97.86,
+   "Macro-F1": 96.0,
+   "n": 10
+  }
+ }
+}
