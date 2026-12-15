@@ -56,6 +56,7 @@ All 28 baselines: [`results/benchmark/summary.md`](results/benchmark/summary.md)
 | `src/eda.py` | EDA of the raw corpus → `figures/eda/`, `results/eda.txt` |
 | `tests/` | `test_data.py` (raw corpus, vote leak), `test_benchmark.py` (final pipeline) |
 | `docs/experiments.md` | input → model → output of every experiment |
+| `demo/` | interactive fake-review detector (Streamlit); see [Demo](#demo) |
 
 `data/benchmark/features_fe.npz` (the exact features behind every result) and
 `data/benchmark/yelpchi_node_to_merged_row.csv` (node → `row_id` of `reviews.parquet`) are committed;
@@ -112,6 +113,55 @@ python -m pytest tests/ -q
 | `audit.json` | graph statistics and data-audit counts |
 | `tables/` | LaTeX tables generated from the CSVs |
 | `logs/` | per-baseline training logs; `failures_*.json`: models that crashed (HGT: out of GPU memory) |
+
+## Demo
+
+`demo/` is a Streamlit app: a reviewer logs in (an existing YelpChi reviewer or a new account), picks a hotel
+or restaurant, gives a star rating and writes a review; the review is added to the review graph as a new node
+and the demo model predicts whether Yelp's filter would flag it. "Try an example" loads ready-made reviews
+that the model labels genuine or fake. YelpChi only has anonymous ids, so reviewers and businesses get
+made-up names (`demo/names.py`).
+
+**Why it is not the benchmark model.** A new review cannot get the 32 original `YelpChi.mat` features, so the
+demo rebuilds the graph from the raw corpus (all 67,395 reviews; the same three relations, each a set of
+groups: reviewer, product-month, product-star) and uses only the 61 kept engineered features, computed
+with the formulas of `benchmark/fe.py`. Models are trained on the raw-file labels with the report's
+protocol (seed-717 70/10/20 split, validation AP for model choice, Macro-F1 threshold on validation).
+Test set, %, mean ± std over 3 runs (`demo/models/results.json`):
+
+| Model | AP | AUC-ROC | Macro-F1 | AP, reviewers with history | AP, single-review reviewers |
+|---|---|---|---|---|---|
+| XGBoost (features only) | 44.39 ± 0.09 | 85.16 ± 0.05 | 67.60 ± 0.10 | 43.02 ± 1.36 | 44.54 ± 0.26 |
+| RLA-XGB | 57.17 ± 0.56 | 89.10 ± 0.12 | 70.57 ± 0.09 | 89.55 ± 0.65 | 38.88 ± 0.97 |
+| RLA-GNN | 58.54 ± 0.60 | 89.24 ± 0.09 | 71.42 ± 0.13 | 86.36 ± 0.50 | 43.31 ± 0.59 |
+| **RLA-Ens** (demo model, highest validation AP) | **60.23 ± 0.34** | **89.68 ± 0.07** | **71.65 ± 0.25** | 88.88 ± 0.42 | 44.04 ± 0.36 |
+
+The verdict rests mostly on the reviewer's history: for reviewers with earlier reviews AP is about 89, for
+new reviewers about 44, and the app says so. A new review's features are computed against the frozen corpus
+(existing reviews keep theirs); RLA-XGB's inputs for the new node are exact group-sum formulas.
+
+| File | What |
+|---|---|
+| `demo/app.py` | the Streamlit app |
+| `demo/core.py` | corpus loading, the 61 features (whole corpus and one new review), groups, label features, RLA-GNN |
+| `demo/predict.py` | attaches a new review to the graph and scores it with every model |
+| `demo/build.py` | features of the corpus and names → `demo/cache/` (about 7 min, not committed) |
+| `demo/train.py` | `xgb` / `gnn` / `select` stages: XGBoost, RLA-XGB, RLA-GNN, RLA-Ens → `demo/models/` |
+| `demo/names.py`, `demo/make_examples.py` | made-up names; example reviews checked against the model → `demo/examples.json` |
+| `demo/models/` | trained models (first seed) and `results.json` |
+
+Run it (own environment: `demo/models/state.pkl` and the TF-IDF vocabulary depend on scikit-learn 1.6.1,
+while the benchmark pins 1.9.1):
+
+```bash
+pip install -r demo/requirements.txt
+python src/download.py && python src/load_data.py     # data/processed/reviews.parquet
+cd demo && python build.py                             # demo/cache/
+streamlit run app.py
+```
+
+To retrain: `python train.py xgb && python train.py gnn && python train.py select` (RLA-GNN takes about
+4 min per run on a GPU, hours on a laptop CPU), then `python make_examples.py`.
 
 ## Data facts the design rests on
 

@@ -1,0 +1,101 @@
+{
+ "threshold": 0.8762964611618074,
+ "examples": [
+  {
+   "title": "Genuine · 4★ Rusty Table Smokehouse · a new reviewer · “We came on a Tuesday around…”",
+   "expected": "genuine",
+   "reviewer_kind": "new",
+   "user": null,
+   "product": "boE4Ahsssqic7o5wQLI04w",
+   "stars": 4,
+   "date": "2012-08-20",
+   "text": "We came on a Tuesday around 7pm and waited about twenty minutes for a table for four. The deep dish was good, the crust a little dry at the edges, the sauce bright and not too sweet. Service was friendly but slow once it got busy. Prices are fair for the neighborhood. I would come back for lunch rather than dinner.",
+   "score": 0.646,
+   "user_name": "New reviewer"
+  },
+  {
+   "title": "Genuine · 4★ Navy Pier Tower Hotel · a new reviewer · “Small boutique hotel with friendly staff.…”",
+   "expected": "genuine",
+   "reviewer_kind": "new",
+   "user": null,
+   "product": "2m_KBLL9Bk_dwZ5n5b11nw",
+   "stars": 4,
+   "date": "2012-08-20",
+   "text": "Small boutique hotel with friendly staff. Our room was tiny but stylish, and the free evening wine hour was a nice touch. Walls are thin, we could hear the neighbors. Ten minutes on foot to the Art Institute.",
+   "score": 0.65,
+   "user_name": "New reviewer"
+  },
+  {
+   "title": "Genuine · 4★ River North Grand Hotel · Lucas Moore, regular reviewer · “Stayed three nights for a conference.…”",
+   "expected": "genuine",
+   "reviewer_kind": "clean",
+   "user": "-WgaLLVchycPgMBNPc33tg",
+   "product": "31yYZQjEIyYE0N3p_vmoOA",
+   "stars": 4,
+   "date": "2012-08-20",
+   "text": "Stayed three nights for a conference. The room on the 12th floor was clean and quiet, though the bathroom was small and the shower pressure weak. The front desk let us check in early. Breakfast is overpriced at $24; there are better cafes a block away. The location is the main selling point.",
+   "score": 0.009,
+   "user_name": "Lucas Moore"
+  },
+  {
+   "title": "Genuine · 4★ River North Grand Hotel · Lucas Moore, regular reviewer · “Small boutique hotel with friendly staff.…”",
+   "expected": "genuine",
+   "reviewer_kind": "clean",
+   "user": "-WgaLLVchycPgMBNPc33tg",
+   "product": "31yYZQjEIyYE0N3p_vmoOA",
+   "stars": 4,
+   "date": "2012-08-20",
+   "text": "Small boutique hotel with friendly staff. Our room was tiny but stylish, and the free evening wine hour was a nice touch. Walls are thin, we could hear the neighbors. Ten minutes on foot to the Art Institute.",
+   "score": 0.009,
+   "user_name": "Lucas Moore"
+  },
+  {
+   "title": "Fake · 1★ Gold Coast Hotel · a new reviewer · “Horrible hotel. Dirty, rude, overpriced. Worst…”",
+   "expected": "fake",
+   "reviewer_kind": "new",
+   "user": null,
+   "product": "ubNzerxb8ox5bmA2EGkKBg",
+   "stars": 1,
+   "date": "2012-08-20",
+   "text": "Horrible hotel. Dirty, rude, overpriced. Worst stay of my life. Do not stay here!!!",
+   "score": 0.948,
+   "user_name": "New reviewer"
+  },
+  {
+   "title": "Fake · 1★ The Lucky Barrel · a new reviewer · “Worst place ever. Rude staff, terrible…”",
+   "expected": "fake",
+   "reviewer_kind": "new",
+   "user": null,
+   "product": "oEFJ29zAQaCNnQzebHQvpg",
+   "stars": 1,
+   "date": "2012-08-20",
+   "text": "Worst place ever. Rude staff, terrible food, dirty tables. Never going back. AVOID!!!",
+   "score": 0.916,
+   "user_name": "New reviewer"
+  },
+  {
+   "title": "Fake · 5★ Ember Bramble Kitchen · Anna Murphy, whose past reviews were filtered · “I love this place so much!…”",
+   "expected": "fake",
+   "reviewer_kind": "flagged",
+   "user": "0I-1DPg3LoFCD2jLL0J4Tw",
+   "product": "HOJqzz1WvOmeR9oESJ4d9A",
+   "stars": 5,
+   "date": "2012-08-20",
+   "text": "I love this place so much! Everything was delicious and the owner is so nice. Will definitely come back again and again!",
+   "score": 0.985,
+   "user_name": "Anna Murphy"
+  },
+  {
+   "title": "Fake · 1★ Navy Pier Tower Hotel · Anna Murphy, whose past reviews were filtered · “Horrible hotel. Dirty, rude, overpriced. Worst…”",
+   "expected": "fake",
+   "reviewer_kind": "flagged",
+   "user": "0I-1DPg3LoFCD2jLL0J4Tw",
+   "product": "2m_KBLL9Bk_dwZ5n5b11nw",
+   "stars": 1,
+   "date": "2012-08-20",
+   "text": "Horrible hotel. Dirty, rude, overpriced. Worst stay of my life. Do not stay here!!!",
+   "score": 0.985,
+   "user_name": "Anna Murphy"
+  }
+ ]
+}

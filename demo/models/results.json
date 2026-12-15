@@ -1,0 +1,42 @@
+{
+ "seeds": [
+  3407,
+  3417,
+  3427
+ ],
+ "summary": {
+  "XGBoost": {
+   "val AP": "41.85 \u00b1 0.08",
+   "AUC-ROC": "85.16 \u00b1 0.05",
+   "AP": "44.39 \u00b1 0.09",
+   "Macro-F1": "67.60 \u00b1 0.10",
+   "AP reviewer with history": "43.02 \u00b1 1.36",
+   "AP single-review reviewer": "44.54 \u00b1 0.26"
+  },
+  "RLA-XGB": {
+   "val AP": "58.11 \u00b1 0.60",
+   "AUC-ROC": "89.10 \u00b1 0.12",
+   "AP": "57.17 \u00b1 0.56",
+   "Macro-F1": "70.57 \u00b1 0.09",
+   "AP reviewer with history": "89.55 \u00b1 0.65",
+   "AP single-review reviewer": "38.88 \u00b1 0.97"
+  },
+  "RLA-GNN": {
+   "val AP": "59.46 \u00b1 0.75",
+   "AUC-ROC": "89.24 \u00b1 0.09",
+   "AP": "58.54 \u00b1 0.60",
+   "Macro-F1": "71.42 \u00b1 0.13",
+   "AP reviewer with history": "86.36 \u00b1 0.50",
+   "AP single-review reviewer": "43.31 \u00b1 0.59"
+  },
+  "RLA-Ens": {
+   "val AP": "61.16 \u00b1 0.21",
+   "AUC-ROC": "89.68 \u00b1 0.07",
+   "AP": "60.23 \u00b1 0.34",
+   "Macro-F1": "71.65 \u00b1 0.25",
+   "AP reviewer with history": "88.88 \u00b1 0.42",
+   "AP single-review reviewer": "44.04 \u00b1 0.36"
+  }
+ },
+ "demo_model": "RLA-Ens"
+}

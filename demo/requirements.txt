@@ -1,0 +1,12 @@
+# Demo environment (demo/). Versions of the run that trained demo/models: models/state.pkl and the TF-IDF
+# vocabulary rebuilt by build.py depend on scikit-learn, so keep these pins. Separate from the repository's
+# requirements.txt, which pins scikit-learn 1.9.1 for benchmark/fe.py.
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.2.3
+pyarrow==22.0.0
+scikit-learn==1.6.1
+xgboost==3.2.0
+vaderSentiment==3.3.2
+torch>=2.4
+streamlit==1.45.1

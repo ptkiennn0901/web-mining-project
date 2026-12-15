@@ -11,3 +11,4 @@ GADBench/
 data/benchmark/YelpChi.mat
 data/benchmark/*.zip
 # results/ and figures/ ARE committed
+demo/cache/
